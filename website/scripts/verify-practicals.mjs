@@ -141,10 +141,12 @@ if (consoles.length) {
   }
   // One solution, so that all projects are built in parallel.
   run('dotnet', ['new', 'sln', '-n', 'All'], work);
+  // The .NET 10 SDK creates All.slnx here; earlier SDKs create All.sln.
+  const solution = existsSync(path.join(work, 'All.slnx')) ? 'All.slnx' : 'All.sln';
   const projects = consoles.map((p) => p.meta.id.replace('-', '')).map((n) => path.join(n, `${n}.csproj`));
-  const added = run('dotnet', ['sln', 'All.sln', 'add', ...projects], work);
+  const added = run('dotnet', ['sln', solution, 'add', ...projects], work);
   if (added.code !== 0) console.error(added.out);
-  const build = run('dotnet', ['build', 'All.sln', ...BUILD], work);
+  const build = run('dotnet', ['build', solution, ...BUILD], work);
   for (const p of consoles) {
     const name = p.meta.id.replace('-', '');
     const own = build.out

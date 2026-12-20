@@ -1,5 +1,5 @@
 {
- "sourceRevision": "c47d96c7bc306b07d72b58778beab75cb1c09bc4",
+ "sourceRevision": "6a76b71d139b7838e88816ac65cbc4fb8d67f4f9",
  "files": {
   ".gitattributes": "eeab6b495d5b8ca86baf921f92d09ab25690d674456cb240f13de0ad881da8ba",
   ".github/workflows/ci.yml": "f404d2ed379ab97cf0c3c81c70c73d0f360a78dfa0933c7a9019e75591c4dc04",
@@ -1816,7 +1816,7 @@
   "website/scripts/capture-batch1-screenshots.mjs": "8addb1c850ad761ded1c73dc7e4725c589353eed89798b3247ed5ede935cca68",
   "website/scripts/capture-batch2-screenshots.mjs": "d73e05c4e4c98ec63ea6288ac1c0d01d6ac31eccd9af85ef9ef66368dbe3f10e",
   "website/scripts/capture-exec-lab-screenshots.mjs": "caf0b73fc14a34d3c2e3d4a17a70a3efd32f865fa6b35356c56308fcbb2d56e9",
-  "website/scripts/capture-lab-l01.mjs": "41bc8bdf2913d636aa982b5f3555870e327a84afd2288b8eed0b3c83367af4ea",
+  "website/scripts/capture-lab-l01.mjs": "63c987f4be17cf1dc292a5e8b8006d409bd0faf4bce18d0d0b1b798c5fb7c249",
   "website/scripts/capture-lab-screenshots.mjs": "ba83ec8bf0a41eaea115b66f3bf5e436e5361945dc59dfab9ca9f99e3e2695b1",
   "website/scripts/capture-lesson-screenshots.mjs": "d40abb97e7211825fcd2ba1b9b3aebdc34297bcd4b8b3155d38313e522d48c44",
   "website/scripts/capture-progress-screenshots.mjs": "6415f4d52ac4bc5541ffea9e0605dd15974d1ad15e53c26edd1f8bfd1b76071e",
@@ -1847,7 +1847,7 @@
   "website/scripts/verify-code-examples.mjs": "5c5344ec8906eb2ecdab47f1e368f995856da44e3ca0b6241c6b32dd0868f376",
   "website/scripts/verify-l10.mjs": "e23444b3751037be8016b026d8b35550062a877b5fae4bc5d7b09d9ac53fa75e",
   "website/scripts/verify-lab-programs.mjs": "331dee9e212f71c915649ca4cef2267ac1159712f248f751366c8b59ad9326ef",
-  "website/scripts/verify-practicals.mjs": "0453b3c7c3392b64af3c934a255a57a030c953e01c231cc8cf8967c00152ac51",
+  "website/scripts/verify-practicals.mjs": "dd663f3937b04e0f5b6881d997550bdae8afe494058d5fca6c979897ab28e354",
   "website/scripts/verify-question-bank.mjs": "b7bce95a5eb7db0285806e37b687fa92d3ec094246544d45d80d22e18812b7b7",
   "website/scripts/verify-winforms-lab.mjs": "26e34720348542d14b8c17e8aefaacc1613a25f60f9edcae2ebff280274d6ac9",
   "website/scripts/verify-winforms.mjs": "1bb655886770ff6716cad514543be7e3be8031d058f0585f09044071d72d2f4a",

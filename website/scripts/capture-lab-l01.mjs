@@ -253,7 +253,8 @@ const PLATFORM = `${os.type()} ${os.arch()}`;
 
 /** Fields that legitimately differ between machines or runs are left out of the comparison. */
 function comparable(c) {
-  if (!c || !c.id) return c;
+  // The type table has no id. Its runtime label carries the patch release of whichever machine captured it.
+  if (!c || !c.id) return c?.runtime ? { ...c, runtime: c.runtime.replace(/(\d+\.\d+)\.\d+/, '$1') } : c;
   return { ...c, native: c.native ? { method: c.native.method } : null, jit: { ownMethods: c.jit.ownMethods.map((m) => m.method) } };
 }
 
