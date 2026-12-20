@@ -1,0 +1,7 @@
+Connection: Open
+Command: 6 students counted
+DataReader: Asha Patel
+DataAdapter: filled 3 rows
+DataSet: School, 1 table
+DataTable: Department with 2 columns
+DataRow: Commerce

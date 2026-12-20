@@ -1,0 +1,4 @@
+First row: 101 Asha Patel
+Status: DataReader: connection was Open while 6 rows were read.
+Last row: 106 Kiran Modi
+Status: DataSet: connection is Closed; 6 rows are in memory.

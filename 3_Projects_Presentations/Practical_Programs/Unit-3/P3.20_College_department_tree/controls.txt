@@ -1,0 +1,5 @@
+(form)	Form	Departments	
+tvwCollege	TreeView		(form)
+txtCourse	TextBox		(form)
+btnAdd	Button	Add course	(form)
+lblPath	Label	Computer Science	(form)

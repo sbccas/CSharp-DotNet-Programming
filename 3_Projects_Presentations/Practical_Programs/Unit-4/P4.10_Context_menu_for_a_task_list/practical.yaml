@@ -1,0 +1,39 @@
+id: p4-10
+number: P4.10
+title: "Context menu for a task list"
+unit: 4
+topics:
+  - c403-u4-t06
+difficulty: intermediate
+projectType: winforms
+problem: "Offer Mark done and Delete commands on a right click menu of a list of tasks."
+objectives:
+  - "Attach a ContextMenuStrip to a control."
+  - "Enable commands only when an item is selected."
+requirements:
+  - "Commands are disabled without a selection."
+  - "A done task is shown with a tick word."
+  - "Delete asks for confirmation."
+approach:
+  - "Lay out the form: a list of sample tasks with a context menu."
+  - "context, Opening: Enable the commands when a task is selected."
+  - "mnuDone, Click: Mark the selected task."
+  - "mnuDelete, Click: Confirm and remove it."
+explanation: "The Opening event runs just before the menu appears, which is the right moment to decide which commands make sense. Deleting is confirmed because it cannot be undone here."
+commonMistakes:
+  - "Creating a new context menu on every click."
+  - "Deleting without checking that something is selected."
+variations:
+  - "Select the item under the mouse on right click."
+  - "Add Rename."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ContextMenuForATaskList.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

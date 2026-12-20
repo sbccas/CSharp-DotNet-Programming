@@ -1,0 +1,45 @@
+id: p2-44
+number: P2.44
+title: Tower of Hanoi
+unit: 2
+topics:
+  - c403-u2-t07
+difficulty: advanced
+projectType: console
+problem: >-
+  Move a tower of n discs from peg A to peg C with the help of peg B. Only one disc may be moved at a time, and a larger
+  disc may never lie on a smaller one. Print all moves.
+objectives:
+  - Reduce a problem to a smaller problem of the same kind.
+  - Exchange the roles of parameters in a recursive call.
+  - Count the moves.
+approach:
+  - For n = 0 there is nothing to do.
+  - Move n - 1 discs from the source to the spare peg.
+  - Move the largest disc to the target.
+  - Move the n - 1 discs from the spare peg to the target.
+explanation: >-
+  The method trusts itself to solve the smaller problem. The only new work in each call is one printed move. The number
+  of moves is 2 to the power n, minus 1: 7 moves for 3 discs, and more than 18 billion billion for 64 discs. The input
+  is limited so that the list stays readable.
+commonMistakes:
+  - Mixing up spare and target in the two recursive calls.
+  - Trying to follow every call in detail instead of trusting the smaller solution.
+variations:
+  - Print only the number of moves for 1 to 20 discs.
+  - Keep the discs in three Stack<int> objects and show the pegs after every move.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      3
+    expectedOutputFile: expected-output.txt
+  - input: |
+      1
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      9
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

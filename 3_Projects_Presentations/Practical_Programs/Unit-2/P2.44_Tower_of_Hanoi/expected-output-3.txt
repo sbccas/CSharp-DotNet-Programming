@@ -1,0 +1,2 @@
+Discs (1 to 6): 9
+Please enter a whole number from 1 to 6.

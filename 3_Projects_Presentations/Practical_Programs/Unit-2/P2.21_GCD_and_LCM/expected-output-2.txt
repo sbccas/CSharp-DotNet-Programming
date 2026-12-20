@@ -1,0 +1,4 @@
+First number:  17
+Second number: 5
+GCD: 1
+LCM: 85

@@ -1,0 +1,7 @@
+(form)	Form	Marks register	
+txtName	TextBox		(form)
+txtMarks	TextBox		(form)
+btnAdd	Button	Add	(form)
+lvwMarks	ListView		(form)
+btnRemove	Button	Remove	(form)
+lblAverage	Label	No students yet.	(form)

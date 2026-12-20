@@ -1,0 +1,10 @@
+(form)	Form	Registration	
+txtName	TextBox		(form)
+cboCourse	ComboBox		(form)
+radMorning	RadioButton	Morning	(form)
+radNoon	RadioButton	Noon	(form)
+chkSports	CheckBox	Sports	(form)
+chkMusic	CheckBox	Music	(form)
+btnRegister	Button	Register	(form)
+btnReset	Button	Reset	(form)
+lblSummary	Label		(form)

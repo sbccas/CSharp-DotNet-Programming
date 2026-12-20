@@ -1,0 +1,44 @@
+id: p2-34
+number: P2.34
+title: Quiz form with a radio button array
+unit: 2
+topics:
+  - c403-u2-t05
+  - c403-u2-t04
+  - c403-u2-t08
+difficulty: intermediate
+projectType: winforms
+problem: >-
+  Show three questions one after another. The four options are radio buttons in an array, and all of them share one
+  CheckedChanged handler. The Next button is enabled only after an option was chosen, and the score is shown at the end.
+objectives:
+  - Reuse an array of controls for changing data.
+  - Share a CheckedChanged handler.
+  - Control the program flow of a form with a counter.
+approach:
+  - Keep the questions, options and correct indexes in arrays.
+  - Create four radio buttons in a loop.
+  - ShowQuestion copies the texts of the current question into the controls.
+  - The shared handler stores the index of the chosen option and enables Next.
+  - Next compares the choice, increases the score and shows the next question or the result.
+explanation: >-
+  The same four controls are used for every question; only their texts change. CheckedChanged is raised both when a
+  radio button is selected and when it is cleared, so the handler reacts only when Checked is true. This is why clearing
+  all buttons in ShowQuestion does not count as an answer.
+commonMistakes:
+  - Creating new radio buttons for each question without removing the old ones.
+  - Forgetting to clear the selection, so that the next question starts with an answer.
+variations:
+  - Add a Back button that shows the earlier answer again.
+  - Read the questions from a text file after Unit 3.
+sourceFiles:
+  - App/QuizForm.cs
+  - App/Program.cs
+  - App/QuizApp.csproj
+harness: Harness/Harness.csproj
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,10 @@
+Marks of student 1: 72
+Marks of student 2: 55
+Marks of student 3: 91
+Marks of student 4: 40
+Marks of student 5: 67
+Total:         325
+Average:       65.00
+Highest:       91
+Lowest:        40
+Above average: 3

@@ -1,0 +1,361 @@
+# Unit 5 SELF-ASSESSMENT PRACTICE answers (draft) - Course 403 C#.NET
+# This is NOT the faculty answer key and NOT examination material. Unapproved academic draft (P-15).
+# Publication status: NOT approved. Kept out of Git (.gitignore) and used only by the local review build (P-18).
+# answer = 0-based option index (a list for multiple-answer questions).
+unit: 5
+classification: self-assessment-practice
+status: draft
+approvedForPublication: false
+questionBank: 5_QuestionBank/Unit-5/mcq.yaml
+answers:
+  - id: u5-q001
+    answer: 2
+    explanation: "ADO.NET is the data access part of the class library."
+  - id: u5-q002
+    answer: 3
+    explanation: "A DataSet or DataTable holds a copy."
+  - id: u5-q003
+    answer: 1
+    explanation: "A reader streams rows and keeps little in memory."
+  - id: u5-q004
+    answer: 0
+    explanation: "Disconnected data avoids holding server resources while the user thinks."
+  - id: u5-q005
+    answer: 0
+    explanation: "A reader fetches rows through the open connection."
+  - id: u5-q006
+    answer: 3
+    explanation: "Connection, Command, DataReader and DataAdapter belong to a provider."
+  - id: u5-q007
+    answer: 2
+    explanation: "Only the adapter is provider specific."
+  - id: u5-q008
+    answer: [0, 2]
+    explanation: "A copy in memory can be out of date and uses client memory, but connections are short."
+  - id: u5-q009
+    answer: 1
+    explanation: "A Command carries the statement over a Connection."
+  - id: u5-q010
+    answer: 0
+    explanation: "The adapter fills and updates."
+  - id: u5-q011
+    answer: 2
+    explanation: "These are the provider objects."
+  - id: u5-q012
+    answer: 3
+    explanation: "ExecuteScalar returns a single value."
+  - id: u5-q013
+    answer: 0
+    explanation: "They are provider independent classes."
+  - id: u5-q014
+    answer: 1
+    explanation: "The common base classes allow provider independent code."
+  - id: u5-q015
+    answer: 1
+    explanation: "A DataSet knows nothing about a database."
+  - id: u5-q016
+    answer: 3
+    explanation: "using calls Dispose however the block is left."
+  - id: u5-q017
+    answer: 1
+    explanation: "State returns a ConnectionState value."
+  - id: u5-q018
+    answer: 0
+    explanation: "It holds the settings for opening a connection."
+  - id: u5-q019
+    answer: 2
+    explanation: "No password is stored in the program."
+  - id: u5-q020
+    answer: 1
+    explanation: "Secrets in source code are copied to everyone who gets the code."
+  - id: u5-q021
+    answer: 2
+    explanation: "The next Open can reuse it."
+  - id: u5-q022
+    answer: 3
+    explanation: "A new connection is closed until Open is called."
+    verify: output
+    verifyDb: true
+  - id: u5-q023
+    answer: 0
+    explanation: "The builder reads the Database keyword and gives it back through InitialCatalog."
+    verify: output
+  - id: u5-q024
+    answer: 2
+    explanation: "The error happens before any SQL is run."
+  - id: u5-q025
+    answer: 3
+    explanation: "It returns the number of rows affected."
+  - id: u5-q026
+    answer: 1
+    explanation: "It returns the first column of the first row."
+  - id: u5-q027
+    answer: 0
+    explanation: "This prevents SQL injection and quoting errors."
+  - id: u5-q028
+    answer: 1
+    explanation: "Three rows are in semester 4."
+    verify: output
+    verifyDb: true
+  - id: u5-q029
+    answer: 2
+    explanation: "The row exists and its value is NULL, so DBNull.Value is returned."
+    verify: output
+    verifyDb: true
+  - id: u5-q030
+    answer: 0
+    explanation: "No row was returned, so ExecuteScalar gives a null reference."
+    verify: output
+    verifyDb: true
+  - id: u5-q031
+    answer: 3
+    explanation: "For a SELECT, ExecuteNonQuery does not report a row count."
+    verify: output
+    verifyDb: true
+  - id: u5-q032
+    answer: 0
+    explanation: "COUNT of a column ignores NULL values."
+    verify: output
+    verifyDb: true
+  - id: u5-q033
+    answer: 3
+    explanation: "Read returns false when there are no more rows."
+  - id: u5-q034
+    answer: 1
+    explanation: "It streams rows from the server."
+  - id: u5-q035
+    answer: 2
+    explanation: "Read must be called first."
+  - id: u5-q036
+    answer: 1
+    explanation: "No student lives in Valsad."
+    verify: output
+    verifyDb: true
+  - id: u5-q037
+    answer: 3
+    explanation: "A second command cannot use the connection while the reader is open."
+    verify: output
+    verifyDb: true
+  - id: u5-q038
+    answer: 0
+    explanation: "Typed getters cannot return NULL. Test IsDBNull first."
+    verify: output
+    verifyDb: true
+  - id: u5-q039
+    answer: 2
+    explanation: "It takes the column number."
+  - id: u5-q040
+    answer: 1
+    explanation: "It links the two lifetimes."
+  - id: u5-q041
+    answer: 3
+    explanation: "Fill runs the SelectCommand."
+  - id: u5-q042
+    answer: 2
+    explanation: "It runs the insert, update and delete commands."
+  - id: u5-q043
+    answer: 0
+    explanation: "The SELECT must include a key."
+  - id: u5-q044
+    answer: 1
+    explanation: "The builder supplies the missing commands."
+  - id: u5-q045
+    answer: 0
+    explanation: "Fill opens a closed connection and closes it again."
+    verify: output
+    verifyDb: true
+  - id: u5-q046
+    answer: 3
+    explanation: "Fill leaves a connection as it found it."
+    verify: output
+    verifyDb: true
+  - id: u5-q047
+    answer: 2
+    explanation: "Update looks at RowState."
+  - id: u5-q048
+    answer: 0
+    explanation: "The generated WHERE clause compares original values."
+  - id: u5-q049
+    answer: 2
+    explanation: "It is supplied as a NuGet package."
+  - id: u5-q050
+    answer: 1
+    explanation: "Provider classes begin with Sql."
+  - id: u5-q051
+    answer: 3
+    explanation: "New work should use Microsoft.Data.SqlClient."
+  - id: u5-q052
+    answer: 3
+    explanation: "Encrypt is on by default in current versions."
+  - id: u5-q053
+    answer: 0
+    explanation: "Names in the command text are matched with parameter names."
+  - id: u5-q054
+    answer: 2
+    explanation: "AddWithValue can infer an unwanted type."
+  - id: u5-q055
+    answer: 0
+    explanation: "The parameter keeps the type and size given to Add."
+    verify: output
+  - id: u5-q056
+    answer: 1
+    explanation: "2627 is used for a repeated key."
+  - id: u5-q057
+    answer: 2
+    explanation: "Its classes begin with OleDb."
+  - id: u5-q058
+    answer: 1
+    explanation: "The ACE provider reads .accdb files."
+  - id: u5-q059
+    answer: 0
+    explanation: "The order of adding must match the order in the text."
+  - id: u5-q060
+    answer: 3
+    explanation: "OLE DB ignores names and uses the order."
+  - id: u5-q061
+    answer: 0
+    explanation: "OLE DB is a Windows technology."
+  - id: u5-q062
+    answer: 2
+    explanation: "For example Microsoft.ACE.OLEDB.12.0."
+  - id: u5-q063
+    answer: 0
+    explanation: "The process can load only a provider of its own bitness."
+  - id: u5-q064
+    answer: 3
+    explanation: "The dedicated provider is faster and supported."
+  - id: u5-q065
+    answer: 1
+    explanation: "It is an in-memory set of tables."
+  - id: u5-q066
+    answer: 0
+    explanation: "Rows are held in the Rows collection."
+  - id: u5-q067
+    answer: 3
+    explanation: "A changed Added row stays Added. An accepted row that is edited is Modified."
+    verify: output
+  - id: u5-q068
+    answer: 2
+    explanation: "Deleting an Added row removes it at once, so no change remains."
+    verify: output
+  - id: u5-q069
+    answer: 1
+    explanation: "A deleted accepted row stays in the table until AcceptChanges."
+    verify: output
+  - id: u5-q070
+    answer: 3
+    explanation: "The original version keeps the value from the last AcceptChanges."
+    verify: output
+  - id: u5-q071
+    answer: 1
+    explanation: "The filter hides rows in the view without removing them from the table."
+    verify: output
+  - id: u5-q072
+    answer: 0
+    explanation: "It names the parent and child columns."
+  - id: u5-q073
+    answer: 2
+    explanation: "Each column usually shows one field."
+  - id: u5-q074
+    answer: 0
+    explanation: "The old DataGrid class is not included in current .NET."
+  - id: u5-q075
+    answer: 3
+    explanation: "Set it to a table, view or binding source."
+  - id: u5-q076
+    answer: 2
+    explanation: "It is true by default."
+  - id: u5-q077
+    answer: 1
+    explanation: "This also removes the empty new row."
+  - id: u5-q078
+    answer: 0
+    explanation: "Saving needs Update or a command."
+  - id: u5-q079
+    answer: 3
+    explanation: "Setting e.Cancel keeps the user in the cell."
+  - id: u5-q080
+    answer: 1
+    explanation: "Formatting changes only the display."
+  - id: u5-q081
+    answer: 2
+    explanation: "Visual Studio writes the code into the designer file."
+  - id: u5-q082
+    answer: 0
+    explanation: "It keeps the current position."
+  - id: u5-q083
+    answer: 2
+    explanation: "It works with a BindingSource."
+  - id: u5-q084
+    answer: 1
+    explanation: "The binding describes where data goes, but it must still be loaded."
+  - id: u5-q085
+    answer: 3
+    explanation: "Hand edits there can be overwritten."
+  - id: u5-q086
+    answer: 1
+    explanation: "A save action must still call an update."
+  - id: u5-q087
+    answer: 0
+    explanation: "Runtime code makes each step visible."
+  - id: u5-q088
+    answer: 1
+    explanation: "Machine specific names break on other PCs."
+  - id: u5-q089
+    answer: 2
+    explanation: "DataSource and DataBindings are set in code."
+  - id: u5-q090
+    answer: 3
+    explanation: "The first argument is the control property."
+  - id: u5-q091
+    answer: 1
+    explanation: "DisplayMember is shown and ValueMember is the value behind it."
+  - id: u5-q092
+    answer: 2
+    explanation: "MoveNext moves the current position by one."
+    verify: output
+    verifyForms: true
+  - id: u5-q093
+    answer: 0
+    explanation: "Count reports only the rows that pass the filter."
+    verify: output
+    verifyForms: true
+  - id: u5-q094
+    answer: 3
+    explanation: "Bound controls follow the source."
+  - id: u5-q095
+    answer: 3
+    explanation: "EndEdit commits the pending edit."
+  - id: u5-q096
+    answer: 1
+    explanation: "SelectedValue returns the ValueMember of the chosen item."
+  - id: u5-q097
+    answer: 0
+    explanation: "It runs on the server."
+  - id: u5-q098
+    answer: 2
+    explanation: "The CommandText is then the procedure name."
+  - id: u5-q099
+    answer: 2
+    explanation: "The value is read after execution."
+  - id: u5-q100
+    answer: 1
+    explanation: "Add it before executing."
+  - id: u5-q101
+    answer: 0
+    explanation: "The procedure uses SET NOCOUNT ON, so no affected count is reported."
+    verify: output
+    verifyDb: true
+  - id: u5-q102
+    answer: 3
+    explanation: "Two students belong to department 2, which exists."
+    verify: output
+    verifyDb: true
+  - id: u5-q103
+    answer: 0
+    explanation: "The CHECK constraint rejects a negative balance and the transaction is rolled back."
+    verify: output
+    verifyDb: true
+  - id: u5-q104
+    answer: 3
+    explanation: "Both changes must succeed or neither."

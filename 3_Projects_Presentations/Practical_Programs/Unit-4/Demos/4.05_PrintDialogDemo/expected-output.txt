@@ -1,0 +1,3 @@
+Pages for the short report: 1
+More than one page for 100 lines: True
+Status after Cancel: Printing cancelled.

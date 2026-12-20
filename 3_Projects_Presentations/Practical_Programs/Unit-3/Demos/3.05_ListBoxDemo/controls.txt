@@ -1,0 +1,6 @@
+(form)	Form	ListBox demo	
+txtSubject	TextBox		(form)
+lstSubjects	ListBox		(form)
+btnAdd	Button	Add	(form)
+btnRemove	Button	Remove	(form)
+lblInfo	Label	Selected: (none)   Items: 3	(form)

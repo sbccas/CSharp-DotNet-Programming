@@ -1,0 +1,37 @@
+id: p5-21
+number: P5.21
+unit: 5
+projectType: winforms
+title: "Transfer between accounts in a transaction"
+topics: [c403-u5-t04, c403-u5-t03]
+difficulty: advanced
+problem: "Move money from one practice account to another so that both updates happen or neither does."
+objectives:
+  - "Begin, commit and roll back a SqlTransaction."
+  - "Attach every command to the transaction."
+requirements:
+  - "A balance can never become negative."
+  - "A failure between the two updates leaves the data unchanged."
+approach:
+  - "Open the connection, begin the transaction and run two updates."
+  - "Commit at the end; roll back in the catch block."
+explanation: "Without a transaction a failure between the two statements would create or destroy money. The CHECK constraint turns an overdraft into an error, which leads to the rollback."
+commonMistakes:
+  - "Forgetting to give the command the transaction, which raises an exception."
+  - "Catching the error and not rolling back."
+variations:
+  - "Let the user choose the two accounts."
+  - "Record each transfer in a history table inside the same transaction."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TransactionTransfer.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

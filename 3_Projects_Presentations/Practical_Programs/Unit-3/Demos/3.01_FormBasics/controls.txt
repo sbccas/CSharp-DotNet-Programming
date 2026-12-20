@@ -1,0 +1,6 @@
+(form)	Form	Student Portal	
+lblName	Label	Name:	(form)
+txtName	TextBox		(form)
+btnGreet	Button	Greet	(form)
+btnClose	Button	Close	(form)
+lstLog	ListBox		(form)

@@ -1,0 +1,7 @@
+101 | Asha Patel | Surat | 78.50
+102 | Ravi Shah | Navsari | 64.00
+103 | Neha Desai | Surat | 91.00
+104 | Imran Khan | Bardoli | Absent
+105 | Meena Joshi | (not given) | 55.25
+106 | Kiran Modi | Surat | 38.00
+Summary: 6 rows read, 2 with a missing value (NULL).

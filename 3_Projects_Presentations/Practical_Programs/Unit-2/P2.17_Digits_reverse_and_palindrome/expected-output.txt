@@ -1,0 +1,4 @@
+Enter a positive whole number: 1331
+Sum of digits: 8
+Reversed:      1331
+Palindrome

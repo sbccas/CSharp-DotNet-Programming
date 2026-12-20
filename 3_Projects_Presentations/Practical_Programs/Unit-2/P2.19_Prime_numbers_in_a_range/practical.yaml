@@ -1,0 +1,47 @@
+id: p2-19
+number: P2.19
+title: Prime numbers in a range
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: Read a lower and an upper limit and display all prime numbers in that range and their count.
+objectives:
+  - Use a loop inside a method that is called from another loop.
+  - Leave a loop early with return.
+  - Reduce the number of tests with a better limit.
+approach:
+  - 'Write IsPrime(n): numbers below 2 are not prime.'
+  - Test divisors d from 2 while d * d <= n; if one divides n, return false.
+  - In Main, call IsPrime for every number in the range.
+  - Count and print the primes.
+explanation: >-
+  If n has a divisor larger than its square root, it also has one smaller than the square root, so testing up to d * d
+  <= n is enough. For n = 97 only the divisors 2 to 9 are tested instead of 95 numbers. return false leaves the method
+  at once.
+commonMistakes:
+  - Treating 1 as a prime number.
+  - Printing "prime" inside the loop after the first divisor that does not divide n.
+variations:
+  - Print the first 20 prime numbers.
+  - Print pairs of primes that differ by 2.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      10
+      50
+    expectedOutputFile: expected-output.txt
+  - input: |
+      20
+      22
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      9
+      3
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,7 @@
+{
+  "suite": true,
+  "windowsForms": true,
+  "buildOnly": "App/MenuStripDemo.csproj",
+  "project": "Harness/Harness.csproj",
+  "picture": "2_Lecture_Notes/Unit-4/images/4-06-form.png"
+}

@@ -1,0 +1,366 @@
+# Unit 4 SELF-ASSESSMENT PRACTICE answers (draft) - Course 403 C#.NET
+# This is NOT the faculty answer key and NOT examination material. Unapproved academic draft (P-15).
+# Publication status: NOT approved. Kept out of Git (.gitignore) and used only by the local review build (P-18).
+# answer = 0-based option index (a list for multiple-answer questions).
+unit: 4
+classification: self-assessment-practice
+status: draft
+approvedForPublication: false
+questionBank: 5_QuestionBank/Unit-4/mcq.yaml
+answers:
+  - id: u4-q001
+    answer: 1
+    explanation: "It is a modal dialog."
+  - id: u4-q002
+    answer: 3
+    explanation: "SafeFileName has no folder."
+  - id: u4-q003
+    answer: 1
+    explanation: "Pairs of description and pattern."
+  - id: u4-q004
+    answer: 3
+    explanation: "Then read FileNames."
+  - id: u4-q005
+    answer: 1
+    explanation: "It only returns the path."
+  - id: u4-q006
+    answer: 1
+    explanation: "File dialogs return OK or Cancel."
+  - id: u4-q007
+    answer: 2
+    explanation: "RootFolder belongs to FolderBrowserDialog."
+  - id: u4-q008
+    answer: 3
+    explanation: "It returns a path for saving."
+  - id: u4-q009
+    answer: 0
+    explanation: "It is true by default."
+  - id: u4-q010
+    answer: 1
+    explanation: "Used with AddExtension."
+  - id: u4-q011
+    answer: 1
+    explanation: "The program must write the file."
+  - id: u4-q012
+    answer: 2
+    explanation: "It creates or replaces the file."
+  - id: u4-q013
+    answer: 1
+    explanation: "UnauthorizedAccessException should also be handled."
+  - id: u4-q014
+    answer: 1
+    explanation: "Cancel means no action."
+  - id: u4-q015
+    answer: 1
+    explanation: "It lists installed fonts."
+  - id: u4-q016
+    answer: 2
+    explanation: "Type System.Drawing.Font."
+  - id: u4-q017
+    answer: 2
+    explanation: "Then read Color."
+  - id: u4-q018
+    answer: 2
+    explanation: "Values are in points."
+  - id: u4-q019
+    answer: 1
+    explanation: "Font is immutable; create a new one."
+  - id: u4-q020
+    answer: 2
+    explanation: "Set ShowApply = true."
+  - id: u4-q021
+    answer: 0
+    explanation: "Apply the font only then."
+  - id: u4-q022
+    answer: 1
+    explanation: "It returns a Color."
+  - id: u4-q023
+    answer: 0
+    explanation: "Assign it to a control property."
+  - id: u4-q024
+    answer: 1
+    explanation: "AllowFullOpen only permits opening it."
+  - id: u4-q025
+    answer: 2
+    explanation: "FromArgb(r, g, b)."
+  - id: u4-q026
+    answer: 0
+    explanation: "Color is a struct."
+  - id: u4-q027
+    answer: 0
+    explanation: "An int array."
+  - id: u4-q028
+    answer: 3
+    explanation: "ForeColor is the text colour."
+  - id: u4-q029
+    answer: 3
+    explanation: "It raises PrintPage."
+  - id: u4-q030
+    answer: 1
+    explanation: "e.Graphics draws the page."
+  - id: u4-q031
+    answer: 2
+    explanation: "Set it to true."
+  - id: u4-q032
+    answer: 0
+    explanation: "Drawing is done by the document."
+  - id: u4-q033
+    answer: 1
+    explanation: "It needs the same Document."
+  - id: u4-q034
+    answer: 1
+    explanation: "The program calls document.Print()."
+  - id: u4-q035
+    answer: 0
+    explanation: "With a font, brush and position."
+  - id: u4-q036
+    answer: 0
+    explanation: "It docks at the top."
+  - id: u4-q037
+    answer: 0
+    explanation: "Entries can have DropDownItems."
+  - id: u4-q038
+    answer: 0
+    explanation: "Each menu item has DropDownItems."
+  - id: u4-q039
+    answer: 2
+    explanation: "Keys.Control combined with Keys.S."
+  - id: u4-q040
+    answer: 0
+    explanation: "&File gives Alt+F."
+  - id: u4-q041
+    answer: 1
+    explanation: "Assign it to ContextMenuStrip of a control."
+  - id: u4-q042
+    answer: 0
+    explanation: "Use Checked or CheckOnClick."
+  - id: u4-q043
+    answer: 3
+    explanation: "It holds tool items."
+  - id: u4-q044
+    answer: 0
+    explanation: "It raises Click."
+  - id: u4-q045
+    answer: 1
+    explanation: "AutoToolTip uses Text otherwise."
+  - id: u4-q046
+    answer: 3
+    explanation: "ToolStripItemDisplayStyle."
+  - id: u4-q047
+    answer: 3
+    explanation: "There is also a ComboBox item."
+  - id: u4-q048
+    answer: 0
+    explanation: "Its default Dock is Top."
+  - id: u4-q049
+    answer: 1
+    explanation: "ToolStrip.Items."
+  - id: u4-q050
+    answer: 1
+    explanation: "It docks at the bottom."
+  - id: u4-q051
+    answer: 0
+    explanation: "It is added to Items."
+  - id: u4-q052
+    answer: 0
+    explanation: "Spring = true."
+  - id: u4-q053
+    answer: 2
+    explanation: "Set Minimum, Maximum, Value."
+  - id: u4-q054
+    answer: 0
+    explanation: "Any event handler may set Text."
+  - id: u4-q055
+    answer: 2
+    explanation: "StatusStrip.SizingGrip."
+  - id: u4-q056
+    answer: 3
+    explanation: "Questions use dialogs."
+  - id: u4-q057
+    answer: 0
+    explanation: "It ignores Location."
+  - id: u4-q058
+    answer: 2
+    explanation: "TopDown or BottomUp."
+  - id: u4-q059
+    answer: 2
+    explanation: "True by default."
+  - id: u4-q060
+    answer: 1
+    explanation: "The panel decides positions."
+  - id: u4-q061
+    answer: 0
+    explanation: "An extender of the panel."
+  - id: u4-q062
+    answer: 2
+    explanation: "As for Panel."
+  - id: u4-q063
+    answer: 1
+    explanation: "Margin separates neighbours."
+  - id: u4-q064
+    answer: 0
+    explanation: "Its Text is the caption."
+  - id: u4-q065
+    answer: 3
+    explanation: "Panel has AutoScroll."
+  - id: u4-q066
+    answer: 2
+    explanation: "Groups follow the parent."
+  - id: u4-q067
+    answer: 0
+    explanation: "They are its children."
+  - id: u4-q068
+    answer: 2
+    explanation: "Every Control has Controls."
+  - id: u4-q069
+    answer: 2
+    explanation: "Dock fills that edge."
+  - id: u4-q070
+    answer: 3
+    explanation: "Enabled only disables."
+  - id: u4-q071
+    answer: 3
+    explanation: "Panel1 and Panel2."
+  - id: u4-q072
+    answer: 0
+    explanation: "Horizontal splitter."
+  - id: u4-q073
+    answer: 2
+    explanation: "In pixels."
+  - id: u4-q074
+    answer: 0
+    explanation: "The panels stay usable."
+  - id: u4-q075
+    answer: 0
+    explanation: "FixedPanel = Panel1 or Panel2."
+  - id: u4-q076
+    answer: 0
+    explanation: "The other panel fills the space."
+  - id: u4-q077
+    answer: 1
+    explanation: "Each panel has its own collection."
+  - id: u4-q078
+    answer: 3
+    explanation: "Pages are TabPage objects."
+  - id: u4-q079
+    answer: 3
+    explanation: "TabControl.TabPages."
+  - id: u4-q080
+    answer: 0
+    explanation: "Also SelectedIndex."
+  - id: u4-q081
+    answer: 0
+    explanation: "Selecting can cancel before it."
+  - id: u4-q082
+    answer: 2
+    explanation: "e.Cancel = true."
+  - id: u4-q083
+    answer: 1
+    explanation: "The controls remain in memory."
+  - id: u4-q084
+    answer: 1
+    explanation: "TabAlignment.Bottom."
+  - id: u4-q085
+    answer: 1
+    explanation: "Each control is in a cell."
+  - id: u4-q086
+    answer: 1
+    explanation: "Percentages of the remaining space."
+  - id: u4-q087
+    answer: 2
+    explanation: "Column first, then row."
+  - id: u4-q088
+    answer: 0
+    explanation: "SetColumnSpan(control, 2)."
+  - id: u4-q089
+    answer: 0
+    explanation: "It follows the cell size."
+  - id: u4-q090
+    answer: 0
+    explanation: "ColumnStyle and RowStyle objects."
+  - id: u4-q091
+    answer: 3
+    explanation: "Layout without calculations."
+  - id: u4-q092
+    answer: 1
+    explanation: "Cancel leaves no chosen file."
+  - id: u4-q093
+    answer: 2
+    explanation: "Each description and pattern pair is one entry in the list."
+    verify: output
+    verifyForms: true
+  - id: u4-q094
+    answer: 0
+    explanation: "It is on by default and should be left on."
+  - id: u4-q095
+    answer: 3
+    explanation: "The dialog only gives the path; writing can still fail."
+  - id: u4-q096
+    answer: 3
+    explanation: "Apply the font only after OK."
+  - id: u4-q097
+    answer: 1
+    explanation: "Accessibility needs enough contrast."
+  - id: u4-q098
+    answer: 0
+    explanation: "HasMorePages asks for another page."
+  - id: u4-q099
+    answer: 2
+    explanation: "Reset the printing position before each print job."
+  - id: u4-q100
+    answer: 1
+    explanation: "The separator is not counted here because only menu items are listed."
+    verify: output
+    verifyForms: true
+  - id: u4-q101
+    answer: 0
+    explanation: "Opening runs just before the menu appears."
+  - id: u4-q102
+    answer: 2
+    explanation: "ShortcutKeys handles the key combination."
+  - id: u4-q103
+    answer: 3
+    explanation: "A toolbar gives quick access to frequent actions."
+  - id: u4-q104
+    answer: 0
+    explanation: "A hint explains an icon."
+  - id: u4-q105
+    answer: 2
+    explanation: "Status and progress keep the user informed."
+  - id: u4-q106
+    answer: 1
+    explanation: "A spring label stretches to fill the strip."
+  - id: u4-q107
+    answer: 3
+    explanation: "A FlowLayoutPanel places children itself, so the second button sits to the right of the first."
+    verify: output
+    verifyForms: true
+  - id: u4-q108
+    answer: 3
+    explanation: "A flow panel arranges and wraps its children."
+  - id: u4-q109
+    answer: 1
+    explanation: "A disabled container disables its children."
+    verify: output
+    verifyForms: true
+  - id: u4-q110
+    answer: 2
+    explanation: "One container controls the whole section."
+  - id: u4-q111
+    answer: 0
+    explanation: "It gives two panels with a movable divider."
+  - id: u4-q112
+    answer: 1
+    explanation: "The fixed panel keeps its size."
+  - id: u4-q113
+    answer: 0
+    explanation: "Tabs show one group at a time."
+  - id: u4-q114
+    answer: 3
+    explanation: "These events can cancel the change of page."
+  - id: u4-q115
+    answer: 2
+    explanation: "Rows and columns keep alignment while sharing space."
+  - id: u4-q116
+    answer: 0
+    explanation: "Dock fills the cell."

@@ -1,0 +1,36 @@
+id: p2-38
+number: P2.38
+title: Bracket checker with Stack<T>
+unit: 2
+topics:
+  - c403-u2-t06
+  - c403-u2-t07
+difficulty: advanced
+projectType: console
+problem: Check whether the brackets (), [] and {} in an expression are balanced and correctly nested.
+objectives:
+  - Use Push, Pop and Count of a Stack<T>.
+  - Recognise a last-in, first-out problem.
+  - Test the empty stack before Pop.
+approach:
+  - Push every opening bracket.
+  - For a closing bracket, pop the last opening bracket and compare the pair.
+  - Fail if the stack is empty or the pair does not match.
+  - At the end the stack must be empty.
+explanation: >-
+  The bracket opened last must be closed first, and that is exactly the order of a stack. Two kinds of error are easy to
+  forget - a closing bracket without an opening one, which meets an empty stack, and an opening bracket that is never
+  closed, which remains on the stack at the end.
+commonMistakes:
+  - Only counting the brackets. Then ")(" and "(]" look correct.
+  - Calling Pop on an empty stack, which throws an InvalidOperationException.
+variations:
+  - Report the position of the first error.
+  - Use a stack to reverse a word.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

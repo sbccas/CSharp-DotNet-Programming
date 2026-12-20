@@ -1,0 +1,37 @@
+id: p4-06
+number: P4.06
+title: "Theme colour chooser"
+unit: 4
+topics:
+  - c403-u4-t04
+difficulty: beginner
+projectType: winforms
+problem: "Change the background colour of a panel with ColorDialog and keep the text readable on any colour."
+objectives:
+  - "Use ColorDialog with custom colours."
+  - "Choose black or white text from the brightness of the background."
+requirements:
+  - "The text colour follows the background."
+  - "Cancel keeps the earlier colour."
+  - "The colour is shown as a hexadecimal code."
+approach:
+  - "Lay out the form: a panel with sample text and a Choose colour button."
+  - "btnColour, Click: Show ColorDialog and apply the choice."
+explanation: "Green looks much brighter to the eye than blue, so the three parts are weighted before the text colour is chosen. This gives readable text on light and dark backgrounds."
+commonMistakes:
+  - "Leaving black text on a dark colour."
+  - "Assigning dialog.Color without checking the result."
+variations:
+  - "Apply the colour to the whole form."
+  - "Offer three preset themes."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ThemeColourChooser.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

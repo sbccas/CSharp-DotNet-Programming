@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="s9-exceptions-title s9-exceptions-desc">
+<title id="s9-exceptions-title">Order of execution in a try statement</title>
+<desc id="s9-exceptions-desc">Upper path, no exception: the whole try block runs, the catch blocks are skipped, finally runs, and the program continues. Lower path, exception: the try block stops at the failing statement, the first matching catch block runs, finally runs, and the program continues.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="s9-exceptions-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="300" fill="var(--surface,#ffffff)"/>
+<text class="dg-t dg-b" x="20" y="38" text-anchor="start">No exception</text>
+<rect class="dg-ok" x="20" y="50" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="99" y="81.5" text-anchor="middle">try</text>
+<text class="dg-t dg-s" x="99" y="99.5" text-anchor="middle">runs completely</text>
+<rect class="dg-dash" x="207" y="50" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="286" y="81.5" text-anchor="middle">catch</text>
+<text class="dg-t dg-s" x="286" y="99.5" text-anchor="middle">skipped</text>
+<path class="dg-line" d="M180 85 L203 85" marker-end="url(#s9-exceptions-arrow)"/>
+<rect class="dg-accent" x="394" y="50" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="473" y="81.5" text-anchor="middle">finally</text>
+<text class="dg-t dg-s" x="473" y="99.5" text-anchor="middle">runs</text>
+<path class="dg-line" d="M367 85 L390 85" marker-end="url(#s9-exceptions-arrow)"/>
+<rect class="dg-plain" x="581" y="50" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="660" y="81.5" text-anchor="middle">next statement</text>
+<text class="dg-t dg-s" x="660" y="99.5" text-anchor="middle">runs</text>
+<path class="dg-line" d="M554 85 L577 85" marker-end="url(#s9-exceptions-arrow)"/>
+<text class="dg-t dg-b" x="20" y="178" text-anchor="start">Exception</text>
+<rect class="dg-warn" x="20" y="190" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="99" y="221.5" text-anchor="middle">try</text>
+<text class="dg-t dg-s" x="99" y="239.5" text-anchor="middle">stops at the error</text>
+<rect class="dg-primary" x="207" y="190" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="286" y="221.5" text-anchor="middle">catch</text>
+<text class="dg-t dg-s" x="286" y="239.5" text-anchor="middle">first match runs</text>
+<path class="dg-line" d="M180 225 L203 225" marker-end="url(#s9-exceptions-arrow)"/>
+<rect class="dg-accent" x="394" y="190" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="473" y="221.5" text-anchor="middle">finally</text>
+<text class="dg-t dg-s" x="473" y="239.5" text-anchor="middle">runs</text>
+<path class="dg-line" d="M367 225 L390 225" marker-end="url(#s9-exceptions-arrow)"/>
+<rect class="dg-plain" x="581" y="190" width="158" height="70" rx="10"/>
+<text class="dg-t dg-b" x="660" y="221.5" text-anchor="middle">next statement</text>
+<text class="dg-t dg-s" x="660" y="239.5" text-anchor="middle">runs</text>
+<path class="dg-line" d="M554 225 L577 225" marker-end="url(#s9-exceptions-arrow)"/>
+</svg>

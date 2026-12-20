@@ -1,0 +1,36 @@
+id: p2-27
+number: P2.27
+title: Bubble sort and Array.Sort
+unit: 2
+topics:
+  - c403-u2-t04
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: Sort an array with bubble sort, print the array after each pass, and check the result against Array.Sort.
+objectives:
+  - Exchange neighbouring elements.
+  - Stop early when a pass makes no exchange.
+  - Use the library method in real programs.
+approach:
+  - In each pass compare every pair of neighbours and exchange them if they are in the wrong order.
+  - After pass 1 the largest element is at the end, after pass 2 the second largest, and so on.
+  - Stop when a pass makes no exchange.
+  - Sort a copy with Array.Sort and compare both arrays.
+explanation: >-
+  Bubble sort is a teaching algorithm. It is easy to understand but slow for large arrays. Array.Sort is the method to
+  use in real programs; it uses a different and much faster algorithm, and this program compares only the results, not
+  the way they are reached.
+commonMistakes:
+  - Letting the inner loop run to data.Length - 1 inclusive. data[i + 1] is then outside the array.
+  - Sorting the only copy of the data when the original order is still needed.
+variations:
+  - Sort in descending order.
+  - Write selection sort and count the exchanges of both methods.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

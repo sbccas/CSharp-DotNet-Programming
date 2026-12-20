@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/base';
+import { units } from '../lib/syllabus';
+---
+
+<BaseLayout title="Page not found" description="The page you were looking for does not exist." noindex>
+  <div class="container-wide py-20 text-center">
+    <p class="font-mono text-6xl font-bold text-primary">404</p>
+    <h1 class="mt-4 text-3xl font-bold text-ink">Page not found</h1>
+    <p class="mx-auto mt-3 max-w-xl text-muted">
+      This page does not exist, or the lesson has not been published yet. Try search, or pick a unit below.
+    </p>
+    <ul class="mx-auto mt-8 grid max-w-2xl gap-2 text-left sm:grid-cols-2">
+      <li>
+        <a href={withBase()}>Home</a>
+      </li>
+      <li>
+        <a href={withBase('syllabus/')}>Syllabus overview</a>
+      </li>
+      {units.map((u) => (
+        <li>
+          <a href={withBase(`unit-${u.number}/`)}>
+            Unit {u.number}: {u.officialTitle}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

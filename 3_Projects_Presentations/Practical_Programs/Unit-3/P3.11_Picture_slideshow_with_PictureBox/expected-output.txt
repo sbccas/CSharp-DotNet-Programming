@@ -1,0 +1,5 @@
+Start: 1 of 3: Sunrise
+Previous from first: 3 of 3: Sea
+Next twice: 2 of 3: Garden
+Image size: {Width=120, Height=80}
+Mode: Zoom

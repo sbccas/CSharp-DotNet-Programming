@@ -1,0 +1,94 @@
+---
+import AssemblyExplorer from '../../../components/labs/l01/AssemblyExplorer';
+import ClrExplorer from '../../../components/labs/l01/ClrExplorer';
+import CtsClsExplorer from '../../../components/labs/l01/CtsClsExplorer';
+import JourneyExplorer from '../../../components/labs/l01/JourneyExplorer';
+import LanguagesExplorer from '../../../components/labs/l01/LanguagesExplorer';
+import LabLayout from '../../../layouts/LabLayout.astro';
+import { withBase } from '../../../lib/base';
+import { isLabBuilt, labPath } from '../../../lib/labs';
+import { lessonLinksByTopic } from '../../../lib/lessons';
+import { LAB_ID, MODULES, type LabModule } from '../../../labs/l01/modules';
+import { REF } from '../../../labs/l01/references';
+
+export function getStaticPaths() {
+  if (!isLabBuilt(LAB_ID)) return [];
+  return MODULES.map((m) => ({ params: { lab: LAB_ID.toLowerCase(), module: m.slug }, props: { module: m } }));
+}
+
+const { module } = Astro.props as { module: LabModule };
+const i = MODULES.findIndex((m) => m.slug === module.slug);
+const prev = MODULES[i - 1];
+const next = MODULES[i + 1];
+const links = await lessonLinksByTopic();
+const related = module.topics.map((t) => links.get(t)).filter((l) => l !== undefined);
+const refs: Record<string, (typeof REF)[keyof typeof REF][]> = {
+  compilation: [REF.managedExecution, REF.compilationConfig, REF.readyToRun, REF.nativeAot, REF.ecma335],
+  clr: [REF.clr, REF.managedExecution, REF.gc, REF.exceptions, REF.ecma335],
+  'cts-cls': [REF.cts, REF.builtInTypes, REF.languageIndependence, REF.ecma335],
+  languages: [REF.languageIndependence, REF.vbOverview, REF.fsharpOverview, REF.ecma335],
+  'assembly-il': [REF.assemblies, REF.manifest, REF.metadata, REF.opcodes, REF.ecma335],
+};
+---
+
+<LabLayout
+  title={`Lab ${LAB_ID}: ${module.title}`}
+  description={`${module.summary} Lab ${LAB_ID}, module ${String.fromCharCode(65 + i)}.`}
+  module={module.slug}
+>
+  <div class="container-wide mt-6 pb-12">
+    <h1 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+      <span class="text-primary">{`${String.fromCharCode(65 + i)}. `}</span>
+      {module.title}
+    </h1>
+    <p class="mt-2 max-w-3xl text-muted">{module.summary}</p>
+    <div class="mt-6" data-lab-island={module.slug}>
+      {module.slug === 'compilation' && <JourneyExplorer client:load />}
+      {module.slug === 'clr' && <ClrExplorer client:load />}
+      {module.slug === 'cts-cls' && <CtsClsExplorer client:load />}
+      {module.slug === 'languages' && <LanguagesExplorer client:load />}
+      {module.slug === 'assembly-il' && <AssemblyExplorer client:load />}
+    </div>
+    <noscript>
+      <p class="mt-4 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm">This interactive module needs JavaScript.</p>
+    </noscript>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      {related.length > 0 && (
+        <section aria-labelledby="mod-related" data-related-lessons>
+          <h2 id="mod-related" class="text-lg font-semibold text-ink">
+            Related lessons
+          </h2>
+          <ul class="mt-2 space-y-1 text-sm">
+            {related.map((l) => (
+              <li>
+                <a href={withBase(l!.href)}>
+                  {l!.code} {l!.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <section aria-labelledby="mod-refs">
+        <h2 id="mod-refs" class="text-lg font-semibold text-ink">
+          References
+        </h2>
+        <ul class="mt-2 space-y-1 text-sm">
+          {refs[module.slug].map((r) => (
+            <li>
+              <a href={r.url} rel="noopener" target="_blank">
+                {r.title}
+              </a>{' '}
+              <span class="text-muted">({r.publisher})</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+    <nav class="mt-10 flex flex-wrap justify-between gap-3 border-t border-line pt-4 text-sm" aria-label="Lab modules">
+      {prev ? <a href={withBase(labPath(LAB_ID, prev.slug))}>← {prev.title}</a> : <a href={withBase(labPath(LAB_ID))}>← Lab overview</a>}
+      {next ? <a href={withBase(labPath(LAB_ID, next.slug))}>{next.title} →</a> : <a href={withBase(labPath(LAB_ID))}>Lab overview →</a>}
+    </nav>
+  </div>
+</LabLayout>

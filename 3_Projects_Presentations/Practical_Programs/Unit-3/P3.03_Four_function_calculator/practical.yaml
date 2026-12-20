@@ -1,0 +1,38 @@
+id: p3-03
+number: P3.03
+title: "Four function calculator"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t04
+difficulty: beginner
+projectType: winforms
+problem: "Add, subtract, multiply or divide two numbers entered in text boxes."
+objectives:
+  - "Use one handler for four buttons."
+  - "Handle invalid numbers and division by zero."
+requirements:
+  - "Accept decimal numbers."
+  - "Division by zero shows a message."
+  - "The operator comes from the clicked button."
+approach:
+  - "Lay out the form: two number boxes, four operator buttons in a row and a result label."
+  - "btnAdd to btnDivide, Click: One shared handler reads the numbers and applies the operator held in the button text."
+explanation: "The sender parameter says which button raised Click, so one method serves all four. decimal keeps money style values exact, and dividing a decimal by zero would throw, so the program checks first."
+commonMistakes:
+  - "Writing four nearly identical handlers."
+  - "Using int and losing the fraction of a division."
+variations:
+  - "Add a percentage button."
+  - "Keep a history in a ListBox."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/FourFunctionCalculator.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

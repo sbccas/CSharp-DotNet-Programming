@@ -1,0 +1,4 @@
+Only tab: Note 1
+Three: Note 1, Note 2, Note 3
+After closing the second: Note 1, Note 3
+Next number: Note 1, Note 3, Note 4

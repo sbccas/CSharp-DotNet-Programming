@@ -1,0 +1,4 @@
+(form)	Form	PictureBox demo	
+picView	PictureBox		(form)
+cboMode	ComboBox	Zoom	(form)
+lblStatus	Label	Sample picture drawn in code	(form)

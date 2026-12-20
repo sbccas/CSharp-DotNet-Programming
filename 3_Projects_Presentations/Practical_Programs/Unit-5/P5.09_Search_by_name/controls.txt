@@ -1,0 +1,5 @@
+(form)	Form	Search by name	
+txtName	TextBox		(form)
+btnSearch	Button	Search	(form)
+dgvResult	DataGridView		(form)
+lblCount	Label	Type part of a name.	(form)

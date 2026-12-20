@@ -1,0 +1,2 @@
+Temperature in Celsius: hot
+That is not a number.

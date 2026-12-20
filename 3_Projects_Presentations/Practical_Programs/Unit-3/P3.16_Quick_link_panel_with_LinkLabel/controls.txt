@@ -1,0 +1,5 @@
+(form)	Form	Study links	
+lnkDocs	LinkLabel	C# documentation	(form)
+lnkForms	LinkLabel	Windows Forms guide	(form)
+lnkData	LinkLabel	ADO.NET overview	(form)
+lblAddress	Label	Click a link.	(form)

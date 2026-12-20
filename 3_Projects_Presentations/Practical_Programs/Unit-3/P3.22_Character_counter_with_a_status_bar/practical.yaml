@@ -1,0 +1,37 @@
+id: p3-22
+number: P3.22
+title: "Character counter with a status bar"
+unit: 3
+topics:
+  - c403-u3-t17
+  - c403-u3-t02
+difficulty: beginner
+projectType: winforms
+problem: "Count characters and words while the user types and show them in a status strip. The legacy StatusBar is replaced by StatusStrip in modern .NET."
+objectives:
+  - "Use status labels on a StatusStrip."
+  - "Update them from TextChanged."
+requirements:
+  - "Words are separated by spaces or line breaks."
+  - "Warn when more than 50 characters are typed."
+approach:
+  - "Lay out the form: a multi-line text box and a status strip with two labels."
+  - "txtText, TextChanged: Count and show characters and words."
+explanation: "RemoveEmptyEntries discards the empty strings that appear between two spaces, so extra spaces do not count as words."
+commonMistakes:
+  - "Counting spaces to find the number of words."
+  - "Putting ordinary labels at the bottom that do not stay there when the form is resized."
+variations:
+  - "Count sentences."
+  - "Show the cursor position."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/CharacterCounterWithAStatusBar.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,6 @@
+At start: Marks missing or invalid: 3
+Two entered: Marks missing or invalid: 1
+101 is refused: Marks missing or invalid: 1
+All valid: Total: 245 of 300
+Instances of the control: 3
+Caption of the second: DBMS

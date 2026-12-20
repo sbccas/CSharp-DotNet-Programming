@@ -1,0 +1,43 @@
+id: p2-18
+number: P2.18
+title: Factorial and overflow
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t01
+difficulty: intermediate
+projectType: console
+problem: >-
+  Calculate the factorials of 1 to a given number with an int variable and detect the point at which the result no
+  longer fits. Continue with long and report its limit as well.
+objectives:
+  - Build a product in a loop.
+  - Detect overflow with checked.
+  - Choose a larger type when a result grows quickly.
+approach:
+  - Read n from 1 to 25.
+  - Multiply step by step in a checked expression.
+  - When an OverflowException occurs, report the largest factorial that fits.
+  - Do this for int and then for long.
+explanation: >-
+  12! is the largest factorial that fits in an int and 20! the largest that fits in a long. Without checked, integer
+  arithmetic in a default project wraps around silently and prints a wrong number. checked turns the problem into an
+  OverflowException that the program can handle.
+commonMistakes:
+  - Starting the product with 0. Every result is then 0.
+  - Trusting a negative or strange factorial instead of recognising an overflow.
+variations:
+  - Use System.Numerics.BigInteger and print 50!.
+  - Remove checked and compare the output for 13!.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      5
+    expectedOutputFile: expected-output.txt
+  - input: |
+      22
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

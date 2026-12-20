@@ -1,0 +1,3 @@
+Summary: 3 students, average 74.7, 2 bad lines.
+Second row: Ravi 64
+Empty file: No marks found, 0 bad lines.

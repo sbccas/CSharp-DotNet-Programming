@@ -1,0 +1,38 @@
+id: p2-04
+number: P2.04
+title: Absent students with nullable marks
+unit: 2
+topics:
+  - c403-u2-t01
+  - c403-u2-t04
+difficulty: intermediate
+projectType: console
+problem: >-
+  Some students were absent, so they have no marks. Store the marks in an int? array, count the absent students and
+  calculate the average of the students who were present.
+objectives:
+  - Use a nullable value type for a missing value.
+  - Test HasValue before reading Value.
+  - Use the ?? operator to show a replacement text or value.
+approach:
+  - Store marks in an int? array; null means absent.
+  - Visit each element. If HasValue is false, count an absent student.
+  - Otherwise add Value to the total and count a present student.
+  - Print the average only if at least one student was present.
+explanation: >-
+  An int cannot say "no value", and 0 would be wrong because a present student can score 0. int? is short for
+  Nullable<int>; it holds either an int or null. Reading Value when HasValue is false throws an
+  InvalidOperationException, so the program tests first. The cast to double in the average prevents integer division.
+commonMistakes:
+  - Storing 0 or -1 for an absent student and then including it in the average.
+  - Reading marks[i].Value without a test.
+variations:
+  - Print the roll numbers of the absent students.
+  - Use marks[i] ?? 0 to calculate the total with absent students counted as zero, and compare the averages.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

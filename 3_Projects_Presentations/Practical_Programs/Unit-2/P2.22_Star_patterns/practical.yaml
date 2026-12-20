@@ -1,0 +1,42 @@
+id: p2-22
+number: P2.22
+title: Star patterns
+unit: 2
+topics:
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: Read the number of rows and print a right-angled triangle, an inverted triangle and a pyramid of stars.
+objectives:
+  - 'Use nested loops: the outer loop for rows, the inner loops for characters in a row.'
+  - Derive the number of spaces and stars from the row number.
+  - Draw a pattern table before coding.
+approach:
+  - 'Triangle: row r has r stars.'
+  - 'Inverted triangle: row r has rows - r + 1 stars.'
+  - 'Pyramid: row r has rows - r spaces and 2 * r - 1 stars.'
+  - End every row with Console.WriteLine().
+explanation: >-
+  The outer loop selects the row and the inner loop prints the characters of this row. Writing down the number of spaces
+  and stars for rows 1, 2 and 3 shows the formulas. Console.Write stays on the same line and Console.WriteLine ends it.
+commonMistakes:
+  - Using Console.WriteLine for each star, which prints the stars below each other.
+  - Using the same variable for both loops.
+variations:
+  - Print a diamond by adding an inverted pyramid.
+  - Print a hollow square.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      4
+    expectedOutputFile: expected-output.txt
+  - input: |
+      1
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      40
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

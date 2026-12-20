@@ -1,0 +1,4 @@
+Students: 6
+Highest marks: 91.00
+Average marks: 65.35
+Highest in semester 6, department 1: none

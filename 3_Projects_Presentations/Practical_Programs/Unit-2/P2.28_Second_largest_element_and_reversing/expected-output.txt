@@ -1,0 +1,4 @@
+45 91 67 91 88 -> second largest: 88
+-5 -2 -9 -> second largest: -5
+7 7 7 -> second largest: does not exist
+Reversed: 5 4 3 2 1

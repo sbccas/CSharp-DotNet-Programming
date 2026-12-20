@@ -1,0 +1,50 @@
+id: mp-01
+number: MP.01
+title: "Student Information and Grade Calculator"
+unit: 4
+topics:
+  - c403-u3-t02
+  - c403-u3-t06
+  - c403-u3-t14
+  - c403-u3-t17
+  - c403-u4-t06
+difficulty: intermediate
+projectType: winforms
+problem: "Build a form that records fictional students with their marks in three subjects, validates every input, calculates the result and lists all records, with a reset and no database."
+objectives:
+  - "Combine several input controls with complete validation."
+  - "Separate the grade rules from the form."
+  - "Show structured results in a list and a status strip."
+requirements:
+  - "Inputs: roll number, name, semester and marks in three subjects."
+  - "Roll numbers are whole numbers above 0 and may not repeat."
+  - "Marks are whole numbers from 0 to 100."
+  - "A student passes only with 35 or more in every subject; grades are A from 75, B from 60, C from 45 and D otherwise."
+  - "Results are shown in a list with total, percentage, result and grade."
+  - "Clear form keeps the records; Reset all asks for confirmation and removes them."
+  - "Records are kept only while the program runs. Use fictional data only."
+approach:
+  - "Architecture: MainForm handles input, messages and the list; GradeRules holds the calculation and has no controls; StudentResult is a record of one student. Form design: labelled inputs at the top, Add, Clear and Reset all buttons, a ListView below and a status strip."
+  - "btnAdd, Click: Validate every field, mark the first problem with an ErrorProvider, calculate and add a row."
+  - "btnClear, Click: Empty the input fields."
+  - "btnReset, Click: Confirm, then remove every record."
+explanation: "The calculation lives in GradeRules, which knows nothing about the form, so the rules can be read and tested on their own. The form only converts text to numbers, reports problems next to the field concerned and displays the returned record."
+commonMistakes:
+  - "Calculating inside the Click handler together with all the validation."
+  - "Accepting the same roll number twice."
+variations:
+  - "Sort the list by percentage when a column header is clicked."
+  - "Export the results to a CSV file chosen with SaveFileDialog."
+  - "Add a subject without changing the calculation code."
+  - "Read the subject names and pass mark from a settings file."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/StudentInformationAndGradeCalculator.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

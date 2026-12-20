@@ -1,0 +1,38 @@
+id: p3-05
+number: P3.05
+title: "Grade calculator for three subjects"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Read the marks of three subjects and show total, percentage, result and grade."
+objectives:
+  - "Validate a set of numbers with a loop."
+  - "Apply pass and grade rules."
+requirements:
+  - "Marks are whole numbers from 0 to 100."
+  - "Any subject below 35 gives FAIL."
+  - "Grades: A from 75, B from 60, C from 45, otherwise D."
+approach:
+  - "Lay out the form: three marks boxes, a Calculate button and a result label."
+  - "btnCalculate, Click: Validate every box, then compute total, percentage and grade."
+explanation: "An array of text boxes lets one loop validate and add every subject. The pass rule is checked for each subject while the total is built, because a high average does not compensate a failed subject."
+commonMistakes:
+  - "Dividing by 3 instead of 3.0 and losing the decimals."
+  - "Giving a grade to a failed student."
+variations:
+  - "Read the subject names from an array of five."
+  - "Colour the result red on failure."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/GradeCalculatorForThreeSubjects.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

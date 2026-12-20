@@ -1,0 +1,5 @@
+Result after empty: 0
+Result: Wrong details. Attempts left: 2
+Result: Wrong details. Attempts left: 1
+Result: Locked after three attempts.
+Button enabled: False

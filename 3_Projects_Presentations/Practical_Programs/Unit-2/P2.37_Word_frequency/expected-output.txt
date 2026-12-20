@@ -1,0 +1,8 @@
+Sentence: The lab is open, and the library is open.
+and: 1
+is: 2
+lab: 1
+library: 1
+open: 2
+the: 2
+Words: 9, different words: 6

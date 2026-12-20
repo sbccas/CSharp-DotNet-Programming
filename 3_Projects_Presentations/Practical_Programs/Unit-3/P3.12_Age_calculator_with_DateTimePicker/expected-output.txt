@@ -1,0 +1,3 @@
+Day before birthday: Age: 19 completed years
+On birthday: Age: 20 completed years
+Future: The birth date is after the chosen date.

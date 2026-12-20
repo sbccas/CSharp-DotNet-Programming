@@ -1,0 +1,37 @@
+id: p5-15
+number: P5.15
+unit: 5
+projectType: winforms
+title: "Choose a department from a ComboBox"
+topics: [c403-u5-t12, c403-u5-t06]
+difficulty: intermediate
+problem: "Fill a ComboBox with departments and list the students of the chosen one."
+objectives:
+  - "Set DisplayMember, ValueMember and DataSource."
+  - "Use SelectedValue as a query parameter."
+requirements:
+  - "The user sees names; the program uses ids."
+  - "The list updates when the choice changes."
+approach:
+  - "Bind the combo box when the form loads."
+  - "On every change query the students of SelectedValue."
+explanation: "The id never appears on the screen, so renaming a department does not break the program. Set the member names before the data source."
+commonMistakes:
+  - "Using the shown text to search instead of the id."
+  - "Handling SelectedIndexChanged before the members are set."
+variations:
+  - "Add an All departments entry."
+  - "Load all students once and filter a DataView instead of querying again."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ComboBinding.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

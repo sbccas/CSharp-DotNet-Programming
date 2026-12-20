@@ -1,0 +1,6 @@
+Tea and sandwich: Total: 60
+Tea removed: Total: 45
+Order enabled before agreeing: False
+Order enabled after agreeing: True
+Result: Order placed. Pay 45
+Indeterminate counts as Checked: True

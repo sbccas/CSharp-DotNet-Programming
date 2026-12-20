@@ -1,0 +1,4 @@
+Marks in percent: 65
+Attendance in percent: 50
+State-level sports award (yes/no): yes
+Eligible (sports award)

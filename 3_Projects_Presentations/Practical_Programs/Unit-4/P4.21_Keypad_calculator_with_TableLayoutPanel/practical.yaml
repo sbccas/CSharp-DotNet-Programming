@@ -1,0 +1,38 @@
+id: p4-21
+number: P4.21
+title: "Keypad calculator with TableLayoutPanel"
+unit: 4
+topics:
+  - c403-u4-t13
+  - c403-u4-t04
+difficulty: advanced
+projectType: winforms
+problem: "Lay out a calculator keypad in a table so that its keys grow with the window."
+objectives:
+  - "Create rows and columns with percentage sizes."
+  - "Keep a pending operation between clicks."
+requirements:
+  - "Digits, plus, minus, multiply, equals and clear."
+  - "Keys fill their cells."
+  - "Operations are carried out from left to right."
+approach:
+  - "Lay out the form: a display above a four column table of keys."
+  - "Every key, Click: One handler builds numbers, stores the operator and calculates."
+explanation: "Percent styles share the space between rows and columns, and Dock Fill makes each button follow its cell. The calculator applies the pending operator when the next operator is pressed, so it works from left to right without precedence."
+commonMistakes:
+  - "Expecting multiplication to be done before addition in this simple design."
+  - "Placing buttons with fixed positions that do not resize."
+variations:
+  - "Add division with a zero check."
+  - "Support the keyboard with KeyPreview."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/KeypadCalculatorWithTableLayoutPanel.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

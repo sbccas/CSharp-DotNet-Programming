@@ -1,0 +1,6 @@
+Nothing typed: Name is required
+Counter: 10 characters in name
+Short password: Password needs 6 or more characters
+Age box after typing 1x9: 19
+Valid input: Accepted: Ravi Patel, age 19
+Text set by code bypasses KeyPress: Age must be from 15 to 60

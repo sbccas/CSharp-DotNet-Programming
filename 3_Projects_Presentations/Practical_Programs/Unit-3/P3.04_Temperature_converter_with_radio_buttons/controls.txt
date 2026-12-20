@@ -1,0 +1,6 @@
+(form)	Form	Temperature converter	
+txtValue	TextBox		(form)
+radToF	RadioButton	Celsius to Fahrenheit	(form)
+radToC	RadioButton	Fahrenheit to Celsius	(form)
+btnConvert	Button	Convert	(form)
+lblResult	Label		(form)

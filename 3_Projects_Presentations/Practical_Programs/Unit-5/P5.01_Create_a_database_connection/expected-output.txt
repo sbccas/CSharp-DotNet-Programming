@@ -1,0 +1,1 @@
+Result: Connected: state is Open. The database has the expected prefix: True

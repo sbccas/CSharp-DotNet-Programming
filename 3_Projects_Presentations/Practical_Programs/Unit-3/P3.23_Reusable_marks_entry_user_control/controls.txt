@@ -1,0 +1,8 @@
+(form)	Form	Marks entry	
+mark0	MarkBox		(form)
+txtValue	TextBox		mark0
+mark1	MarkBox		(form)
+txtValue	TextBox		mark1
+mark2	MarkBox		(form)
+txtValue	TextBox		mark2
+lblTotal	Label	Enter all marks (0 to 100).	(form)

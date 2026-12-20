@@ -1,0 +1,210 @@
+---
+import { collectionApproved } from '../../../lib/approval';
+import { getCollection } from 'astro:content';
+/** One group of study resources, with coverage tables for examination preparation and the Faculty Corner. */
+import { REVIEW_MODE } from '../../../config/build-mode.mjs';
+import { labsForTopic } from '../../../data/labs';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { builtAssessments } from '../../../lib/assessments';
+import { withBase } from '../../../lib/base';
+import { isLabBuilt, labPath } from '../../../lib/labs';
+import { lessonLinksByTopic } from '../../../lib/lessons';
+import { getPracticals } from '../../../lib/practicals';
+import { bankCounts, getResources, GROUPS, type GroupId } from '../../../lib/resources';
+import { units } from '../../../lib/syllabus';
+
+export async function getStaticPaths() {
+  return [...new Set((await getResources()).map((r) => r.group))].map((group) => ({ params: { group } }));
+}
+
+const { group } = Astro.params as { group: GroupId };
+const info = GROUPS[group];
+const docs = (await getResources()).filter((r) => r.group === group);
+const links = await lessonLinksByTopic();
+// Units 1 and 2 keep their written banks as documents in the repository, without a page.
+const bankPages = new Set((await getCollection('questions')).map((b) => b.data.unit));
+const practicals = await getPracticals();
+const banks = new Map(units.map((u) => [u.number, bankCounts(u.number)]));
+const quizzes = new Set(builtAssessments().map((a) => a.unit));
+const labsFor = (code: string) => labsForTopic(code).filter((l) => isLabBuilt(l.id));
+// Unit 1 and 2 lessons end with quick revision and practice questions; later lessons with key points and viva questions.
+const parts = (unit: number) =>
+  unit <= 2
+    ? [
+        ['quick-revision', 'revision'],
+        ['practice-questions', 'practice'],
+      ]
+    : [
+        ['examination-key-points', 'key points'],
+        ['viva-questions', 'viva'],
+      ];
+const cell = 'border border-line px-2 py-1 text-left align-top';
+---
+
+<BaseLayout
+  title={info.title}
+  description={`${info.title} for Course 403 C#.NET. ${info.summary}`}
+  noindex={REVIEW_MODE}
+  breadcrumbs={[{ label: 'Study', href: 'resources/' }, { label: info.title }]}
+>
+  <div class="container-wide space-y-8 pt-6 pb-10" data-resource={group}>
+    <header>
+      <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{info.title}</h1>
+      <p class="mt-2 max-w-[72ch] text-muted">{info.summary}</p>
+      {REVIEW_MODE && !collectionApproved('resources') && (
+        <p
+          class="mt-3 max-w-[72ch] rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink"
+          role="note"
+          data-draft-notice
+        >
+          <strong>Draft for faculty review.</strong> Not approved course material.
+        </p>
+      )}
+    </header>
+    <ul class="grid gap-4 md:grid-cols-2 xl:grid-cols-3" data-resource-list>
+      {docs.map((d) => (
+        <li class="rounded-card border border-line bg-surface p-4">
+          <h2 class="font-semibold">
+            <a href={withBase(d.path)}>{d.title}</a>
+          </h2>
+          <p class="mt-1 text-sm text-muted">{d.summary}</p>
+        </li>
+      ))}
+    </ul>
+
+    {group === 'exam-preparation' && (
+      <section aria-labelledby="coverage" data-coverage>
+        <h2 id="coverage" class="text-2xl font-semibold text-ink">
+          Syllabus coverage and revision links
+        </h2>
+        <p class="mt-1 max-w-[72ch] text-sm text-muted">
+          Each topic links to the revision parts of its own lesson. Short, descriptive, programming, output prediction and debugging
+          questions are in the unit question banks.
+        </p>
+        {units.map((u) => (
+          <details class="mt-3 rounded-card border border-line bg-surface p-3">
+            <summary class="cursor-pointer font-semibold text-ink">
+              Unit {u.number}: {u.officialTitle}
+            </summary>
+            <p class="mt-2 text-sm">
+              {bankPages.has(u.number) ? (
+                <a href={withBase(`question-bank/unit-${u.number}/`)}>Question bank</a>
+              ) : (
+                <span class="text-muted">Written question bank: repository document only</span>
+              )}
+              {quizzes.has(u.number) && (
+                <>
+                  {' '}
+                  · <a href={withBase(`quiz/unit-${u.number}/`)}>Practice quiz</a>
+                </>
+              )}{' '}
+              · <a href={withBase(`unit-${u.number}/`)}>Unit page</a>
+            </p>
+            <ul class="mt-2 space-y-1 text-sm">
+              {u.topics.map((t) => {
+                const lesson = links.get(t.id);
+                return (
+                  <li data-coverage-topic={t.id}>
+                    {t.code} {t.officialTitle}:{' '}
+                    {lesson ? (
+                      <>
+                        <a href={withBase(lesson.href)}>lesson</a>
+                        {parts(u.number).map(([id, label]) => (
+                          <>
+                            , <a href={`${withBase(lesson.href)}#${id}`}>{label}</a>
+                          </>
+                        ))}
+                      </>
+                    ) : (
+                      'no lesson yet'
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
+        ))}
+      </section>
+    )}
+
+    {group === 'faculty' && (
+      <>
+        <section aria-labelledby="matrix" data-coverage>
+          <h2 id="matrix" class="text-2xl font-semibold text-ink">
+            Syllabus coverage matrix
+          </h2>
+          <div class="mt-3 overflow-x-auto" tabindex="0" role="region" aria-label="Syllabus coverage matrix">
+            <table class="w-full min-w-[40rem] border-collapse text-sm">
+              <thead>
+                <tr>
+                  {['Topic', 'Lesson', 'Labs', 'Solved programs', 'MCQs'].map((h) => (
+                    <th scope="col" class={cell}>
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {units.flatMap((u) =>
+                  u.topics.map((t) => (
+                    <tr data-matrix-topic={t.id}>
+                      <th scope="row" class={cell}>
+                        {t.code} {t.officialTitle}
+                      </th>
+                      <td class={cell}>{links.has(t.id) ? <a href={withBase(links.get(t.id)!.href)}>Yes</a> : 'No'}</td>
+                      <td class={cell}>
+                        {labsFor(t.code).map((l) => (
+                          <a href={withBase(labPath(l.id))} class="mr-1">
+                            {l.id}
+                          </a>
+                        ))}
+                      </td>
+                      <td class={cell}>{practicals.filter((p) => p.data.topics.includes(t.id)).length}</td>
+                      <td class={cell}>{banks.get(u.number)!.mcq.filter((q) => q.topic === t.id).length}</td>
+                    </tr>
+                  )),
+                )}
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section aria-labelledby="assessment" data-assessment-matrix>
+          <h2 id="assessment" class="text-2xl font-semibold text-ink">
+            Assessment coverage matrix
+          </h2>
+          <div class="mt-3 overflow-x-auto" tabindex="0" role="region" aria-label="Assessment coverage matrix">
+            <table class="w-full min-w-[36rem] border-collapse text-sm">
+              <thead>
+                <tr>
+                  {['Unit', 'Written questions by section', 'MCQ easy', 'MCQ moderate', 'MCQ challenging'].map((h) => (
+                    <th scope="col" class={cell}>
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {units.map((u) => (
+                  <tr data-matrix-unit={u.number}>
+                    <th scope="row" class={cell}>
+                      {u.number}
+                    </th>
+                    <td class={cell}>
+                      {banks
+                        .get(u.number)!
+                        .written.map((s) => `${s.name} ${s.count}`)
+                        .join(', ')}
+                    </td>
+                    {['easy', 'moderate', 'challenging'].map((d) => (
+                      <td class={cell}>{banks.get(u.number)!.mcq.filter((q) => q.difficulty === d).length}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </>
+    )}
+  </div>
+</BaseLayout>

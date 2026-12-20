@@ -1,0 +1,4 @@
+Start: 0 item(s), total Rs 0
+Two items: 2 item(s), total Rs 50
+Tea removed: 1 item(s), total Rs 40
+Cleared: 0 item(s), total Rs 0

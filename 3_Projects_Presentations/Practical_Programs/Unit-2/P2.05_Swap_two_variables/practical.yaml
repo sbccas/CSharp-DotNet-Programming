@@ -1,0 +1,42 @@
+id: p2-05
+number: P2.05
+title: Swap two variables
+unit: 2
+topics:
+  - c403-u2-t02
+difficulty: beginner
+projectType: console
+problem: >-
+  Read two whole numbers into two variables and exchange their values, first with a third variable and then with a tuple
+  assignment.
+objectives:
+  - Declare, initialise and reassign variables.
+  - Explain why a temporary variable is needed.
+  - Use the short tuple form of a swap.
+approach:
+  - Read first and second.
+  - Copy first into temp, second into first, and temp into second.
+  - Print the values.
+  - Swap back with (first, second) = (second, first) and print again.
+explanation: >-
+  An assignment replaces the old value. After first = second the old value of first would be lost, so it is saved in
+  temp beforehand. The tuple form evaluates both values on the right before it assigns them, so no temporary variable
+  has to be written.
+commonMistakes:
+  - Writing first = second; second = first; Both variables then hold the same value.
+  - Declaring temp without giving it a value and then reading it.
+variations:
+  - Swap two strings.
+  - Rotate the values of three variables.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      10 25
+    expectedOutputFile: expected-output.txt
+  - input: |
+      7
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

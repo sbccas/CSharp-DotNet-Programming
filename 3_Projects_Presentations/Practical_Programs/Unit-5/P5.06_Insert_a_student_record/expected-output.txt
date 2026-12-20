@@ -1,0 +1,5 @@
+Insert 201: 1 row inserted.
+Insert 101: That roll number is already used.
+Insert 202: Enter a positive roll number and a name.
+Insert 203: 1 row inserted.
+Saved rows: 201 | Sara D'Souza | NULL; 203 | x'); DROP TABLE dbo.Student; -- | Surat

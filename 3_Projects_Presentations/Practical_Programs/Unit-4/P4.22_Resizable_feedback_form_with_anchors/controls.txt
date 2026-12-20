@@ -1,0 +1,6 @@
+(form)	Form	Feedback	
+txtName	TextBox		(form)
+txtComment	TextBox		(form)
+lblStatus	Label		(form)
+btnSend	Button	Send	(form)
+btnCancel	Button	Cancel	(form)

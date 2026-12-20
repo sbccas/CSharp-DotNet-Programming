@@ -1,0 +1,6 @@
+a = 10, b = 99
+marks after changing shared: 0 60 70
+Same array? True
+marks after changing copy:   0 60 70
+copy:                        0 100 70
+Same array? False

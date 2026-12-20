@@ -1,0 +1,37 @@
+id: p5-05
+number: P5.05
+unit: 5
+projectType: winforms
+title: "Class figures with ExecuteScalar"
+topics: [c403-u5-t04]
+difficulty: beginner
+problem: "Show the number of students, the highest marks and the average marks."
+objectives:
+  - "Use ExecuteScalar for single values."
+  - "Handle a result that is NULL."
+requirements:
+  - "Aggregates over no rows are shown as none."
+  - "One open connection serves the four commands in turn."
+approach:
+  - "Write a helper that runs one command and adds one line."
+  - "Call it once for each figure."
+explanation: "ExecuteScalar returns the first value of the first row. MAX and AVG over no rows give NULL, which arrives as DBNull.Value and must be tested before conversion."
+commonMistakes:
+  - "Casting DBNull to a number."
+  - "Loading every row only to count them."
+variations:
+  - "Count the students who have no marks."
+  - "Show the figures for a chosen department using a parameter."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ExecuteScalarFigures.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

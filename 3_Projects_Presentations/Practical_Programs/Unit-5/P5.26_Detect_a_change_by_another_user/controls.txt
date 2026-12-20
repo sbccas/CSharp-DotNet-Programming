@@ -1,0 +1,5 @@
+(form)	Form	Disconnected updates	
+btnLoad	Button	Load	(form)
+btnSave	Button	Save	(form)
+dgvStudents	DataGridView		(form)
+lblStatus	Label		(form)

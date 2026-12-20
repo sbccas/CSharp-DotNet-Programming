@@ -1,0 +1,322 @@
+{
+  "$comment": "Lab L02 scenarios: program file, bounded inputs and the input values verified against real runs (all = every allowed value). Read by src/labs/l02 and scripts/verify-lab-programs.mjs.",
+  "lab": "L02",
+  "scenarios": [
+    {
+      "slug": "built-in-types",
+      "file": "built-in-types.cs",
+      "inputs": [
+        {
+          "name": "age",
+          "label": "Value of age",
+          "min": 0,
+          "max": 120,
+          "default": 19
+        }
+      ],
+      "verify": [
+        {
+          "age": 19
+        },
+        {
+          "age": 0
+        },
+        {
+          "age": 120
+        }
+      ]
+    },
+    {
+      "slug": "choose-type",
+      "file": "choose-type.cs",
+      "inputs": [
+        {
+          "name": "value",
+          "label": "Value of value",
+          "min": -40000,
+          "max": 70000,
+          "default": 300
+        }
+      ],
+      "verify": [
+        {
+          "value": 300
+        },
+        {
+          "value": -40000
+        },
+        {
+          "value": -32769
+        },
+        {
+          "value": -32768
+        },
+        {
+          "value": -1
+        },
+        {
+          "value": 0
+        },
+        {
+          "value": 255
+        },
+        {
+          "value": 256
+        },
+        {
+          "value": 32767
+        },
+        {
+          "value": 32768
+        },
+        {
+          "value": 70000
+        }
+      ]
+    },
+    {
+      "slug": "implicit",
+      "file": "implicit.cs",
+      "inputs": [
+        {
+          "name": "count",
+          "label": "Value of count",
+          "min": -100,
+          "max": 100,
+          "default": 25
+        }
+      ],
+      "verify": [
+        {
+          "count": 25
+        },
+        {
+          "count": -100
+        },
+        {
+          "count": -99
+        },
+        {
+          "count": -1
+        },
+        {
+          "count": 0
+        },
+        {
+          "count": 1
+        },
+        {
+          "count": 2
+        },
+        {
+          "count": 99
+        },
+        {
+          "count": 100
+        }
+      ]
+    },
+    {
+      "slug": "explicit-cast",
+      "file": "explicit-cast.cs",
+      "inputs": [
+        {
+          "name": "number",
+          "label": "Value of number",
+          "min": 0,
+          "max": 1000,
+          "default": 300
+        }
+      ],
+      "verify": [
+        {
+          "number": 300
+        },
+        {
+          "number": 0
+        },
+        {
+          "number": 1
+        },
+        {
+          "number": 65
+        },
+        {
+          "number": 127
+        },
+        {
+          "number": 128
+        },
+        {
+          "number": 255
+        },
+        {
+          "number": 256
+        },
+        {
+          "number": 257
+        },
+        {
+          "number": 511
+        },
+        {
+          "number": 512
+        },
+        {
+          "number": 1000
+        }
+      ]
+    },
+    {
+      "slug": "division",
+      "file": "division.cs",
+      "inputs": [
+        {
+          "name": "total",
+          "label": "Value of total",
+          "min": 0,
+          "max": 50,
+          "default": 17
+        },
+        {
+          "name": "parts",
+          "label": "Value of parts",
+          "min": 1,
+          "max": 9,
+          "default": 5
+        }
+      ],
+      "verify": [
+        {
+          "total": 17,
+          "parts": 5
+        },
+        {
+          "total": 0,
+          "parts": 1
+        },
+        {
+          "total": 0,
+          "parts": 9
+        },
+        {
+          "total": 50,
+          "parts": 1
+        },
+        {
+          "total": 50,
+          "parts": 9
+        },
+        {
+          "total": 1,
+          "parts": 3
+        },
+        {
+          "total": 10,
+          "parts": 5
+        },
+        {
+          "total": 49,
+          "parts": 7
+        },
+        {
+          "total": 20,
+          "parts": 6
+        },
+        {
+          "total": 35,
+          "parts": 8
+        },
+        {
+          "total": 5,
+          "parts": 2
+        }
+      ]
+    },
+    {
+      "slug": "parse",
+      "file": "parse.cs",
+      "inputs": [
+        {
+          "name": "choice",
+          "label": "Text to convert",
+          "min": 0,
+          "max": 4,
+          "default": 0,
+          "options": ["\"75\"", "\"abc\"", "\"\" (empty)", "\"3000000000\"", "\"7.5\""]
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "boxing",
+      "file": "boxing.cs",
+      "inputs": [
+        {
+          "name": "marks",
+          "label": "Value of marks",
+          "min": 0,
+          "max": 100,
+          "default": 75
+        }
+      ],
+      "verify": [
+        {
+          "marks": 75
+        },
+        {
+          "marks": 0
+        },
+        {
+          "marks": 50
+        },
+        {
+          "marks": 100
+        }
+      ]
+    },
+    {
+      "slug": "nullable",
+      "file": "nullable.cs",
+      "inputs": [
+        {
+          "name": "written",
+          "label": "Was the test written?",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "options": ["0 (no)", "1 (yes)"]
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "overflow",
+      "file": "overflow.cs",
+      "inputs": [
+        {
+          "name": "add",
+          "label": "Value of add",
+          "min": 0,
+          "max": 10,
+          "default": 1
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "precision",
+      "file": "precision.cs",
+      "inputs": [
+        {
+          "name": "times",
+          "label": "Value of times",
+          "min": 1,
+          "max": 10,
+          "default": 3
+        }
+      ],
+      "verify": "all"
+    }
+  ]
+}

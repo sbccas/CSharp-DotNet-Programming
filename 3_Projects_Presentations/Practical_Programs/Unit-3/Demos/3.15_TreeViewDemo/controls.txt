@@ -1,0 +1,6 @@
+(form)	Form	TreeView demo	
+tvwCollege	TreeView		(form)
+txtNode	TextBox		(form)
+btnAdd	Button	Add child	(form)
+btnRemove	Button	Remove	(form)
+lblPath	Label	College	(form)

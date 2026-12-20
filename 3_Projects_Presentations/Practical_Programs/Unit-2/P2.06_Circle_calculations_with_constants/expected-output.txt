@@ -1,0 +1,5 @@
+Radius in metres: 7
+Fencing cost per metre: 45.50
+Area:          153.94 square metres
+Circumference: 43.98 metres
+Fencing cost:  Rs. 2001.19

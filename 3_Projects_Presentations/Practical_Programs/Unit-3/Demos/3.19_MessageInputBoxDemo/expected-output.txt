@@ -1,0 +1,8 @@
+Message box title and text: Greeting / Welcome to Unit 3.
+Greeting closed with OK
+Question: Delete Record 1?
+Answer No: Record 1 kept
+Answer Yes: Record 1 deleted
+Empty value keeps the dialog open: True
+Renamed to Record A
+Rename cancelled

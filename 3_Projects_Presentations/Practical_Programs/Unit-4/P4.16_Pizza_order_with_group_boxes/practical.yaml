@@ -1,0 +1,36 @@
+id: p4-16
+number: P4.16
+title: "Pizza order with group boxes"
+unit: 4
+topics:
+  - c403-u4-t10
+difficulty: intermediate
+projectType: winforms
+problem: "Price a pizza order with one size, one base and any number of toppings, each set in its own group box."
+objectives:
+  - "Keep independent radio groups in GroupBox containers."
+  - "Walk the controls of a container."
+requirements:
+  - "Prices: small 120, medium 180, large 240; cheese base adds 40; each topping adds 30."
+  - "The price updates at once."
+approach:
+  - "Lay out the form: group boxes for size, base and toppings above a price label."
+  - "Every option, CheckedChanged: Calculate the price again."
+explanation: "Each group box forms its own set of radio buttons, so a size and a base are chosen independently. The price is computed from the checked controls each time, using the value stored in Tag."
+commonMistakes:
+  - "Placing all radio buttons on the form, where they form a single group."
+  - "Adding prices in several handlers."
+variations:
+  - "Add quantity."
+  - "Disable toppings for a small pizza."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/PizzaOrderWithGroupBoxes.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

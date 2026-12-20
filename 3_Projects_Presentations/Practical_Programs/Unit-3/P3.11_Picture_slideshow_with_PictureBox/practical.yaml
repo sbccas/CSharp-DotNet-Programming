@@ -1,0 +1,39 @@
+id: p3-11
+number: P3.11
+title: "Picture slideshow with PictureBox"
+unit: 3
+topics:
+  - c403-u3-t08
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Show a set of pictures one at a time with Previous and Next buttons and a choice of SizeMode."
+objectives:
+  - "Display images in a PictureBox."
+  - "Cycle through a list with wrap around."
+requirements:
+  - "The pictures are drawn by the program, so no downloaded or private files are used."
+  - "The position is shown."
+  - "Images are disposed when the form closes."
+approach:
+  - "Lay out the form: a picture box, Previous and Next buttons, a SizeMode drop-down and a caption label."
+  - "btnNext, btnPrevious, Click: Change the index with wrap around and show that picture."
+  - "cboMode, SelectedIndexChanged: Apply the chosen SizeMode."
+explanation: "Adding the number of slides before taking the remainder keeps the index inside the range when it goes below zero. The bitmaps are created once and disposed once, because an Image holds Windows resources."
+commonMistakes:
+  - "Creating a new bitmap on every click without disposing the old one."
+  - "Using position % length with a negative position."
+variations:
+  - "Add a Timer that advances automatically."
+  - "Load project-supplied picture files."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/PictureSlideshowWithPictureBox.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

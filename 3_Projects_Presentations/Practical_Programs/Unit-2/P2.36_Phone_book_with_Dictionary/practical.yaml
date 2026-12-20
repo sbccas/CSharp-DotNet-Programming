@@ -1,0 +1,39 @@
+id: p2-36
+number: P2.36
+title: Phone book with Dictionary
+unit: 2
+topics:
+  - c403-u2-t06
+difficulty: intermediate
+projectType: console
+problem: >-
+  Store names and phone extensions in a dictionary. Look up several names, change an entry, try to add an existing name
+  and remove an entry.
+objectives:
+  - Use Add, the indexer, TryAdd, TryGetValue and Remove.
+  - Choose a comparer that ignores upper and lower case.
+  - Print entries in a defined order.
+approach:
+  - Create the dictionary with StringComparer.OrdinalIgnoreCase.
+  - Add entries.
+  - Look up names with TryGetValue.
+  - Update with the indexer and test TryAdd with an existing key.
+  - Print the entries sorted by name.
+explanation: >-
+  A dictionary finds a value by its key without a search loop in your program. Every key is unique - Add throws an
+  ArgumentException for an existing key, TryAdd returns false, and the indexer replaces the value. The order in which a
+  Dictionary returns its entries is not guaranteed, so the program copies the keys to a list and sorts them before
+  printing.
+commonMistakes:
+  - Reading book[name] for a missing key. This throws a KeyNotFoundException.
+  - Relying on the order of insertion when printing a dictionary.
+variations:
+  - Use a SortedDictionary<string, string> and compare the programs.
+  - Find the name that belongs to a given extension.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

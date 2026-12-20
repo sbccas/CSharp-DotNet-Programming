@@ -1,0 +1,4 @@
+(form)	Form	FontDialog demo	
+txtSample	TextBox		(form)
+btnFont	Button	Font...	(form)
+lblFont	Label	Segoe UI, 9 pt, Regular	(form)

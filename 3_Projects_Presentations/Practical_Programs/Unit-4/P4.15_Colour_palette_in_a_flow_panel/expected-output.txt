@@ -1,0 +1,3 @@
+Picked: RoyalBlue
+Second swatch to the right: True
+Second swatch below: True

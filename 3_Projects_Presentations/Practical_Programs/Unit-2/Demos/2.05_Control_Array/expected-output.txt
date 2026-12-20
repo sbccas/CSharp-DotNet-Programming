@@ -1,0 +1,6 @@
+Text boxes: 3
+Buttons: 3
+Total: 95
+Highest: 55
+Cleared
+Boxes after Clear: 0,0,0

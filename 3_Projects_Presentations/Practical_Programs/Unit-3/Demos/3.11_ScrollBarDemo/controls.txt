@@ -1,0 +1,6 @@
+(form)	Form	ScrollBar demo	
+hsbRed	HScrollBar		(form)
+hsbGreen	HScrollBar		(form)
+hsbBlue	HScrollBar		(form)
+pnlColour	Panel		(form)
+lblValue	Label	R 0  G 0  B 0  (user scrolls: 0)	(form)

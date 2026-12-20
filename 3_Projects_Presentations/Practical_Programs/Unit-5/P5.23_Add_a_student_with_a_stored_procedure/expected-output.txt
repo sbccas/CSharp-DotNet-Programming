@@ -1,0 +1,3 @@
+501 Yash Trivedi: Added with student id 7.
+101 Repeat: That roll number is already used.
+Stored: 7 | 501 | Yash Trivedi

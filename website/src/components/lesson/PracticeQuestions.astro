@@ -1,0 +1,26 @@
+---
+/** Practice questions with optional hints revealed on demand (never exam answer keys). */
+const { questions } = Astro.props as { questions: { q: string; hint?: string; marks?: number }[] };
+---
+
+<section class="not-prose my-10" aria-labelledby="practice-title">
+  <h2 id="practice-title" class="text-xl font-semibold text-ink">
+    Practice questions
+  </h2>
+  <ol class="mt-4 grid gap-3">
+    {questions.map((x, i) => (
+      <li class="rounded-card border border-line bg-surface p-4">
+        <p class="text-ink">
+          <span class="font-semibold text-primary">Q{i + 1}.</span> {x.q}
+          {x.marks && <span class="ml-1 text-xs text-muted">({x.marks} marks)</span>}
+        </p>
+        {x.hint && (
+          <details class="mt-2 text-sm">
+            <summary class="cursor-pointer text-primary">Show hint</summary>
+            <p class="mt-1 text-muted">{x.hint}</p>
+          </details>
+        )}
+      </li>
+    ))}
+  </ol>
+</section>

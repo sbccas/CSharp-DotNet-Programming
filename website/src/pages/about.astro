@@ -1,0 +1,60 @@
+---
+import { SITE } from '../data/site';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/base';
+---
+
+<BaseLayout
+  title="About this project"
+  description="Who maintains the C# .NET Learning Lab, how content is reviewed and published, and the status of licensing."
+  breadcrumbs={[{ label: 'About', href: 'about/' }]}
+>
+  <article class="container-wide prose-lab pt-6">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">About this project</h1>
+    <p>
+      The C# .NET Learning Lab is a learning website for VNSGU B.Sc. (I.T.) Semester IV, Course 403: C#.NET, maintained at{' '}
+      {SITE.institution}. {SITE.authorship} It follows the official syllabus effective from June 2024.
+    </p>
+    <dl data-attribution>
+      <dt class="mt-2 text-sm font-semibold text-muted">Institution</dt>
+      <dd>{SITE.institution}</dd>
+      <dt class="mt-2 text-sm font-semibold text-muted">Institutional context</dt>
+      <dd>{SITE.institutionContext}</dd>
+      <dt class="mt-2 text-sm font-semibold text-muted">Academic Development &amp; Coordination</dt>
+      <dd>{SITE.coordinator}</dd>
+      <dt class="mt-2 text-sm font-semibold text-muted">Copyright</dt>
+      <dd>{SITE.copyright}</dd>
+    </dl>
+    <h2>How content is published</h2>
+    <p>
+      Every lesson moves through five stages: planned, draft, in review, approved and published. Only published lessons appear as available
+      on this site, after faculty approval. Drafts are prepared with AI assistance and are awaiting faculty review. A topic marked{' '}
+      <em>Draft</em>
+      has a lesson that faculty have not approved yet, so it cannot be opened in the public site.
+    </p>
+    <h2>What this site does not do</h2>
+    <ul>
+      <li>It does not compile or run C# in the browser. Code is run locally with the .NET SDK or Visual Studio.</li>
+      <li>It does not need an account and does not collect personal data.</li>
+      <li>It does not publish examination answer keys or third-party e-books.</li>
+    </ul>
+    <h2>Licensing</h2>
+    <p>
+      Original software and source code are licensed under the MIT licence. Original educational content (lessons, questions, study
+      resources and diagrams) is licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Suggested
+      attribution: "C# .NET Learning Lab, © 2026 {SITE.institutionShort}; Academic Development &amp; Coordination: {SITE.coordinator}; CC
+      BY-SA 4.0".
+    </p>
+    <p>
+      The licences do not cover the {SITE.institutionShort} name, logo or institutional branding, which remain the institution's and are
+      used with its permission, nor the official university syllabus, Microsoft names and documentation, or third-party packages and fonts,
+      which keep their own terms (see the <a href={withBase('licences/')}>third-party notices</a>). Licensing does not make draft material
+      approved: lessons and questions are published only after faculty approval.
+    </p>
+    <h2>Source</h2>
+    <p>
+      The project is maintained in the <a href={SITE.repoUrl}>CSharp-DotNet-Programming</a> repository. The course structure comes from the
+      <a href={withBase('syllabus/')}>official syllabus</a>.
+    </p>
+  </article>
+</BaseLayout>

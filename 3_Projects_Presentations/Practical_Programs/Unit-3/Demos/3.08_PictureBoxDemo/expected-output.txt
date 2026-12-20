@@ -1,0 +1,6 @@
+Sample size: 120 x 80
+SizeMode: StretchImage
+Good file: Loaded square.png (40 x 40)
+File can be deleted after loading: True
+Bad file: Could not load notes.png
+Missing file: Could not load missing.png

@@ -1,0 +1,39 @@
+id: p3-01
+number: P3.01
+title: "Greeting form"
+unit: 3
+topics:
+  - c403-u3-t01
+  - c403-u3-t02
+  - c403-u3-t04
+difficulty: beginner
+projectType: winforms
+problem: "Accept a student's name and show a greeting when a button is clicked. Ask for the name if the box is empty."
+objectives:
+  - "Place a Label, TextBox and Button on a form."
+  - "Handle a Click event and validate one input."
+requirements:
+  - "The greeting uses the trimmed name."
+  - "An empty name shows a reminder instead of a greeting."
+  - "Enter presses the Greet button."
+approach:
+  - "Lay out the form: a prompt label, a text box, a Greet button and a result label in one column."
+  - "btnGreet, Click: Trim the text; if empty show a reminder, otherwise show the greeting."
+explanation: "The AcceptButton property makes Enter click the button, so the student can type and press Enter. Trim removes spaces typed by mistake, so a box that holds only spaces counts as empty."
+commonMistakes:
+  - "Comparing the text with null; an empty TextBox holds an empty string."
+  - "Forgetting to subscribe the Click handler when the form is written by hand."
+variations:
+  - "Greet differently in the morning and evening."
+  - "Add a Clear button."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/GreetingForm.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

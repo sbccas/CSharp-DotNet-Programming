@@ -1,0 +1,46 @@
+id: p2-03
+number: P2.03
+title: Temperature converter with safe input
+unit: 2
+topics:
+  - c403-u2-t03
+  - c403-u2-t01
+difficulty: beginner
+projectType: console
+problem: >-
+  Read a temperature in Celsius and display it in Fahrenheit and Kelvin. Reject text that is not a number and
+  temperatures below absolute zero.
+objectives:
+  - Convert text to a number with TryParse.
+  - Write a formula as a C# expression.
+  - Avoid integer division in a formula.
+approach:
+  - Read the text and test it with double.TryParse.
+  - Reject values below -273.15.
+  - Compute fahrenheit = celsius * 9 / 5 + 32 and kelvin = celsius + 273.15.
+  - Print both values with two decimal places.
+explanation: >-
+  TryParse returns false instead of throwing an exception when the text is not a number, so the program can answer
+  politely. In celsius * 9 / 5 the first operand is a double, so the whole calculation uses double. If the formula were
+  written 9 / 5 * celsius, the part 9 / 5 would be integer division with the result 1, and the answer would be wrong.
+commonMistakes:
+  - Writing 9 / 5 * celsius. 9 / 5 is 1 because both operands are int.
+  - Using double.Parse without handling a FormatException.
+variations:
+  - Convert from Fahrenheit to Celsius.
+  - Print a table from 0 to 100 degrees in steps of 10.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      37
+    expectedOutputFile: expected-output.txt
+  - input: |
+      -300
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      hot
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

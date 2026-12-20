@@ -1,0 +1,6 @@
+Shortcut of New: N, Control
+After New: New note
+After context command: NEW NOTE
+Word wrap: False
+Word wrap again: True
+Characters after Clear: 0

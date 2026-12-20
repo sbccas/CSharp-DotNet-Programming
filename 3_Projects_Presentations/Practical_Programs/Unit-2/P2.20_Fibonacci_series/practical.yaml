@@ -1,0 +1,44 @@
+id: p2-20
+number: P2.20
+title: Fibonacci series
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t02
+difficulty: beginner
+projectType: console
+problem: >-
+  Display the first n numbers of the Fibonacci series, in which every number is the sum of the two numbers before it (0,
+  1, 1, 2, 3, 5, ...).
+objectives:
+  - Update several variables in the correct order.
+  - Handle small values of n correctly.
+  - Use long for fast-growing values.
+approach:
+  - Start with current = 0 and next = 1.
+  - 'Repeat n times: print current.'
+  - Compute sum = current + next, then move next into current and sum into next.
+explanation: >-
+  The order of the assignments matters. sum must be calculated before current is replaced. Because current is printed
+  before the update, the loop works for n = 1 and n = 2 without special cases.
+commonMistakes:
+  - Writing current = next before calculating the sum.
+  - Printing the first two numbers outside the loop, which is wrong for n = 1.
+variations:
+  - Print all Fibonacci numbers below 1000.
+  - Check whether a given number belongs to the series.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      10
+    expectedOutputFile: expected-output.txt
+  - input: |
+      1
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      0
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

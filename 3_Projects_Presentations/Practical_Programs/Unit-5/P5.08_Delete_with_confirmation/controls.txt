@@ -1,0 +1,4 @@
+(form)	Form	Delete a student	
+txtRoll	TextBox		(form)
+btnDelete	Button	Delete...	(form)
+lblStatus	Label	Ready	(form)

@@ -1,0 +1,4 @@
+n (0 to 12): 5
+5! = 120
+3 to the power 5 = 243
+Sum of the digits of 120 = 3

@@ -1,0 +1,38 @@
+id: p4-08
+number: P4.08
+title: "Menu driven calculator"
+unit: 4
+topics:
+  - c403-u4-t06
+difficulty: intermediate
+projectType: winforms
+problem: "Perform arithmetic on two numbers with commands chosen from a menu with shortcut keys."
+objectives:
+  - "Build a menu with shortcut keys."
+  - "Share one handler between several menu items."
+requirements:
+  - "Operations have Ctrl shortcuts."
+  - "Invalid input and division by zero show messages."
+  - "Exit closes the form."
+approach:
+  - "Lay out the form: a File menu with Exit and an Operation menu, two number boxes and a result label."
+  - "Operation items, Click: One handler applies the operation stored in Tag."
+  - "mnuExit, Click: Close the form."
+explanation: "Each menu item carries its operator in Tag, so one handler is enough. ShortcutKeys lets the same commands run from the keyboard without opening the menu."
+commonMistakes:
+  - "Using the same shortcut for two items."
+  - "Writing four handlers with the same input checks."
+variations:
+  - "Add a toolbar with the same operations."
+  - "Show the history in a list."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MenuDrivenCalculator.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

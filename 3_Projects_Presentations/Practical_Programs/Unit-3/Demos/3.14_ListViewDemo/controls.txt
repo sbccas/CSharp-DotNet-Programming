@@ -1,0 +1,7 @@
+(form)	Form	ListView demo	
+lvwStudents	ListView		(form)
+txtName	TextBox		(form)
+txtMarks	TextBox		(form)
+btnAdd	Button	Add	(form)
+btnRemove	Button	Remove selected	(form)
+lblStatus	Label		(form)

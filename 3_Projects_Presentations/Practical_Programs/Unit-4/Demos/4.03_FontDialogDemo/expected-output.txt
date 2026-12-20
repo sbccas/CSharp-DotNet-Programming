@@ -1,0 +1,5 @@
+Start: Segoe UI, 9 pt, Regular
+Dialog title: Font
+After Cancel: Segoe UI, 9 pt, Regular
+After applying a choice: Arial, 16 pt, Bold
+Colour: DarkBlue

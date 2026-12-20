@@ -1,0 +1,5 @@
+(form)	Form	Button demo	
+lblCount	Label	Count: 0	(form)
+btnAdd	Button	Add	(form)
+btnSubtract	Button	Subtract	(form)
+btnReset	Button	Reset	(form)

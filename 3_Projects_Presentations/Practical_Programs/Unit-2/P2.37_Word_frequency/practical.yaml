@@ -1,0 +1,38 @@
+id: p2-37
+number: P2.37
+title: Word frequency
+unit: 2
+topics:
+  - c403-u2-t06
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: Read a sentence and count how often each word occurs, ignoring upper and lower case and punctuation.
+objectives:
+  - Use a dictionary as a set of counters.
+  - Split a text into words.
+  - Sort results before printing.
+approach:
+  - Convert the sentence to lower case and split it at spaces and punctuation.
+  - For each word increase its counter, or start it with 1.
+  - Sort the words alphabetically and print word and count.
+explanation: >-
+  The word is the key and the counter is the value. TryGetValue sets count to 0 when the word is new, so count + 1 is
+  correct in both cases. StringSplitOptions.RemoveEmptyEntries prevents empty words when a comma is followed by a space.
+commonMistakes:
+  - Counting "The" and "the" as different words by accident.
+  - Using counts[word]++ without testing whether the key exists.
+variations:
+  - Print only the most frequent word.
+  - Count letters instead of words.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      The lab is open, and the library is open.
+    expectedOutputFile: expected-output.txt
+  - input: "\n"
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

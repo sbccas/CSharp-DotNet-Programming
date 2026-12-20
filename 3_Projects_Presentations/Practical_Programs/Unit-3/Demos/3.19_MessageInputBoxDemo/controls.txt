@@ -1,0 +1,6 @@
+(form)	Form	MessageBox and InputBox	
+btnGreet	Button	Greet	(form)
+btnDelete	Button	Delete	(form)
+btnRename	Button	Rename	(form)
+btnBasic	Button	InputBox	(form)
+lblResult	Label	Nothing done yet	(form)

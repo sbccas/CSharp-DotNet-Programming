@@ -1,0 +1,5 @@
+Empty: Type a note first.
+Cancel: Not saved.
+Status: Saved note.txt
+Content: Submit the file on Friday.
+Bad folder: Could not save the file.

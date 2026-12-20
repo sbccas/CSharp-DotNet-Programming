@@ -1,0 +1,37 @@
+id: p5-06
+number: P5.06
+unit: 5
+projectType: winforms
+title: "Insert a student record"
+topics: [c403-u5-t04]
+difficulty: intermediate
+problem: "Add a new student from a form, storing NULL when the city is left empty."
+objectives:
+  - "Run INSERT with typed parameters and ExecuteNonQuery."
+  - "Send DBNull.Value for a missing value and handle a duplicate key."
+requirements:
+  - "Roll number and name are required."
+  - "A repeated roll number gives a friendly message."
+approach:
+  - "Lay out four inputs, an Insert button and a status label."
+  - "Validate, add parameters, execute and clear the boxes after success."
+explanation: "A name containing quotes or SQL words is stored exactly as typed, because parameter values are never read as SQL. The UNIQUE constraint of the database is the final protection against duplicates."
+commonMistakes:
+  - "Sending an empty string where NULL is meant."
+  - "Checking for duplicates only in the program, which two users can pass at the same time."
+variations:
+  - "Add a department ComboBox."
+  - "Return the new StudentId with SCOPE_IDENTITY."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/InsertRecord.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

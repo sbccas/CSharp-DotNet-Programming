@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="s5-inheritance-title s5-inheritance-desc">
+<title id="s5-inheritance-title">Class diagram of Person, Student and Teacher</title>
+<desc id="s5-inheritance-desc">The base class Person has Name, Phone and PrintContact. Student adds Semester and PrintCard. Teacher adds Subject. An arrow leads from Student to Person and from Teacher to Person, meaning: is a.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="s5-inheritance-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="300" fill="var(--surface,#ffffff)"/>
+<rect class="dg-primary" x="250" y="16" width="260" height="112" rx="10"/>
+<text class="dg-t dg-b" x="380" y="42" text-anchor="middle">Person</text>
+<text class="dg-t dg-s dg-m" x="272" y="68" text-anchor="start">+ Name</text>
+<text class="dg-t dg-s dg-m" x="272" y="88" text-anchor="start"># Phone</text>
+<text class="dg-t dg-s dg-m" x="272" y="108" text-anchor="start">+ PrintContact()</text>
+<rect class="dg-secondary" x="60" y="190" width="260" height="92" rx="10"/>
+<text class="dg-t dg-b" x="190" y="216" text-anchor="middle">Student</text>
+<text class="dg-t dg-s dg-m" x="82" y="242" text-anchor="start">+ Semester</text>
+<text class="dg-t dg-s dg-m" x="82" y="262" text-anchor="start">+ PrintCard()</text>
+<rect class="dg-secondary" x="440" y="190" width="260" height="92" rx="10"/>
+<text class="dg-t dg-b" x="570" y="216" text-anchor="middle">Teacher</text>
+<text class="dg-t dg-s dg-m" x="462" y="242" text-anchor="start">+ Subject</text>
+<path class="dg-line" d="M190 188 L310 132" marker-end="url(#s5-inheritance-arrow)"/>
+<path class="dg-line" d="M570 188 L450 132" marker-end="url(#s5-inheritance-arrow)"/>
+<text class="dg-t dg-b" x="210" y="156" text-anchor="middle">is a</text>
+<text class="dg-t dg-b" x="550" y="156" text-anchor="middle">is a</text>
+<text class="dg-t dg-s dg-m" x="530" y="46" text-anchor="start">+ public</text>
+<text class="dg-t dg-s dg-m" x="530" y="68" text-anchor="start"># protected</text>
+</svg>

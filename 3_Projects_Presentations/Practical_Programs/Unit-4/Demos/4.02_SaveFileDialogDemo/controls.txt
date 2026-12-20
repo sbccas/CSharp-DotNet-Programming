@@ -1,0 +1,4 @@
+(form)	Form	SaveFileDialog demo	
+txtNote	TextBox		(form)
+btnSave	Button	Save As...	(form)
+lblStatus	Label	Not saved	(form)

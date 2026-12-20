@@ -1,0 +1,37 @@
+id: p2-07
+number: P2.07
+title: Copying a value and copying a reference
+unit: 2
+topics:
+  - c403-u2-t02
+  - c403-u2-t04
+difficulty: intermediate
+projectType: console
+problem: >-
+  Show with one program that assigning an int copies the number, while assigning an array variable copies only the
+  reference to the same array. Then make a real copy of the array.
+objectives:
+  - Distinguish value types and reference types by their behaviour.
+  - Recognise two variables that refer to one object.
+  - Copy an array with Clone.
+approach:
+  - Copy an int, change the copy and print both.
+  - Assign one array variable to another, change an element and print through both variables.
+  - Create a copy with Clone, change it and print again.
+explanation: >-
+  After b = a there are two separate numbers. After shared = marks there is still one array and two variables that refer
+  to it, so a change through one variable is seen through the other. Clone creates a new array with the same elements;
+  because the elements are int values, the two arrays are then independent.
+commonMistakes:
+  - Using = to make a backup of an array before changing it.
+  - Comparing two arrays with == to compare their contents. It compares the references.
+variations:
+  - Write a loop that compares two arrays element by element.
+  - Repeat the experiment with a List<int> and new List<int>(old).
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,31 @@
+---
+import MyLearning from '../components/progress/MyLearning';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { buildCatalog } from '../lib/catalog';
+
+// Exists in both builds. The production page lists only content published in that build;
+// all figures come from the student's own browser (localStorage), never from a server.
+const catalog = await buildCatalog();
+---
+
+<BaseLayout
+  title="My Learning"
+  description="Your own learning progress on the C# .NET Learning Lab: lessons, labs, quizzes and achievements, stored only in your browser."
+  breadcrumbs={[{ label: 'My Learning' }]}
+>
+  <div class="container-wide pt-6 pb-4">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">My Learning</h1>
+    <p class="mt-3 max-w-3xl text-lg text-muted">
+      Your progress through the course on this site: lessons you have completed, interactive labs, quiz scores and Developer Passport
+      achievements. It is stored only in this browser.
+    </p>
+  </div>
+  <div class="container-wide pb-8" data-pagefind-ignore>
+    <MyLearning client:load catalog={catalog} />
+    <noscript>
+      <p class="rounded-card border border-line bg-surface p-4 text-ink">
+        Progress tracking needs JavaScript. The lessons themselves work without it.
+      </p>
+    </noscript>
+  </div>
+</BaseLayout>

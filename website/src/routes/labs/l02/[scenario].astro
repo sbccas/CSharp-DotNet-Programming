@@ -1,0 +1,18 @@
+---
+/** Lab L02 scenario pages. Injected by astro.config.mjs only when content-sources.json makes L02 visible. */
+import ExecLabScenario from '../../../components/labs/exec/ExecLabScenario.astro';
+import L02Simulator from '../../../components/labs/exec/L02Simulator';
+import { L02_TEXT, LAB_ID } from '../../../labs/l02/meta';
+import { isLabBuilt } from '../../../lib/labs';
+
+export function getStaticPaths() {
+  if (!isLabBuilt(LAB_ID)) return [];
+  return L02_TEXT.map((s) => ({ params: { scenario: s.slug } }));
+}
+
+const { scenario } = Astro.params as { scenario: string };
+---
+
+<ExecLabScenario labId="L02" slug={scenario}>
+  <L02Simulator client:load slug={scenario} />
+</ExecLabScenario>

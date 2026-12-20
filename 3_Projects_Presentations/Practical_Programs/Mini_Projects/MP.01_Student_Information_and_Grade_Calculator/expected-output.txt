@@ -1,0 +1,12 @@
+Add  Asha: Enter a positive roll number.
+Add 1 : Enter the name.
+Add 1 Asha: Database: marks from 0 to 100.
+Add 1 Asha: 1 record(s), 1 passed.
+Add 1 Ravi: Roll number 1 is already recorded.
+Add 2 Ravi: 2 record(s), 1 passed.
+Add 3 Meera: 3 record(s), 2 passed.
+Row: 1 | Asha | 4 | 240 | 80.00 | PASS | A
+Row: 2 | Ravi | 4 | 219 | 73.00 | FAIL | -
+Row: 3 | Meera | 4 | 136 | 45.33 | PASS | C
+Rows after No: 3
+Rows after Yes: 0

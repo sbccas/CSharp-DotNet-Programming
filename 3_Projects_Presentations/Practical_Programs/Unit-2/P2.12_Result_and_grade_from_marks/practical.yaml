@@ -1,0 +1,45 @@
+id: p2-12
+number: P2.12
+title: Result and grade from marks
+unit: 2
+topics:
+  - c403-u2-t08
+difficulty: beginner
+projectType: console
+problem: >-
+  Read the marks of a student out of 100 and print a grade, using an else-if ladder. Use A for 75 and above, B for 60 to
+  74, C for 50 to 59, D for 40 to 49 and F below 40. (The grade limits are an example, not a university rule.)
+objectives:
+  - Write an else-if ladder in the correct order.
+  - Validate input before using it.
+  - Test the boundary values of every range.
+approach:
+  - Read the marks and reject values outside 0 to 100.
+  - Test the highest limit first.
+  - Each else-if needs only the lower limit because higher marks were handled before.
+  - Print grade and result.
+explanation: >-
+  The conditions are tested from top to bottom, and only the first true branch runs. When the program reaches marks >=
+  60 it is already known that marks are below 75, so a second comparison is unnecessary. The boundary values 75, 74, 40
+  and 39 are the best test data.
+commonMistakes:
+  - Testing marks >= 40 first. Every passing student would then get grade D.
+  - Writing separate if statements without else, so that several grades are printed.
+variations:
+  - Rewrite the ladder as a switch expression with relational patterns.
+  - Read marks of three subjects and give a grade for the average, with F if any subject is below 40.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      74
+    expectedOutputFile: expected-output.txt
+  - input: |
+      39
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      105
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

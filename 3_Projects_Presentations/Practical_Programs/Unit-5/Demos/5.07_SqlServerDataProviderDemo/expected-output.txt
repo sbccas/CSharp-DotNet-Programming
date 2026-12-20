@@ -1,0 +1,8 @@
+SqlConnection (Microsoft.Data.SqlClient)
+SqlCommand (Microsoft.Data.SqlClient)
+SqlDataReader (Microsoft.Data.SqlClient)
+SqlDataAdapter (Microsoft.Data.SqlClient)
+Roll 101 already exists (SQL Server error 2627).
+Inserted roll 201.
+Enter a roll number above zero.
+Rows in database: 7

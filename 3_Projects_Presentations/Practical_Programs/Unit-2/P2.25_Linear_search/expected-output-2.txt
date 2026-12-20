@@ -1,0 +1,4 @@
+Roll numbers: 112 105 131 118 102 127
+Search for: 999
+Not found
+Comparisons: 6

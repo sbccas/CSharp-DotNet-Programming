@@ -1,0 +1,37 @@
+id: p5-25
+number: P5.25
+unit: 5
+projectType: winforms
+title: "Database exception handling"
+topics: [c403-u5-t07, c403-u5-t04]
+difficulty: intermediate
+problem: "Cause five common database errors safely and turn each into a helpful message."
+objectives:
+  - "Read SqlException.Number."
+  - "Set CommandTimeout and recognise a timeout."
+requirements:
+  - "The statements are fixed; the user only chooses a case."
+  - "No case changes the stored data."
+approach:
+  - "Offer the cases in a ComboBox."
+  - "Run the statement and translate the error number."
+explanation: "Every statement here fails, so nothing is changed. Matching error numbers is reliable; matching message text is not, because messages depend on language."
+commonMistakes:
+  - "Catching Exception and showing nothing."
+  - "Showing table names and server details to end users."
+variations:
+  - "Write the full error to a log file."
+  - "Retry once after a timeout."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ExceptionHandling.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

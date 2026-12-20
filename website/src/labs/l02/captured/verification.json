@@ -1,0 +1,1533 @@
+{
+  "lab": "L02",
+  "capturedWith": {
+    "sdk": "8.0.100",
+    "targetFramework": "net8.0",
+    "mode": "compatibility",
+    "os": "Windows_NT 10.0.17763 (win32 x64)",
+    "date": "2026-12-12"
+  },
+  "runs": {
+    "built-in-types?age=19": {
+      "output": "int: 4 bytes, max 2147483647\nbyte: 1 byte, max 255\nlong: 8 bytes, max 9223372036854775807\ndouble: 8 bytes\ndecimal: 16 bytes\nchar: 2 bytes, bool: 1 byte\nAsha, 19, level 4, grade A, passed True\nAverage 72.5, fee 1250.75, population 1450000000000\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | age=19",
+        "S 8 Main | age=19; level=4",
+        "S 9 Main | age=19; level=4; population=1450000000000",
+        "S 10 Main | age=19; level=4; population=1450000000000; average=72.5",
+        "S 11 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75",
+        "S 12 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'",
+        "S 13 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True",
+        "S 14 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\"",
+        "S 15 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > int: 4 bytes, max 2147483647\\n",
+        "S 16 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > byte: 1 byte, max 255\\n",
+        "S 17 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > long: 8 bytes, max 9223372036854775807\\n",
+        "S 18 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > double: 8 bytes\\n",
+        "S 19 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > decimal: 16 bytes\\n",
+        "S 20 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > char: 2 bytes, bool: 1 byte\\n",
+        "S 21 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > Asha, 19, level 4, grade A, passed True\\n",
+        "S 22 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > Average 72.5, fee 1250.75, population 1450000000000\\n",
+        "R 23 Main | age=19; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\""
+      ]
+    },
+    "built-in-types?age=0": {
+      "output": "int: 4 bytes, max 2147483647\nbyte: 1 byte, max 255\nlong: 8 bytes, max 9223372036854775807\ndouble: 8 bytes\ndecimal: 16 bytes\nchar: 2 bytes, bool: 1 byte\nAsha, 0, level 4, grade A, passed True\nAverage 72.5, fee 1250.75, population 1450000000000\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | age=0",
+        "S 8 Main | age=0; level=4",
+        "S 9 Main | age=0; level=4; population=1450000000000",
+        "S 10 Main | age=0; level=4; population=1450000000000; average=72.5",
+        "S 11 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75",
+        "S 12 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'",
+        "S 13 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True",
+        "S 14 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\"",
+        "S 15 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > int: 4 bytes, max 2147483647\\n",
+        "S 16 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > byte: 1 byte, max 255\\n",
+        "S 17 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > long: 8 bytes, max 9223372036854775807\\n",
+        "S 18 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > double: 8 bytes\\n",
+        "S 19 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > decimal: 16 bytes\\n",
+        "S 20 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > char: 2 bytes, bool: 1 byte\\n",
+        "S 21 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > Asha, 0, level 4, grade A, passed True\\n",
+        "S 22 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > Average 72.5, fee 1250.75, population 1450000000000\\n",
+        "R 23 Main | age=0; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\""
+      ]
+    },
+    "built-in-types?age=120": {
+      "output": "int: 4 bytes, max 2147483647\nbyte: 1 byte, max 255\nlong: 8 bytes, max 9223372036854775807\ndouble: 8 bytes\ndecimal: 16 bytes\nchar: 2 bytes, bool: 1 byte\nAsha, 120, level 4, grade A, passed True\nAverage 72.5, fee 1250.75, population 1450000000000\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | age=120",
+        "S 8 Main | age=120; level=4",
+        "S 9 Main | age=120; level=4; population=1450000000000",
+        "S 10 Main | age=120; level=4; population=1450000000000; average=72.5",
+        "S 11 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75",
+        "S 12 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'",
+        "S 13 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True",
+        "S 14 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\"",
+        "S 15 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > int: 4 bytes, max 2147483647\\n",
+        "S 16 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > byte: 1 byte, max 255\\n",
+        "S 17 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > long: 8 bytes, max 9223372036854775807\\n",
+        "S 18 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > double: 8 bytes\\n",
+        "S 19 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > decimal: 16 bytes\\n",
+        "S 20 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > char: 2 bytes, bool: 1 byte\\n",
+        "S 21 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > Asha, 120, level 4, grade A, passed True\\n",
+        "S 22 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\" | > Average 72.5, fee 1250.75, population 1450000000000\\n",
+        "R 23 Main | age=120; level=4; population=1450000000000; average=72.5; fee=1250.75; grade='A'; passed=True; name=\"Asha\""
+      ]
+    },
+    "choose-type?value=300": {
+      "output": "300 needs short\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=300",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=300",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = True | value=300",
+        "S 14 Main | value=300 | > 300 needs short\\n",
+        "S 20 Main | value=300 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=300"
+      ]
+    },
+    "choose-type?value=-40000": {
+      "output": "-40000 needs int\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=-40000",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=-40000",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = False | value=-40000",
+        "S 18 Main | value=-40000 | > -40000 needs int\\n",
+        "S 20 Main | value=-40000 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=-40000"
+      ]
+    },
+    "choose-type?value=-32769": {
+      "output": "-32769 needs int\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=-32769",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=-32769",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = False | value=-32769",
+        "S 18 Main | value=-32769 | > -32769 needs int\\n",
+        "S 20 Main | value=-32769 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=-32769"
+      ]
+    },
+    "choose-type?value=-32768": {
+      "output": "-32768 needs short\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=-32768",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=-32768",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = True | value=-32768",
+        "S 14 Main | value=-32768 | > -32768 needs short\\n",
+        "S 20 Main | value=-32768 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=-32768"
+      ]
+    },
+    "choose-type?value=-1": {
+      "output": "-1 needs short\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=-1",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=-1",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = True | value=-1",
+        "S 14 Main | value=-1 | > -1 needs short\\n",
+        "S 20 Main | value=-1 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=-1"
+      ]
+    },
+    "choose-type?value=0": {
+      "output": "0 fits in byte\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=0",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = True | value=0",
+        "S 10 Main | value=0 | > 0 fits in byte\\n",
+        "S 20 Main | value=0 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=0"
+      ]
+    },
+    "choose-type?value=255": {
+      "output": "255 fits in byte\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=255",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = True | value=255",
+        "S 10 Main | value=255 | > 255 fits in byte\\n",
+        "S 20 Main | value=255 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=255"
+      ]
+    },
+    "choose-type?value=256": {
+      "output": "256 needs short\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=256",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=256",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = True | value=256",
+        "S 14 Main | value=256 | > 256 needs short\\n",
+        "S 20 Main | value=256 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=256"
+      ]
+    },
+    "choose-type?value=32767": {
+      "output": "32767 needs short\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=32767",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=32767",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = True | value=32767",
+        "S 14 Main | value=32767 | > 32767 needs short\\n",
+        "S 20 Main | value=32767 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=32767"
+      ]
+    },
+    "choose-type?value=32768": {
+      "output": "32768 needs int\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=32768",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=32768",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = False | value=32768",
+        "S 18 Main | value=32768 | > 32768 needs int\\n",
+        "S 20 Main | value=32768 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=32768"
+      ]
+    },
+    "choose-type?value=70000": {
+      "output": "70000 needs int\nUse int for ordinary whole numbers\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | value=70000",
+        "C 8 Main value >= byte.MinValue && value <= byte.MaxValue = False | value=70000",
+        "C 12 Main value >= short.MinValue && value <= short.MaxValue = False | value=70000",
+        "S 18 Main | value=70000 | > 70000 needs int\\n",
+        "S 20 Main | value=70000 | > Use int for ordinary whole numbers\\n",
+        "R 21 Main | value=70000"
+      ]
+    },
+    "implicit?count=25": {
+      "output": "long: 25\ndouble: 25, decimal: 25\nCode of A: 65\ncount / 2.0 = 12.5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=25",
+        "S 8 Main | count=25; bigCount=25",
+        "S 9 Main | count=25; bigCount=25; exact=25",
+        "S 10 Main | count=25; bigCount=25; exact=25; money=25",
+        "S 11 Main | count=25; bigCount=25; exact=25; money=25; letter='A'",
+        "S 12 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65",
+        "S 13 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65; half=12.5",
+        "S 14 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65; half=12.5 | > long: 25\\n",
+        "S 15 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65; half=12.5 | > double: 25, decimal: 25\\n",
+        "S 16 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65; half=12.5 | > Code of A: 65\\n",
+        "S 17 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65; half=12.5 | > count / 2.0 = 12.5\\n",
+        "R 18 Main | count=25; bigCount=25; exact=25; money=25; letter='A'; code=65; half=12.5"
+      ]
+    },
+    "implicit?count=-100": {
+      "output": "long: -100\ndouble: -100, decimal: -100\nCode of A: 65\ncount / 2.0 = -50\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=-100",
+        "S 8 Main | count=-100; bigCount=-100",
+        "S 9 Main | count=-100; bigCount=-100; exact=-100",
+        "S 10 Main | count=-100; bigCount=-100; exact=-100; money=-100",
+        "S 11 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'",
+        "S 12 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65",
+        "S 13 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65; half=-50",
+        "S 14 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65; half=-50 | > long: -100\\n",
+        "S 15 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65; half=-50 | > double: -100, decimal: -100\\n",
+        "S 16 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65; half=-50 | > Code of A: 65\\n",
+        "S 17 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65; half=-50 | > count / 2.0 = -50\\n",
+        "R 18 Main | count=-100; bigCount=-100; exact=-100; money=-100; letter='A'; code=65; half=-50"
+      ]
+    },
+    "implicit?count=-99": {
+      "output": "long: -99\ndouble: -99, decimal: -99\nCode of A: 65\ncount / 2.0 = -49.5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=-99",
+        "S 8 Main | count=-99; bigCount=-99",
+        "S 9 Main | count=-99; bigCount=-99; exact=-99",
+        "S 10 Main | count=-99; bigCount=-99; exact=-99; money=-99",
+        "S 11 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'",
+        "S 12 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65",
+        "S 13 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65; half=-49.5",
+        "S 14 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65; half=-49.5 | > long: -99\\n",
+        "S 15 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65; half=-49.5 | > double: -99, decimal: -99\\n",
+        "S 16 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65; half=-49.5 | > Code of A: 65\\n",
+        "S 17 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65; half=-49.5 | > count / 2.0 = -49.5\\n",
+        "R 18 Main | count=-99; bigCount=-99; exact=-99; money=-99; letter='A'; code=65; half=-49.5"
+      ]
+    },
+    "implicit?count=-1": {
+      "output": "long: -1\ndouble: -1, decimal: -1\nCode of A: 65\ncount / 2.0 = -0.5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=-1",
+        "S 8 Main | count=-1; bigCount=-1",
+        "S 9 Main | count=-1; bigCount=-1; exact=-1",
+        "S 10 Main | count=-1; bigCount=-1; exact=-1; money=-1",
+        "S 11 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'",
+        "S 12 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65",
+        "S 13 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65; half=-0.5",
+        "S 14 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65; half=-0.5 | > long: -1\\n",
+        "S 15 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65; half=-0.5 | > double: -1, decimal: -1\\n",
+        "S 16 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65; half=-0.5 | > Code of A: 65\\n",
+        "S 17 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65; half=-0.5 | > count / 2.0 = -0.5\\n",
+        "R 18 Main | count=-1; bigCount=-1; exact=-1; money=-1; letter='A'; code=65; half=-0.5"
+      ]
+    },
+    "implicit?count=0": {
+      "output": "long: 0\ndouble: 0, decimal: 0\nCode of A: 65\ncount / 2.0 = 0\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=0",
+        "S 8 Main | count=0; bigCount=0",
+        "S 9 Main | count=0; bigCount=0; exact=0",
+        "S 10 Main | count=0; bigCount=0; exact=0; money=0",
+        "S 11 Main | count=0; bigCount=0; exact=0; money=0; letter='A'",
+        "S 12 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65",
+        "S 13 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65; half=0",
+        "S 14 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65; half=0 | > long: 0\\n",
+        "S 15 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65; half=0 | > double: 0, decimal: 0\\n",
+        "S 16 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65; half=0 | > Code of A: 65\\n",
+        "S 17 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65; half=0 | > count / 2.0 = 0\\n",
+        "R 18 Main | count=0; bigCount=0; exact=0; money=0; letter='A'; code=65; half=0"
+      ]
+    },
+    "implicit?count=1": {
+      "output": "long: 1\ndouble: 1, decimal: 1\nCode of A: 65\ncount / 2.0 = 0.5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=1",
+        "S 8 Main | count=1; bigCount=1",
+        "S 9 Main | count=1; bigCount=1; exact=1",
+        "S 10 Main | count=1; bigCount=1; exact=1; money=1",
+        "S 11 Main | count=1; bigCount=1; exact=1; money=1; letter='A'",
+        "S 12 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65",
+        "S 13 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65; half=0.5",
+        "S 14 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65; half=0.5 | > long: 1\\n",
+        "S 15 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65; half=0.5 | > double: 1, decimal: 1\\n",
+        "S 16 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65; half=0.5 | > Code of A: 65\\n",
+        "S 17 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65; half=0.5 | > count / 2.0 = 0.5\\n",
+        "R 18 Main | count=1; bigCount=1; exact=1; money=1; letter='A'; code=65; half=0.5"
+      ]
+    },
+    "implicit?count=2": {
+      "output": "long: 2\ndouble: 2, decimal: 2\nCode of A: 65\ncount / 2.0 = 1\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=2",
+        "S 8 Main | count=2; bigCount=2",
+        "S 9 Main | count=2; bigCount=2; exact=2",
+        "S 10 Main | count=2; bigCount=2; exact=2; money=2",
+        "S 11 Main | count=2; bigCount=2; exact=2; money=2; letter='A'",
+        "S 12 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65",
+        "S 13 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65; half=1",
+        "S 14 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65; half=1 | > long: 2\\n",
+        "S 15 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65; half=1 | > double: 2, decimal: 2\\n",
+        "S 16 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65; half=1 | > Code of A: 65\\n",
+        "S 17 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65; half=1 | > count / 2.0 = 1\\n",
+        "R 18 Main | count=2; bigCount=2; exact=2; money=2; letter='A'; code=65; half=1"
+      ]
+    },
+    "implicit?count=99": {
+      "output": "long: 99\ndouble: 99, decimal: 99\nCode of A: 65\ncount / 2.0 = 49.5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=99",
+        "S 8 Main | count=99; bigCount=99",
+        "S 9 Main | count=99; bigCount=99; exact=99",
+        "S 10 Main | count=99; bigCount=99; exact=99; money=99",
+        "S 11 Main | count=99; bigCount=99; exact=99; money=99; letter='A'",
+        "S 12 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65",
+        "S 13 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65; half=49.5",
+        "S 14 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65; half=49.5 | > long: 99\\n",
+        "S 15 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65; half=49.5 | > double: 99, decimal: 99\\n",
+        "S 16 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65; half=49.5 | > Code of A: 65\\n",
+        "S 17 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65; half=49.5 | > count / 2.0 = 49.5\\n",
+        "R 18 Main | count=99; bigCount=99; exact=99; money=99; letter='A'; code=65; half=49.5"
+      ]
+    },
+    "implicit?count=100": {
+      "output": "long: 100\ndouble: 100, decimal: 100\nCode of A: 65\ncount / 2.0 = 50\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | count=100",
+        "S 8 Main | count=100; bigCount=100",
+        "S 9 Main | count=100; bigCount=100; exact=100",
+        "S 10 Main | count=100; bigCount=100; exact=100; money=100",
+        "S 11 Main | count=100; bigCount=100; exact=100; money=100; letter='A'",
+        "S 12 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65",
+        "S 13 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65; half=50",
+        "S 14 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65; half=50 | > long: 100\\n",
+        "S 15 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65; half=50 | > double: 100, decimal: 100\\n",
+        "S 16 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65; half=50 | > Code of A: 65\\n",
+        "S 17 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65; half=50 | > count / 2.0 = 50\\n",
+        "R 18 Main | count=100; bigCount=100; exact=100; money=100; letter='A'; code=65; half=50"
+      ]
+    },
+    "explicit-cast?number=300": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)300 = 44\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=300",
+        "S 8 Main | number=300; price=99.99",
+        "S 9 Main | number=300; price=99.99; rupees=99",
+        "S 10 Main | number=300; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=300; price=99.99; rupees=99; rounded=100; small=44",
+        "S 12 Main | number=300; price=99.99; rupees=99; rounded=100; small=44; letter='B'",
+        "S 13 Main | number=300; price=99.99; rupees=99; rounded=100; small=44; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=300; price=99.99; rupees=99; rounded=100; small=44; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=300; price=99.99; rupees=99; rounded=100; small=44; letter='B' | > (byte)300 = 44\\n",
+        "S 16 Main | number=300; price=99.99; rupees=99; rounded=100; small=44; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=300; price=99.99; rupees=99; rounded=100; small=44; letter='B'"
+      ]
+    },
+    "explicit-cast?number=0": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)0 = 0\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=0",
+        "S 8 Main | number=0; price=99.99",
+        "S 9 Main | number=0; price=99.99; rupees=99",
+        "S 10 Main | number=0; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=0; price=99.99; rupees=99; rounded=100; small=0",
+        "S 12 Main | number=0; price=99.99; rupees=99; rounded=100; small=0; letter='B'",
+        "S 13 Main | number=0; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=0; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=0; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (byte)0 = 0\\n",
+        "S 16 Main | number=0; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=0; price=99.99; rupees=99; rounded=100; small=0; letter='B'"
+      ]
+    },
+    "explicit-cast?number=1": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)1 = 1\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=1",
+        "S 8 Main | number=1; price=99.99",
+        "S 9 Main | number=1; price=99.99; rupees=99",
+        "S 10 Main | number=1; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=1; price=99.99; rupees=99; rounded=100; small=1",
+        "S 12 Main | number=1; price=99.99; rupees=99; rounded=100; small=1; letter='B'",
+        "S 13 Main | number=1; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=1; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=1; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > (byte)1 = 1\\n",
+        "S 16 Main | number=1; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=1; price=99.99; rupees=99; rounded=100; small=1; letter='B'"
+      ]
+    },
+    "explicit-cast?number=65": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)65 = 65\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=65",
+        "S 8 Main | number=65; price=99.99",
+        "S 9 Main | number=65; price=99.99; rupees=99",
+        "S 10 Main | number=65; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=65; price=99.99; rupees=99; rounded=100; small=65",
+        "S 12 Main | number=65; price=99.99; rupees=99; rounded=100; small=65; letter='B'",
+        "S 13 Main | number=65; price=99.99; rupees=99; rounded=100; small=65; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=65; price=99.99; rupees=99; rounded=100; small=65; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=65; price=99.99; rupees=99; rounded=100; small=65; letter='B' | > (byte)65 = 65\\n",
+        "S 16 Main | number=65; price=99.99; rupees=99; rounded=100; small=65; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=65; price=99.99; rupees=99; rounded=100; small=65; letter='B'"
+      ]
+    },
+    "explicit-cast?number=127": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)127 = 127\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=127",
+        "S 8 Main | number=127; price=99.99",
+        "S 9 Main | number=127; price=99.99; rupees=99",
+        "S 10 Main | number=127; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=127; price=99.99; rupees=99; rounded=100; small=127",
+        "S 12 Main | number=127; price=99.99; rupees=99; rounded=100; small=127; letter='B'",
+        "S 13 Main | number=127; price=99.99; rupees=99; rounded=100; small=127; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=127; price=99.99; rupees=99; rounded=100; small=127; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=127; price=99.99; rupees=99; rounded=100; small=127; letter='B' | > (byte)127 = 127\\n",
+        "S 16 Main | number=127; price=99.99; rupees=99; rounded=100; small=127; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=127; price=99.99; rupees=99; rounded=100; small=127; letter='B'"
+      ]
+    },
+    "explicit-cast?number=128": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)128 = 128\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=128",
+        "S 8 Main | number=128; price=99.99",
+        "S 9 Main | number=128; price=99.99; rupees=99",
+        "S 10 Main | number=128; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=128; price=99.99; rupees=99; rounded=100; small=128",
+        "S 12 Main | number=128; price=99.99; rupees=99; rounded=100; small=128; letter='B'",
+        "S 13 Main | number=128; price=99.99; rupees=99; rounded=100; small=128; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=128; price=99.99; rupees=99; rounded=100; small=128; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=128; price=99.99; rupees=99; rounded=100; small=128; letter='B' | > (byte)128 = 128\\n",
+        "S 16 Main | number=128; price=99.99; rupees=99; rounded=100; small=128; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=128; price=99.99; rupees=99; rounded=100; small=128; letter='B'"
+      ]
+    },
+    "explicit-cast?number=255": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)255 = 255\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=255",
+        "S 8 Main | number=255; price=99.99",
+        "S 9 Main | number=255; price=99.99; rupees=99",
+        "S 10 Main | number=255; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=255; price=99.99; rupees=99; rounded=100; small=255",
+        "S 12 Main | number=255; price=99.99; rupees=99; rounded=100; small=255; letter='B'",
+        "S 13 Main | number=255; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=255; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=255; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > (byte)255 = 255\\n",
+        "S 16 Main | number=255; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=255; price=99.99; rupees=99; rounded=100; small=255; letter='B'"
+      ]
+    },
+    "explicit-cast?number=256": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)256 = 0\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=256",
+        "S 8 Main | number=256; price=99.99",
+        "S 9 Main | number=256; price=99.99; rupees=99",
+        "S 10 Main | number=256; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=256; price=99.99; rupees=99; rounded=100; small=0",
+        "S 12 Main | number=256; price=99.99; rupees=99; rounded=100; small=0; letter='B'",
+        "S 13 Main | number=256; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=256; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=256; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (byte)256 = 0\\n",
+        "S 16 Main | number=256; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=256; price=99.99; rupees=99; rounded=100; small=0; letter='B'"
+      ]
+    },
+    "explicit-cast?number=257": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)257 = 1\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=257",
+        "S 8 Main | number=257; price=99.99",
+        "S 9 Main | number=257; price=99.99; rupees=99",
+        "S 10 Main | number=257; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=257; price=99.99; rupees=99; rounded=100; small=1",
+        "S 12 Main | number=257; price=99.99; rupees=99; rounded=100; small=1; letter='B'",
+        "S 13 Main | number=257; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=257; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=257; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > (byte)257 = 1\\n",
+        "S 16 Main | number=257; price=99.99; rupees=99; rounded=100; small=1; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=257; price=99.99; rupees=99; rounded=100; small=1; letter='B'"
+      ]
+    },
+    "explicit-cast?number=511": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)511 = 255\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=511",
+        "S 8 Main | number=511; price=99.99",
+        "S 9 Main | number=511; price=99.99; rupees=99",
+        "S 10 Main | number=511; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=511; price=99.99; rupees=99; rounded=100; small=255",
+        "S 12 Main | number=511; price=99.99; rupees=99; rounded=100; small=255; letter='B'",
+        "S 13 Main | number=511; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=511; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=511; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > (byte)511 = 255\\n",
+        "S 16 Main | number=511; price=99.99; rupees=99; rounded=100; small=255; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=511; price=99.99; rupees=99; rounded=100; small=255; letter='B'"
+      ]
+    },
+    "explicit-cast?number=512": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)512 = 0\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=512",
+        "S 8 Main | number=512; price=99.99",
+        "S 9 Main | number=512; price=99.99; rupees=99",
+        "S 10 Main | number=512; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=512; price=99.99; rupees=99; rounded=100; small=0",
+        "S 12 Main | number=512; price=99.99; rupees=99; rounded=100; small=0; letter='B'",
+        "S 13 Main | number=512; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=512; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=512; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (byte)512 = 0\\n",
+        "S 16 Main | number=512; price=99.99; rupees=99; rounded=100; small=0; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=512; price=99.99; rupees=99; rounded=100; small=0; letter='B'"
+      ]
+    },
+    "explicit-cast?number=1000": {
+      "output": "(int)99.99 = 99\nConvert.ToInt32(99.99) = 100\n(byte)1000 = 232\n(char)66 = B\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | number=1000",
+        "S 8 Main | number=1000; price=99.99",
+        "S 9 Main | number=1000; price=99.99; rupees=99",
+        "S 10 Main | number=1000; price=99.99; rupees=99; rounded=100",
+        "S 11 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232",
+        "S 12 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232; letter='B'",
+        "S 13 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232; letter='B' | > (int)99.99 = 99\\n",
+        "S 14 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232; letter='B' | > Convert.ToInt32(99.99) = 100\\n",
+        "S 15 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232; letter='B' | > (byte)1000 = 232\\n",
+        "S 16 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232; letter='B' | > (char)66 = B\\n",
+        "R 17 Main | number=1000; price=99.99; rupees=99; rounded=100; small=232; letter='B'"
+      ]
+    },
+    "division?total=17&parts=5": {
+      "output": "int / int = 3, remainder 2\ndouble wrong = 3\nright is larger: True\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=17",
+        "S 8 Main | total=17; parts=5",
+        "S 9 Main | total=17; parts=5; whole=3",
+        "S 10 Main | total=17; parts=5; whole=3; left=2",
+        "S 11 Main | total=17; parts=5; whole=3; left=2; wrong=3",
+        "S 12 Main | total=17; parts=5; whole=3; left=2; wrong=3; right=3.4",
+        "S 13 Main | total=17; parts=5; whole=3; left=2; wrong=3; right=3.4 | > int / int = 3, remainder 2\\n",
+        "S 14 Main | total=17; parts=5; whole=3; left=2; wrong=3; right=3.4 | > double wrong = 3\\n",
+        "S 15 Main | total=17; parts=5; whole=3; left=2; wrong=3; right=3.4 | > right is larger: True\\n",
+        "R 16 Main | total=17; parts=5; whole=3; left=2; wrong=3; right=3.4"
+      ]
+    },
+    "division?total=0&parts=1": {
+      "output": "int / int = 0, remainder 0\ndouble wrong = 0\nright is larger: False\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=0",
+        "S 8 Main | total=0; parts=1",
+        "S 9 Main | total=0; parts=1; whole=0",
+        "S 10 Main | total=0; parts=1; whole=0; left=0",
+        "S 11 Main | total=0; parts=1; whole=0; left=0; wrong=0",
+        "S 12 Main | total=0; parts=1; whole=0; left=0; wrong=0; right=0",
+        "S 13 Main | total=0; parts=1; whole=0; left=0; wrong=0; right=0 | > int / int = 0, remainder 0\\n",
+        "S 14 Main | total=0; parts=1; whole=0; left=0; wrong=0; right=0 | > double wrong = 0\\n",
+        "S 15 Main | total=0; parts=1; whole=0; left=0; wrong=0; right=0 | > right is larger: False\\n",
+        "R 16 Main | total=0; parts=1; whole=0; left=0; wrong=0; right=0"
+      ]
+    },
+    "division?total=0&parts=9": {
+      "output": "int / int = 0, remainder 0\ndouble wrong = 0\nright is larger: False\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=0",
+        "S 8 Main | total=0; parts=9",
+        "S 9 Main | total=0; parts=9; whole=0",
+        "S 10 Main | total=0; parts=9; whole=0; left=0",
+        "S 11 Main | total=0; parts=9; whole=0; left=0; wrong=0",
+        "S 12 Main | total=0; parts=9; whole=0; left=0; wrong=0; right=0",
+        "S 13 Main | total=0; parts=9; whole=0; left=0; wrong=0; right=0 | > int / int = 0, remainder 0\\n",
+        "S 14 Main | total=0; parts=9; whole=0; left=0; wrong=0; right=0 | > double wrong = 0\\n",
+        "S 15 Main | total=0; parts=9; whole=0; left=0; wrong=0; right=0 | > right is larger: False\\n",
+        "R 16 Main | total=0; parts=9; whole=0; left=0; wrong=0; right=0"
+      ]
+    },
+    "division?total=50&parts=1": {
+      "output": "int / int = 50, remainder 0\ndouble wrong = 50\nright is larger: False\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=50",
+        "S 8 Main | total=50; parts=1",
+        "S 9 Main | total=50; parts=1; whole=50",
+        "S 10 Main | total=50; parts=1; whole=50; left=0",
+        "S 11 Main | total=50; parts=1; whole=50; left=0; wrong=50",
+        "S 12 Main | total=50; parts=1; whole=50; left=0; wrong=50; right=50",
+        "S 13 Main | total=50; parts=1; whole=50; left=0; wrong=50; right=50 | > int / int = 50, remainder 0\\n",
+        "S 14 Main | total=50; parts=1; whole=50; left=0; wrong=50; right=50 | > double wrong = 50\\n",
+        "S 15 Main | total=50; parts=1; whole=50; left=0; wrong=50; right=50 | > right is larger: False\\n",
+        "R 16 Main | total=50; parts=1; whole=50; left=0; wrong=50; right=50"
+      ]
+    },
+    "division?total=50&parts=9": {
+      "output": "int / int = 5, remainder 5\ndouble wrong = 5\nright is larger: True\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=50",
+        "S 8 Main | total=50; parts=9",
+        "S 9 Main | total=50; parts=9; whole=5",
+        "S 10 Main | total=50; parts=9; whole=5; left=5",
+        "S 11 Main | total=50; parts=9; whole=5; left=5; wrong=5",
+        "S 12 Main | total=50; parts=9; whole=5; left=5; wrong=5; right=5.555555555555555",
+        "S 13 Main | total=50; parts=9; whole=5; left=5; wrong=5; right=5.555555555555555 | > int / int = 5, remainder 5\\n",
+        "S 14 Main | total=50; parts=9; whole=5; left=5; wrong=5; right=5.555555555555555 | > double wrong = 5\\n",
+        "S 15 Main | total=50; parts=9; whole=5; left=5; wrong=5; right=5.555555555555555 | > right is larger: True\\n",
+        "R 16 Main | total=50; parts=9; whole=5; left=5; wrong=5; right=5.555555555555555"
+      ]
+    },
+    "division?total=1&parts=3": {
+      "output": "int / int = 0, remainder 1\ndouble wrong = 0\nright is larger: True\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=1",
+        "S 8 Main | total=1; parts=3",
+        "S 9 Main | total=1; parts=3; whole=0",
+        "S 10 Main | total=1; parts=3; whole=0; left=1",
+        "S 11 Main | total=1; parts=3; whole=0; left=1; wrong=0",
+        "S 12 Main | total=1; parts=3; whole=0; left=1; wrong=0; right=0.3333333333333333",
+        "S 13 Main | total=1; parts=3; whole=0; left=1; wrong=0; right=0.3333333333333333 | > int / int = 0, remainder 1\\n",
+        "S 14 Main | total=1; parts=3; whole=0; left=1; wrong=0; right=0.3333333333333333 | > double wrong = 0\\n",
+        "S 15 Main | total=1; parts=3; whole=0; left=1; wrong=0; right=0.3333333333333333 | > right is larger: True\\n",
+        "R 16 Main | total=1; parts=3; whole=0; left=1; wrong=0; right=0.3333333333333333"
+      ]
+    },
+    "division?total=10&parts=5": {
+      "output": "int / int = 2, remainder 0\ndouble wrong = 2\nright is larger: False\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=10",
+        "S 8 Main | total=10; parts=5",
+        "S 9 Main | total=10; parts=5; whole=2",
+        "S 10 Main | total=10; parts=5; whole=2; left=0",
+        "S 11 Main | total=10; parts=5; whole=2; left=0; wrong=2",
+        "S 12 Main | total=10; parts=5; whole=2; left=0; wrong=2; right=2",
+        "S 13 Main | total=10; parts=5; whole=2; left=0; wrong=2; right=2 | > int / int = 2, remainder 0\\n",
+        "S 14 Main | total=10; parts=5; whole=2; left=0; wrong=2; right=2 | > double wrong = 2\\n",
+        "S 15 Main | total=10; parts=5; whole=2; left=0; wrong=2; right=2 | > right is larger: False\\n",
+        "R 16 Main | total=10; parts=5; whole=2; left=0; wrong=2; right=2"
+      ]
+    },
+    "division?total=49&parts=7": {
+      "output": "int / int = 7, remainder 0\ndouble wrong = 7\nright is larger: False\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=49",
+        "S 8 Main | total=49; parts=7",
+        "S 9 Main | total=49; parts=7; whole=7",
+        "S 10 Main | total=49; parts=7; whole=7; left=0",
+        "S 11 Main | total=49; parts=7; whole=7; left=0; wrong=7",
+        "S 12 Main | total=49; parts=7; whole=7; left=0; wrong=7; right=7",
+        "S 13 Main | total=49; parts=7; whole=7; left=0; wrong=7; right=7 | > int / int = 7, remainder 0\\n",
+        "S 14 Main | total=49; parts=7; whole=7; left=0; wrong=7; right=7 | > double wrong = 7\\n",
+        "S 15 Main | total=49; parts=7; whole=7; left=0; wrong=7; right=7 | > right is larger: False\\n",
+        "R 16 Main | total=49; parts=7; whole=7; left=0; wrong=7; right=7"
+      ]
+    },
+    "division?total=20&parts=6": {
+      "output": "int / int = 3, remainder 2\ndouble wrong = 3\nright is larger: True\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=20",
+        "S 8 Main | total=20; parts=6",
+        "S 9 Main | total=20; parts=6; whole=3",
+        "S 10 Main | total=20; parts=6; whole=3; left=2",
+        "S 11 Main | total=20; parts=6; whole=3; left=2; wrong=3",
+        "S 12 Main | total=20; parts=6; whole=3; left=2; wrong=3; right=3.3333333333333335",
+        "S 13 Main | total=20; parts=6; whole=3; left=2; wrong=3; right=3.3333333333333335 | > int / int = 3, remainder 2\\n",
+        "S 14 Main | total=20; parts=6; whole=3; left=2; wrong=3; right=3.3333333333333335 | > double wrong = 3\\n",
+        "S 15 Main | total=20; parts=6; whole=3; left=2; wrong=3; right=3.3333333333333335 | > right is larger: True\\n",
+        "R 16 Main | total=20; parts=6; whole=3; left=2; wrong=3; right=3.3333333333333335"
+      ]
+    },
+    "division?total=35&parts=8": {
+      "output": "int / int = 4, remainder 3\ndouble wrong = 4\nright is larger: True\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=35",
+        "S 8 Main | total=35; parts=8",
+        "S 9 Main | total=35; parts=8; whole=4",
+        "S 10 Main | total=35; parts=8; whole=4; left=3",
+        "S 11 Main | total=35; parts=8; whole=4; left=3; wrong=4",
+        "S 12 Main | total=35; parts=8; whole=4; left=3; wrong=4; right=4.375",
+        "S 13 Main | total=35; parts=8; whole=4; left=3; wrong=4; right=4.375 | > int / int = 4, remainder 3\\n",
+        "S 14 Main | total=35; parts=8; whole=4; left=3; wrong=4; right=4.375 | > double wrong = 4\\n",
+        "S 15 Main | total=35; parts=8; whole=4; left=3; wrong=4; right=4.375 | > right is larger: True\\n",
+        "R 16 Main | total=35; parts=8; whole=4; left=3; wrong=4; right=4.375"
+      ]
+    },
+    "division?total=5&parts=2": {
+      "output": "int / int = 2, remainder 1\ndouble wrong = 2\nright is larger: True\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | total=5",
+        "S 8 Main | total=5; parts=2",
+        "S 9 Main | total=5; parts=2; whole=2",
+        "S 10 Main | total=5; parts=2; whole=2; left=1",
+        "S 11 Main | total=5; parts=2; whole=2; left=1; wrong=2",
+        "S 12 Main | total=5; parts=2; whole=2; left=1; wrong=2; right=2.5",
+        "S 13 Main | total=5; parts=2; whole=2; left=1; wrong=2; right=2.5 | > int / int = 2, remainder 1\\n",
+        "S 14 Main | total=5; parts=2; whole=2; left=1; wrong=2; right=2.5 | > double wrong = 2\\n",
+        "S 15 Main | total=5; parts=2; whole=2; left=1; wrong=2; right=2.5 | > right is larger: True\\n",
+        "R 16 Main | total=5; parts=2; whole=2; left=1; wrong=2; right=2.5"
+      ]
+    },
+    "parse?choice=0": {
+      "output": "TryParse gave 75\nParse gave 75\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | choice=0",
+        "S 8 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}",
+        "S 9 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"",
+        "S 10 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"",
+        "C 11 Main int.TryParse(text, out marks) = True | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"; marks=75",
+        "S 13 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"; marks=75 | > TryParse gave 75\\n",
+        "S 21 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"; marks=75; again=75",
+        "S 22 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"; marks=75; again=75 | > Parse gave 75\\n",
+        "R 32 Main | choice=0; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"75\"; marks=75"
+      ]
+    },
+    "parse?choice=1": {
+      "output": "TryParse failed, marks = 0\nParse failed: not a whole number\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | choice=1",
+        "S 8 Main | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}",
+        "S 9 Main | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"",
+        "S 10 Main | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"",
+        "C 11 Main int.TryParse(text, out marks) = False | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"; marks=0",
+        "S 17 Main | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"; marks=0 | > TryParse failed, marks = 0\\n",
+        "K 24 Main FormatException from line 21 | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"; marks=0",
+        "S 26 Main | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"; marks=0 | > Parse failed: not a whole number\\n",
+        "R 32 Main | choice=1; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"abc\"; marks=0"
+      ]
+    },
+    "parse?choice=2": {
+      "output": "TryParse failed, marks = 0\nParse failed: not a whole number\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | choice=2",
+        "S 8 Main | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}",
+        "S 9 Main | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"",
+        "S 10 Main | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"",
+        "C 11 Main int.TryParse(text, out marks) = False | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"; marks=0",
+        "S 17 Main | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"; marks=0 | > TryParse failed, marks = 0\\n",
+        "K 24 Main FormatException from line 21 | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"; marks=0",
+        "S 26 Main | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"; marks=0 | > Parse failed: not a whole number\\n",
+        "R 32 Main | choice=2; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"\"; marks=0"
+      ]
+    },
+    "parse?choice=3": {
+      "output": "TryParse failed, marks = 0\nParse failed: outside the int range\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | choice=3",
+        "S 8 Main | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}",
+        "S 9 Main | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"",
+        "S 10 Main | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"",
+        "C 11 Main int.TryParse(text, out marks) = False | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"; marks=0",
+        "S 17 Main | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"; marks=0 | > TryParse failed, marks = 0\\n",
+        "K 28 Main OverflowException from line 21 | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"; marks=0",
+        "S 30 Main | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"; marks=0 | > Parse failed: outside the int range\\n",
+        "R 32 Main | choice=3; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"3000000000\"; marks=0"
+      ]
+    },
+    "parse?choice=4": {
+      "output": "TryParse failed, marks = 0\nParse failed: not a whole number\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | choice=4",
+        "S 8 Main | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}",
+        "S 9 Main | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"",
+        "S 10 Main | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"",
+        "C 11 Main int.TryParse(text, out marks) = False | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"; marks=0",
+        "S 17 Main | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"; marks=0 | > TryParse failed, marks = 0\\n",
+        "K 24 Main FormatException from line 21 | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"; marks=0",
+        "S 26 Main | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"; marks=0 | > Parse failed: not a whole number\\n",
+        "R 32 Main | choice=4; samples=@1 string[5]{\"75\",\"abc\",\"\",\"3000000000\",\"7.5\"}; text=\"7.5\"; marks=0"
+      ]
+    },
+    "boxing?marks=75": {
+      "output": "marks = 80, unboxed = 75\nType in the box: System.Int32\nThe box holds an int, not a long\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | marks=75",
+        "S 8 Main | marks=75; box=@1 box int{75}",
+        "S 9 Main | marks=80; box=@1 box int{75}",
+        "S 10 Main | marks=80; box=@1 box int{75}; unboxed=75",
+        "S 11 Main | marks=80; box=@1 box int{75}; unboxed=75 | > marks = 80, unboxed = 75\\n",
+        "S 12 Main | marks=80; box=@1 box int{75}; unboxed=75 | > Type in the box: System.Int32\\n",
+        "K 18 Main InvalidCastException from line 15 | marks=80; box=@1 box int{75}; unboxed=75",
+        "S 20 Main | marks=80; box=@1 box int{75}; unboxed=75 | > The box holds an int, not a long\\n",
+        "R 22 Main | marks=80; box=@1 box int{75}; unboxed=75"
+      ]
+    },
+    "boxing?marks=0": {
+      "output": "marks = 5, unboxed = 0\nType in the box: System.Int32\nThe box holds an int, not a long\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | marks=0",
+        "S 8 Main | marks=0; box=@1 box int{0}",
+        "S 9 Main | marks=5; box=@1 box int{0}",
+        "S 10 Main | marks=5; box=@1 box int{0}; unboxed=0",
+        "S 11 Main | marks=5; box=@1 box int{0}; unboxed=0 | > marks = 5, unboxed = 0\\n",
+        "S 12 Main | marks=5; box=@1 box int{0}; unboxed=0 | > Type in the box: System.Int32\\n",
+        "K 18 Main InvalidCastException from line 15 | marks=5; box=@1 box int{0}; unboxed=0",
+        "S 20 Main | marks=5; box=@1 box int{0}; unboxed=0 | > The box holds an int, not a long\\n",
+        "R 22 Main | marks=5; box=@1 box int{0}; unboxed=0"
+      ]
+    },
+    "boxing?marks=50": {
+      "output": "marks = 55, unboxed = 50\nType in the box: System.Int32\nThe box holds an int, not a long\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | marks=50",
+        "S 8 Main | marks=50; box=@1 box int{50}",
+        "S 9 Main | marks=55; box=@1 box int{50}",
+        "S 10 Main | marks=55; box=@1 box int{50}; unboxed=50",
+        "S 11 Main | marks=55; box=@1 box int{50}; unboxed=50 | > marks = 55, unboxed = 50\\n",
+        "S 12 Main | marks=55; box=@1 box int{50}; unboxed=50 | > Type in the box: System.Int32\\n",
+        "K 18 Main InvalidCastException from line 15 | marks=55; box=@1 box int{50}; unboxed=50",
+        "S 20 Main | marks=55; box=@1 box int{50}; unboxed=50 | > The box holds an int, not a long\\n",
+        "R 22 Main | marks=55; box=@1 box int{50}; unboxed=50"
+      ]
+    },
+    "boxing?marks=100": {
+      "output": "marks = 105, unboxed = 100\nType in the box: System.Int32\nThe box holds an int, not a long\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | marks=100",
+        "S 8 Main | marks=100; box=@1 box int{100}",
+        "S 9 Main | marks=105; box=@1 box int{100}",
+        "S 10 Main | marks=105; box=@1 box int{100}; unboxed=100",
+        "S 11 Main | marks=105; box=@1 box int{100}; unboxed=100 | > marks = 105, unboxed = 100\\n",
+        "S 12 Main | marks=105; box=@1 box int{100}; unboxed=100 | > Type in the box: System.Int32\\n",
+        "K 18 Main InvalidCastException from line 15 | marks=105; box=@1 box int{100}; unboxed=100",
+        "S 20 Main | marks=105; box=@1 box int{100}; unboxed=100 | > The box holds an int, not a long\\n",
+        "R 22 Main | marks=105; box=@1 box int{100}; unboxed=100"
+      ]
+    },
+    "nullable?written=0": {
+      "output": "HasValue: False\nShown: 0\nBonus is null: True\nFinal: 35\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | written=0",
+        "S 8 Main | written=0; marks=null",
+        "C 9 Main written == 1 = False | written=0; marks=null",
+        "S 13 Main | written=0; marks=null | > HasValue: False\\n",
+        "S 14 Main | written=0; marks=null; shown=0",
+        "S 15 Main | written=0; marks=null; shown=0 | > Shown: 0\\n",
+        "S 16 Main | written=0; marks=null; shown=0; bonus=null",
+        "S 17 Main | written=0; marks=null; shown=0; bonus=null | > Bonus is null: True\\n",
+        "S 18 Main | written=0; marks=null; shown=0; bonus=null; finalMarks=35",
+        "S 19 Main | written=0; marks=null; shown=0; bonus=null; finalMarks=35 | > Final: 35\\n",
+        "R 20 Main | written=0; marks=null; shown=0; bonus=null; finalMarks=35"
+      ]
+    },
+    "nullable?written=1": {
+      "output": "HasValue: True\nShown: 64\nBonus is null: False\nFinal: 64\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | written=1",
+        "S 8 Main | written=1; marks=null",
+        "C 9 Main written == 1 = True | written=1; marks=null",
+        "S 11 Main | written=1; marks=64",
+        "S 13 Main | written=1; marks=64 | > HasValue: True\\n",
+        "S 14 Main | written=1; marks=64; shown=64",
+        "S 15 Main | written=1; marks=64; shown=64 | > Shown: 64\\n",
+        "S 16 Main | written=1; marks=64; shown=64; bonus=69",
+        "S 17 Main | written=1; marks=64; shown=64; bonus=69 | > Bonus is null: False\\n",
+        "S 18 Main | written=1; marks=64; shown=64; bonus=69; finalMarks=64",
+        "S 19 Main | written=1; marks=64; shown=64; bonus=69; finalMarks=64 | > Final: 64\\n",
+        "R 20 Main | written=1; marks=64; shown=64; bonus=69; finalMarks=64"
+      ]
+    },
+    "overflow?add=0": {
+      "output": "unchecked: 2147483647\nlong: 2147483647\nchecked: 2147483647\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=0",
+        "S 8 Main | add=0; big=2147483647",
+        "S 9 Main | add=0; big=2147483647; wrapped=2147483647",
+        "S 10 Main | add=0; big=2147483647; wrapped=2147483647 | > unchecked: 2147483647\\n",
+        "S 11 Main | add=0; big=2147483647; wrapped=2147483647; wide=2147483647",
+        "S 12 Main | add=0; big=2147483647; wrapped=2147483647; wide=2147483647 | > long: 2147483647\\n",
+        "S 15 Main | add=0; big=2147483647; wrapped=2147483647; wide=2147483647; safe=2147483647",
+        "S 16 Main | add=0; big=2147483647; wrapped=2147483647; wide=2147483647; safe=2147483647 | > checked: 2147483647\\n",
+        "R 22 Main | add=0; big=2147483647; wrapped=2147483647; wide=2147483647"
+      ]
+    },
+    "overflow?add=1": {
+      "output": "unchecked: -2147483648\nlong: 2147483648\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=1",
+        "S 8 Main | add=1; big=2147483647",
+        "S 9 Main | add=1; big=2147483647; wrapped=-2147483648",
+        "S 10 Main | add=1; big=2147483647; wrapped=-2147483648 | > unchecked: -2147483648\\n",
+        "S 11 Main | add=1; big=2147483647; wrapped=-2147483648; wide=2147483648",
+        "S 12 Main | add=1; big=2147483647; wrapped=-2147483648; wide=2147483648 | > long: 2147483648\\n",
+        "K 18 Main OverflowException from line 15 | add=1; big=2147483647; wrapped=-2147483648; wide=2147483648",
+        "S 20 Main | add=1; big=2147483647; wrapped=-2147483648; wide=2147483648 | > checked: OverflowException\\n",
+        "R 22 Main | add=1; big=2147483647; wrapped=-2147483648; wide=2147483648"
+      ]
+    },
+    "overflow?add=2": {
+      "output": "unchecked: -2147483647\nlong: 2147483649\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=2",
+        "S 8 Main | add=2; big=2147483647",
+        "S 9 Main | add=2; big=2147483647; wrapped=-2147483647",
+        "S 10 Main | add=2; big=2147483647; wrapped=-2147483647 | > unchecked: -2147483647\\n",
+        "S 11 Main | add=2; big=2147483647; wrapped=-2147483647; wide=2147483649",
+        "S 12 Main | add=2; big=2147483647; wrapped=-2147483647; wide=2147483649 | > long: 2147483649\\n",
+        "K 18 Main OverflowException from line 15 | add=2; big=2147483647; wrapped=-2147483647; wide=2147483649",
+        "S 20 Main | add=2; big=2147483647; wrapped=-2147483647; wide=2147483649 | > checked: OverflowException\\n",
+        "R 22 Main | add=2; big=2147483647; wrapped=-2147483647; wide=2147483649"
+      ]
+    },
+    "overflow?add=3": {
+      "output": "unchecked: -2147483646\nlong: 2147483650\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=3",
+        "S 8 Main | add=3; big=2147483647",
+        "S 9 Main | add=3; big=2147483647; wrapped=-2147483646",
+        "S 10 Main | add=3; big=2147483647; wrapped=-2147483646 | > unchecked: -2147483646\\n",
+        "S 11 Main | add=3; big=2147483647; wrapped=-2147483646; wide=2147483650",
+        "S 12 Main | add=3; big=2147483647; wrapped=-2147483646; wide=2147483650 | > long: 2147483650\\n",
+        "K 18 Main OverflowException from line 15 | add=3; big=2147483647; wrapped=-2147483646; wide=2147483650",
+        "S 20 Main | add=3; big=2147483647; wrapped=-2147483646; wide=2147483650 | > checked: OverflowException\\n",
+        "R 22 Main | add=3; big=2147483647; wrapped=-2147483646; wide=2147483650"
+      ]
+    },
+    "overflow?add=4": {
+      "output": "unchecked: -2147483645\nlong: 2147483651\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=4",
+        "S 8 Main | add=4; big=2147483647",
+        "S 9 Main | add=4; big=2147483647; wrapped=-2147483645",
+        "S 10 Main | add=4; big=2147483647; wrapped=-2147483645 | > unchecked: -2147483645\\n",
+        "S 11 Main | add=4; big=2147483647; wrapped=-2147483645; wide=2147483651",
+        "S 12 Main | add=4; big=2147483647; wrapped=-2147483645; wide=2147483651 | > long: 2147483651\\n",
+        "K 18 Main OverflowException from line 15 | add=4; big=2147483647; wrapped=-2147483645; wide=2147483651",
+        "S 20 Main | add=4; big=2147483647; wrapped=-2147483645; wide=2147483651 | > checked: OverflowException\\n",
+        "R 22 Main | add=4; big=2147483647; wrapped=-2147483645; wide=2147483651"
+      ]
+    },
+    "overflow?add=5": {
+      "output": "unchecked: -2147483644\nlong: 2147483652\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=5",
+        "S 8 Main | add=5; big=2147483647",
+        "S 9 Main | add=5; big=2147483647; wrapped=-2147483644",
+        "S 10 Main | add=5; big=2147483647; wrapped=-2147483644 | > unchecked: -2147483644\\n",
+        "S 11 Main | add=5; big=2147483647; wrapped=-2147483644; wide=2147483652",
+        "S 12 Main | add=5; big=2147483647; wrapped=-2147483644; wide=2147483652 | > long: 2147483652\\n",
+        "K 18 Main OverflowException from line 15 | add=5; big=2147483647; wrapped=-2147483644; wide=2147483652",
+        "S 20 Main | add=5; big=2147483647; wrapped=-2147483644; wide=2147483652 | > checked: OverflowException\\n",
+        "R 22 Main | add=5; big=2147483647; wrapped=-2147483644; wide=2147483652"
+      ]
+    },
+    "overflow?add=6": {
+      "output": "unchecked: -2147483643\nlong: 2147483653\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=6",
+        "S 8 Main | add=6; big=2147483647",
+        "S 9 Main | add=6; big=2147483647; wrapped=-2147483643",
+        "S 10 Main | add=6; big=2147483647; wrapped=-2147483643 | > unchecked: -2147483643\\n",
+        "S 11 Main | add=6; big=2147483647; wrapped=-2147483643; wide=2147483653",
+        "S 12 Main | add=6; big=2147483647; wrapped=-2147483643; wide=2147483653 | > long: 2147483653\\n",
+        "K 18 Main OverflowException from line 15 | add=6; big=2147483647; wrapped=-2147483643; wide=2147483653",
+        "S 20 Main | add=6; big=2147483647; wrapped=-2147483643; wide=2147483653 | > checked: OverflowException\\n",
+        "R 22 Main | add=6; big=2147483647; wrapped=-2147483643; wide=2147483653"
+      ]
+    },
+    "overflow?add=7": {
+      "output": "unchecked: -2147483642\nlong: 2147483654\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=7",
+        "S 8 Main | add=7; big=2147483647",
+        "S 9 Main | add=7; big=2147483647; wrapped=-2147483642",
+        "S 10 Main | add=7; big=2147483647; wrapped=-2147483642 | > unchecked: -2147483642\\n",
+        "S 11 Main | add=7; big=2147483647; wrapped=-2147483642; wide=2147483654",
+        "S 12 Main | add=7; big=2147483647; wrapped=-2147483642; wide=2147483654 | > long: 2147483654\\n",
+        "K 18 Main OverflowException from line 15 | add=7; big=2147483647; wrapped=-2147483642; wide=2147483654",
+        "S 20 Main | add=7; big=2147483647; wrapped=-2147483642; wide=2147483654 | > checked: OverflowException\\n",
+        "R 22 Main | add=7; big=2147483647; wrapped=-2147483642; wide=2147483654"
+      ]
+    },
+    "overflow?add=8": {
+      "output": "unchecked: -2147483641\nlong: 2147483655\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=8",
+        "S 8 Main | add=8; big=2147483647",
+        "S 9 Main | add=8; big=2147483647; wrapped=-2147483641",
+        "S 10 Main | add=8; big=2147483647; wrapped=-2147483641 | > unchecked: -2147483641\\n",
+        "S 11 Main | add=8; big=2147483647; wrapped=-2147483641; wide=2147483655",
+        "S 12 Main | add=8; big=2147483647; wrapped=-2147483641; wide=2147483655 | > long: 2147483655\\n",
+        "K 18 Main OverflowException from line 15 | add=8; big=2147483647; wrapped=-2147483641; wide=2147483655",
+        "S 20 Main | add=8; big=2147483647; wrapped=-2147483641; wide=2147483655 | > checked: OverflowException\\n",
+        "R 22 Main | add=8; big=2147483647; wrapped=-2147483641; wide=2147483655"
+      ]
+    },
+    "overflow?add=9": {
+      "output": "unchecked: -2147483640\nlong: 2147483656\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=9",
+        "S 8 Main | add=9; big=2147483647",
+        "S 9 Main | add=9; big=2147483647; wrapped=-2147483640",
+        "S 10 Main | add=9; big=2147483647; wrapped=-2147483640 | > unchecked: -2147483640\\n",
+        "S 11 Main | add=9; big=2147483647; wrapped=-2147483640; wide=2147483656",
+        "S 12 Main | add=9; big=2147483647; wrapped=-2147483640; wide=2147483656 | > long: 2147483656\\n",
+        "K 18 Main OverflowException from line 15 | add=9; big=2147483647; wrapped=-2147483640; wide=2147483656",
+        "S 20 Main | add=9; big=2147483647; wrapped=-2147483640; wide=2147483656 | > checked: OverflowException\\n",
+        "R 22 Main | add=9; big=2147483647; wrapped=-2147483640; wide=2147483656"
+      ]
+    },
+    "overflow?add=10": {
+      "output": "unchecked: -2147483639\nlong: 2147483657\nchecked: OverflowException\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | add=10",
+        "S 8 Main | add=10; big=2147483647",
+        "S 9 Main | add=10; big=2147483647; wrapped=-2147483639",
+        "S 10 Main | add=10; big=2147483647; wrapped=-2147483639 | > unchecked: -2147483639\\n",
+        "S 11 Main | add=10; big=2147483647; wrapped=-2147483639; wide=2147483657",
+        "S 12 Main | add=10; big=2147483647; wrapped=-2147483639; wide=2147483657 | > long: 2147483657\\n",
+        "K 18 Main OverflowException from line 15 | add=10; big=2147483647; wrapped=-2147483639; wide=2147483657",
+        "S 20 Main | add=10; big=2147483647; wrapped=-2147483639; wide=2147483657 | > checked: OverflowException\\n",
+        "R 22 Main | add=10; big=2147483647; wrapped=-2147483639; wide=2147483657"
+      ]
+    },
+    "precision?times=1": {
+      "output": "double: 0.1, equal: True\ndecimal: 0.1, equal: True\nfloat: 0.1\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=1",
+        "S 8 Main | times=1; single=0",
+        "S 9 Main | times=1; single=0; binary=0",
+        "S 10 Main | times=1; single=0; binary=0; exact=0",
+        "S 11 Main | times=1; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=1; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=1; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=1; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=1; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=1; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = False | times=1; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 17 Main | times=1; single=0.1; binary=0.1; exact=0.1; expected=0.1",
+        "S 18 Main | times=1; single=0.1; binary=0.1; exact=0.1; expected=0.1 | > double: 0.1, equal: True\\n",
+        "S 19 Main | times=1; single=0.1; binary=0.1; exact=0.1; expected=0.1 | > decimal: 0.1, equal: True\\n",
+        "S 20 Main | times=1; single=0.1; binary=0.1; exact=0.1; expected=0.1 | > float: 0.1\\n",
+        "R 21 Main | times=1; single=0.1; binary=0.1; exact=0.1; expected=0.1"
+      ]
+    },
+    "precision?times=2": {
+      "output": "double: 0.2, equal: True\ndecimal: 0.2, equal: True\nfloat: 0.2\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=2",
+        "S 8 Main | times=2; single=0",
+        "S 9 Main | times=2; single=0; binary=0",
+        "S 10 Main | times=2; single=0; binary=0; exact=0",
+        "S 11 Main | times=2; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=2; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=2; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=2; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=2; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=2; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=2; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=2; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=2; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=2; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=2; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = False | times=2; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 17 Main | times=2; single=0.2; binary=0.2; exact=0.2; expected=0.2",
+        "S 18 Main | times=2; single=0.2; binary=0.2; exact=0.2; expected=0.2 | > double: 0.2, equal: True\\n",
+        "S 19 Main | times=2; single=0.2; binary=0.2; exact=0.2; expected=0.2 | > decimal: 0.2, equal: True\\n",
+        "S 20 Main | times=2; single=0.2; binary=0.2; exact=0.2; expected=0.2 | > float: 0.2\\n",
+        "R 21 Main | times=2; single=0.2; binary=0.2; exact=0.2; expected=0.2"
+      ]
+    },
+    "precision?times=3": {
+      "output": "double: 0.30000000000000004, equal: False\ndecimal: 0.3, equal: True\nfloat: 0.3\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=3",
+        "S 8 Main | times=3; single=0",
+        "S 9 Main | times=3; single=0; binary=0",
+        "S 10 Main | times=3; single=0; binary=0; exact=0",
+        "S 11 Main | times=3; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=3; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=3; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=3; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=3; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=3; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=3; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=3; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=3; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=3; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=3; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=3; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=3; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = False | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 17 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; expected=0.3",
+        "S 18 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; expected=0.3 | > double: 0.30000000000000004, equal: False\\n",
+        "S 19 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; expected=0.3 | > decimal: 0.3, equal: True\\n",
+        "S 20 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; expected=0.3 | > float: 0.3\\n",
+        "R 21 Main | times=3; single=0.3; binary=0.30000000000000004; exact=0.3; expected=0.3"
+      ]
+    },
+    "precision?times=4": {
+      "output": "double: 0.4, equal: True\ndecimal: 0.4, equal: True\nfloat: 0.4\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=4",
+        "S 8 Main | times=4; single=0",
+        "S 9 Main | times=4; single=0; binary=0",
+        "S 10 Main | times=4; single=0; binary=0; exact=0",
+        "S 11 Main | times=4; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=4; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=4; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=4; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=4; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=4; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=4; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=4; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=4; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=4; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=4; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=4; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=4; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=4; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=4; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=4; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=4; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=4; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=4; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=4; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=4; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = False | times=4; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 17 Main | times=4; single=0.4; binary=0.4; exact=0.4; expected=0.4",
+        "S 18 Main | times=4; single=0.4; binary=0.4; exact=0.4; expected=0.4 | > double: 0.4, equal: True\\n",
+        "S 19 Main | times=4; single=0.4; binary=0.4; exact=0.4; expected=0.4 | > decimal: 0.4, equal: True\\n",
+        "S 20 Main | times=4; single=0.4; binary=0.4; exact=0.4; expected=0.4 | > float: 0.4\\n",
+        "R 21 Main | times=4; single=0.4; binary=0.4; exact=0.4; expected=0.4"
+      ]
+    },
+    "precision?times=5": {
+      "output": "double: 0.5, equal: True\ndecimal: 0.5, equal: True\nfloat: 0.5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=5",
+        "S 8 Main | times=5; single=0",
+        "S 9 Main | times=5; single=0; binary=0",
+        "S 10 Main | times=5; single=0; binary=0; exact=0",
+        "S 11 Main | times=5; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=5; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=5; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=5; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=5; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=5; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=5; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=5; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=5; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=5; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=5; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=5; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=5; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=5; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=5; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=5; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=5; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=5; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=5; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=5; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=5; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = True | times=5; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 13 Main | times=5; single=0.5; binary=0.4; exact=0.4; i=5",
+        "S 14 Main | times=5; single=0.5; binary=0.5; exact=0.4; i=5",
+        "S 15 Main | times=5; single=0.5; binary=0.5; exact=0.5; i=5",
+        "S 11 Main | times=5; single=0.5; binary=0.5; exact=0.5; i=6",
+        "C 11 Main i <= times = False | times=5; single=0.5; binary=0.5; exact=0.5; i=6",
+        "S 17 Main | times=5; single=0.5; binary=0.5; exact=0.5; expected=0.5",
+        "S 18 Main | times=5; single=0.5; binary=0.5; exact=0.5; expected=0.5 | > double: 0.5, equal: True\\n",
+        "S 19 Main | times=5; single=0.5; binary=0.5; exact=0.5; expected=0.5 | > decimal: 0.5, equal: True\\n",
+        "S 20 Main | times=5; single=0.5; binary=0.5; exact=0.5; expected=0.5 | > float: 0.5\\n",
+        "R 21 Main | times=5; single=0.5; binary=0.5; exact=0.5; expected=0.5"
+      ]
+    },
+    "precision?times=6": {
+      "output": "double: 0.6, equal: True\ndecimal: 0.6, equal: True\nfloat: 0.6\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=6",
+        "S 8 Main | times=6; single=0",
+        "S 9 Main | times=6; single=0; binary=0",
+        "S 10 Main | times=6; single=0; binary=0; exact=0",
+        "S 11 Main | times=6; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=6; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=6; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=6; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=6; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=6; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=6; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=6; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=6; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=6; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=6; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=6; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=6; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=6; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=6; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=6; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=6; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=6; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=6; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=6; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=6; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = True | times=6; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 13 Main | times=6; single=0.5; binary=0.4; exact=0.4; i=5",
+        "S 14 Main | times=6; single=0.5; binary=0.5; exact=0.4; i=5",
+        "S 15 Main | times=6; single=0.5; binary=0.5; exact=0.5; i=5",
+        "S 11 Main | times=6; single=0.5; binary=0.5; exact=0.5; i=6",
+        "C 11 Main i <= times = True | times=6; single=0.5; binary=0.5; exact=0.5; i=6",
+        "S 13 Main | times=6; single=0.6; binary=0.5; exact=0.5; i=6",
+        "S 14 Main | times=6; single=0.6; binary=0.6; exact=0.5; i=6",
+        "S 15 Main | times=6; single=0.6; binary=0.6; exact=0.6; i=6",
+        "S 11 Main | times=6; single=0.6; binary=0.6; exact=0.6; i=7",
+        "C 11 Main i <= times = False | times=6; single=0.6; binary=0.6; exact=0.6; i=7",
+        "S 17 Main | times=6; single=0.6; binary=0.6; exact=0.6; expected=0.6",
+        "S 18 Main | times=6; single=0.6; binary=0.6; exact=0.6; expected=0.6 | > double: 0.6, equal: True\\n",
+        "S 19 Main | times=6; single=0.6; binary=0.6; exact=0.6; expected=0.6 | > decimal: 0.6, equal: True\\n",
+        "S 20 Main | times=6; single=0.6; binary=0.6; exact=0.6; expected=0.6 | > float: 0.6\\n",
+        "R 21 Main | times=6; single=0.6; binary=0.6; exact=0.6; expected=0.6"
+      ]
+    },
+    "precision?times=7": {
+      "output": "double: 0.7, equal: True\ndecimal: 0.7, equal: True\nfloat: 0.70000005\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=7",
+        "S 8 Main | times=7; single=0",
+        "S 9 Main | times=7; single=0; binary=0",
+        "S 10 Main | times=7; single=0; binary=0; exact=0",
+        "S 11 Main | times=7; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=7; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=7; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=7; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=7; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=7; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=7; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=7; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=7; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=7; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=7; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=7; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=7; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=7; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=7; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=7; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=7; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=7; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=7; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=7; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=7; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = True | times=7; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 13 Main | times=7; single=0.5; binary=0.4; exact=0.4; i=5",
+        "S 14 Main | times=7; single=0.5; binary=0.5; exact=0.4; i=5",
+        "S 15 Main | times=7; single=0.5; binary=0.5; exact=0.5; i=5",
+        "S 11 Main | times=7; single=0.5; binary=0.5; exact=0.5; i=6",
+        "C 11 Main i <= times = True | times=7; single=0.5; binary=0.5; exact=0.5; i=6",
+        "S 13 Main | times=7; single=0.6; binary=0.5; exact=0.5; i=6",
+        "S 14 Main | times=7; single=0.6; binary=0.6; exact=0.5; i=6",
+        "S 15 Main | times=7; single=0.6; binary=0.6; exact=0.6; i=6",
+        "S 11 Main | times=7; single=0.6; binary=0.6; exact=0.6; i=7",
+        "C 11 Main i <= times = True | times=7; single=0.6; binary=0.6; exact=0.6; i=7",
+        "S 13 Main | times=7; single=0.70000005; binary=0.6; exact=0.6; i=7",
+        "S 14 Main | times=7; single=0.70000005; binary=0.7; exact=0.6; i=7",
+        "S 15 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; i=7",
+        "S 11 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "C 11 Main i <= times = False | times=7; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "S 17 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; expected=0.7",
+        "S 18 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; expected=0.7 | > double: 0.7, equal: True\\n",
+        "S 19 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; expected=0.7 | > decimal: 0.7, equal: True\\n",
+        "S 20 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; expected=0.7 | > float: 0.70000005\\n",
+        "R 21 Main | times=7; single=0.70000005; binary=0.7; exact=0.7; expected=0.7"
+      ]
+    },
+    "precision?times=8": {
+      "output": "double: 0.7999999999999999, equal: False\ndecimal: 0.8, equal: True\nfloat: 0.8000001\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=8",
+        "S 8 Main | times=8; single=0",
+        "S 9 Main | times=8; single=0; binary=0",
+        "S 10 Main | times=8; single=0; binary=0; exact=0",
+        "S 11 Main | times=8; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=8; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=8; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=8; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=8; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=8; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=8; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=8; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=8; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=8; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=8; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=8; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=8; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=8; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=8; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=8; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=8; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=8; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=8; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=8; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=8; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = True | times=8; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 13 Main | times=8; single=0.5; binary=0.4; exact=0.4; i=5",
+        "S 14 Main | times=8; single=0.5; binary=0.5; exact=0.4; i=5",
+        "S 15 Main | times=8; single=0.5; binary=0.5; exact=0.5; i=5",
+        "S 11 Main | times=8; single=0.5; binary=0.5; exact=0.5; i=6",
+        "C 11 Main i <= times = True | times=8; single=0.5; binary=0.5; exact=0.5; i=6",
+        "S 13 Main | times=8; single=0.6; binary=0.5; exact=0.5; i=6",
+        "S 14 Main | times=8; single=0.6; binary=0.6; exact=0.5; i=6",
+        "S 15 Main | times=8; single=0.6; binary=0.6; exact=0.6; i=6",
+        "S 11 Main | times=8; single=0.6; binary=0.6; exact=0.6; i=7",
+        "C 11 Main i <= times = True | times=8; single=0.6; binary=0.6; exact=0.6; i=7",
+        "S 13 Main | times=8; single=0.70000005; binary=0.6; exact=0.6; i=7",
+        "S 14 Main | times=8; single=0.70000005; binary=0.7; exact=0.6; i=7",
+        "S 15 Main | times=8; single=0.70000005; binary=0.7; exact=0.7; i=7",
+        "S 11 Main | times=8; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "C 11 Main i <= times = True | times=8; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "S 13 Main | times=8; single=0.8000001; binary=0.7; exact=0.7; i=8",
+        "S 14 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.7; i=8",
+        "S 15 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=8",
+        "S 11 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "C 11 Main i <= times = False | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "S 17 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; expected=0.8",
+        "S 18 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; expected=0.8 | > double: 0.7999999999999999, equal: False\\n",
+        "S 19 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; expected=0.8 | > decimal: 0.8, equal: True\\n",
+        "S 20 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; expected=0.8 | > float: 0.8000001\\n",
+        "R 21 Main | times=8; single=0.8000001; binary=0.7999999999999999; exact=0.8; expected=0.8"
+      ]
+    },
+    "precision?times=9": {
+      "output": "double: 0.8999999999999999, equal: False\ndecimal: 0.9, equal: True\nfloat: 0.9000001\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=9",
+        "S 8 Main | times=9; single=0",
+        "S 9 Main | times=9; single=0; binary=0",
+        "S 10 Main | times=9; single=0; binary=0; exact=0",
+        "S 11 Main | times=9; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=9; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=9; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=9; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=9; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=9; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=9; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=9; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=9; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=9; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=9; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=9; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=9; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=9; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=9; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=9; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=9; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=9; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=9; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=9; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=9; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = True | times=9; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 13 Main | times=9; single=0.5; binary=0.4; exact=0.4; i=5",
+        "S 14 Main | times=9; single=0.5; binary=0.5; exact=0.4; i=5",
+        "S 15 Main | times=9; single=0.5; binary=0.5; exact=0.5; i=5",
+        "S 11 Main | times=9; single=0.5; binary=0.5; exact=0.5; i=6",
+        "C 11 Main i <= times = True | times=9; single=0.5; binary=0.5; exact=0.5; i=6",
+        "S 13 Main | times=9; single=0.6; binary=0.5; exact=0.5; i=6",
+        "S 14 Main | times=9; single=0.6; binary=0.6; exact=0.5; i=6",
+        "S 15 Main | times=9; single=0.6; binary=0.6; exact=0.6; i=6",
+        "S 11 Main | times=9; single=0.6; binary=0.6; exact=0.6; i=7",
+        "C 11 Main i <= times = True | times=9; single=0.6; binary=0.6; exact=0.6; i=7",
+        "S 13 Main | times=9; single=0.70000005; binary=0.6; exact=0.6; i=7",
+        "S 14 Main | times=9; single=0.70000005; binary=0.7; exact=0.6; i=7",
+        "S 15 Main | times=9; single=0.70000005; binary=0.7; exact=0.7; i=7",
+        "S 11 Main | times=9; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "C 11 Main i <= times = True | times=9; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "S 13 Main | times=9; single=0.8000001; binary=0.7; exact=0.7; i=8",
+        "S 14 Main | times=9; single=0.8000001; binary=0.7999999999999999; exact=0.7; i=8",
+        "S 15 Main | times=9; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=8",
+        "S 11 Main | times=9; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "C 11 Main i <= times = True | times=9; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "S 13 Main | times=9; single=0.9000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "S 14 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.8; i=9",
+        "S 15 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; i=9",
+        "S 11 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; i=10",
+        "C 11 Main i <= times = False | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; i=10",
+        "S 17 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; expected=0.9",
+        "S 18 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; expected=0.9 | > double: 0.8999999999999999, equal: False\\n",
+        "S 19 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; expected=0.9 | > decimal: 0.9, equal: True\\n",
+        "S 20 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; expected=0.9 | > float: 0.9000001\\n",
+        "R 21 Main | times=9; single=0.9000001; binary=0.8999999999999999; exact=0.9; expected=0.9"
+      ]
+    },
+    "precision?times=10": {
+      "output": "double: 0.9999999999999999, equal: False\ndecimal: 1.0, equal: True\nfloat: 1.0000001\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | times=10",
+        "S 8 Main | times=10; single=0",
+        "S 9 Main | times=10; single=0; binary=0",
+        "S 10 Main | times=10; single=0; binary=0; exact=0",
+        "S 11 Main | times=10; single=0; binary=0; exact=0; i=1",
+        "C 11 Main i <= times = True | times=10; single=0; binary=0; exact=0; i=1",
+        "S 13 Main | times=10; single=0.1; binary=0; exact=0; i=1",
+        "S 14 Main | times=10; single=0.1; binary=0.1; exact=0; i=1",
+        "S 15 Main | times=10; single=0.1; binary=0.1; exact=0.1; i=1",
+        "S 11 Main | times=10; single=0.1; binary=0.1; exact=0.1; i=2",
+        "C 11 Main i <= times = True | times=10; single=0.1; binary=0.1; exact=0.1; i=2",
+        "S 13 Main | times=10; single=0.2; binary=0.1; exact=0.1; i=2",
+        "S 14 Main | times=10; single=0.2; binary=0.2; exact=0.1; i=2",
+        "S 15 Main | times=10; single=0.2; binary=0.2; exact=0.2; i=2",
+        "S 11 Main | times=10; single=0.2; binary=0.2; exact=0.2; i=3",
+        "C 11 Main i <= times = True | times=10; single=0.2; binary=0.2; exact=0.2; i=3",
+        "S 13 Main | times=10; single=0.3; binary=0.2; exact=0.2; i=3",
+        "S 14 Main | times=10; single=0.3; binary=0.30000000000000004; exact=0.2; i=3",
+        "S 15 Main | times=10; single=0.3; binary=0.30000000000000004; exact=0.3; i=3",
+        "S 11 Main | times=10; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "C 11 Main i <= times = True | times=10; single=0.3; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 13 Main | times=10; single=0.4; binary=0.30000000000000004; exact=0.3; i=4",
+        "S 14 Main | times=10; single=0.4; binary=0.4; exact=0.3; i=4",
+        "S 15 Main | times=10; single=0.4; binary=0.4; exact=0.4; i=4",
+        "S 11 Main | times=10; single=0.4; binary=0.4; exact=0.4; i=5",
+        "C 11 Main i <= times = True | times=10; single=0.4; binary=0.4; exact=0.4; i=5",
+        "S 13 Main | times=10; single=0.5; binary=0.4; exact=0.4; i=5",
+        "S 14 Main | times=10; single=0.5; binary=0.5; exact=0.4; i=5",
+        "S 15 Main | times=10; single=0.5; binary=0.5; exact=0.5; i=5",
+        "S 11 Main | times=10; single=0.5; binary=0.5; exact=0.5; i=6",
+        "C 11 Main i <= times = True | times=10; single=0.5; binary=0.5; exact=0.5; i=6",
+        "S 13 Main | times=10; single=0.6; binary=0.5; exact=0.5; i=6",
+        "S 14 Main | times=10; single=0.6; binary=0.6; exact=0.5; i=6",
+        "S 15 Main | times=10; single=0.6; binary=0.6; exact=0.6; i=6",
+        "S 11 Main | times=10; single=0.6; binary=0.6; exact=0.6; i=7",
+        "C 11 Main i <= times = True | times=10; single=0.6; binary=0.6; exact=0.6; i=7",
+        "S 13 Main | times=10; single=0.70000005; binary=0.6; exact=0.6; i=7",
+        "S 14 Main | times=10; single=0.70000005; binary=0.7; exact=0.6; i=7",
+        "S 15 Main | times=10; single=0.70000005; binary=0.7; exact=0.7; i=7",
+        "S 11 Main | times=10; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "C 11 Main i <= times = True | times=10; single=0.70000005; binary=0.7; exact=0.7; i=8",
+        "S 13 Main | times=10; single=0.8000001; binary=0.7; exact=0.7; i=8",
+        "S 14 Main | times=10; single=0.8000001; binary=0.7999999999999999; exact=0.7; i=8",
+        "S 15 Main | times=10; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=8",
+        "S 11 Main | times=10; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "C 11 Main i <= times = True | times=10; single=0.8000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "S 13 Main | times=10; single=0.9000001; binary=0.7999999999999999; exact=0.8; i=9",
+        "S 14 Main | times=10; single=0.9000001; binary=0.8999999999999999; exact=0.8; i=9",
+        "S 15 Main | times=10; single=0.9000001; binary=0.8999999999999999; exact=0.9; i=9",
+        "S 11 Main | times=10; single=0.9000001; binary=0.8999999999999999; exact=0.9; i=10",
+        "C 11 Main i <= times = True | times=10; single=0.9000001; binary=0.8999999999999999; exact=0.9; i=10",
+        "S 13 Main | times=10; single=1.0000001; binary=0.8999999999999999; exact=0.9; i=10",
+        "S 14 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=0.9; i=10",
+        "S 15 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; i=10",
+        "S 11 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; i=11",
+        "C 11 Main i <= times = False | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; i=11",
+        "S 17 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; expected=1",
+        "S 18 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; expected=1 | > double: 0.9999999999999999, equal: False\\n",
+        "S 19 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; expected=1 | > decimal: 1.0, equal: True\\n",
+        "S 20 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; expected=1 | > float: 1.0000001\\n",
+        "R 21 Main | times=10; single=1.0000001; binary=0.9999999999999999; exact=1.0; expected=1"
+      ]
+    }
+  }
+}

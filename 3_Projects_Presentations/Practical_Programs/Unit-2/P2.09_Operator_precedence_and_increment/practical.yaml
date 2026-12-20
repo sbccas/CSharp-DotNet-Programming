@@ -1,0 +1,38 @@
+id: p2-09
+number: P2.09
+title: Operator precedence and increment
+unit: 2
+topics:
+  - c403-u2-t02
+  - c403-u2-t01
+difficulty: intermediate
+projectType: console
+problem: >-
+  Evaluate a set of expressions that use precedence, parentheses, prefix and postfix increment, and compound assignment.
+  Write down each answer first and then compare it with the output.
+objectives:
+  - Apply the precedence of arithmetic, comparison and logical operators.
+  - Distinguish x++ from ++x.
+  - Use compound assignment operators.
+approach:
+  - Print expressions with and without parentheses.
+  - Use x++ and ++x in separate statements and print the variable after each.
+  - Apply +=, *= and %= to one variable.
+  - Combine comparison and logical operators.
+explanation: >-
+  Multiplication is done before addition, and && before ||. x++ uses the old value in the expression and then increases
+  x; ++x increases x first. In real programs it is clearer to write the increment as a statement of its own. Parentheses
+  cost nothing and make the intention visible.
+commonMistakes:
+  - Assuming that || is done before &&.
+  - Using x++ twice in one expression. The result is hard to read even when it is correct.
+variations:
+  - 'Add the conditional operator ?: to the list.'
+  - Write five new expressions for a classmate to evaluate by hand.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

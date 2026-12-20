@@ -1,0 +1,38 @@
+id: p3-21
+number: P3.21
+title: "Text style toolbar"
+unit: 3
+topics:
+  - c403-u3-t16
+  - c403-u3-t07
+difficulty: intermediate
+projectType: winforms
+problem: "Give a text box a tool strip with Bold, Italic and Clear buttons. The legacy ToolBar is replaced by ToolStrip in modern .NET."
+objectives:
+  - "Add check buttons to a ToolStrip."
+  - "Combine font styles with flag operators."
+requirements:
+  - "Bold and Italic can be on together."
+  - "Clear empties the text but keeps the style."
+approach:
+  - "Lay out the form: a tool strip docked at the top and a multi-line text box below it."
+  - "tsbBold, tsbItalic, CheckedChanged: Rebuild the font style from both buttons."
+  - "tsbClear, Click: Clear the text."
+explanation: "FontStyle is a set of flags, so bold and italic are combined with the OR operator. A Font cannot be changed after it is created; a new one is made from the old font and the wanted style."
+commonMistakes:
+  - "Trying to assign to Font.Bold, which is read only."
+  - "Each button overwriting the style set by the other."
+variations:
+  - "Add an Underline button."
+  - "Add a ComboBox for the font size."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TextStyleToolbar.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

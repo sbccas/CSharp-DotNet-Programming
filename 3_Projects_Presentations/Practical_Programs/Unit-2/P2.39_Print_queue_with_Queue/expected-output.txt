@@ -1,0 +1,8 @@
+Waiting: 3
+Next:    Asha: assignment.pdf
+Printing Asha: assignment.pdf (2 waiting)
+New job: Kiran: poster.png
+Printing Ravi: report.docx (2 waiting)
+Printing Meena: notice.pdf (1 waiting)
+Printing Kiran: poster.png (0 waiting)
+Printed: 4

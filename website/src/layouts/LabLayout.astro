@@ -1,0 +1,103 @@
+---
+import { labApproved } from '../lib/approval';
+import LabProgress from '../components/progress/LabProgress';
+import StatusPill from '../components/ui/StatusPill.astro';
+import { buildCatalog } from '../lib/catalog';
+import { withBase } from '../lib/base';
+import { labPath } from '../lib/labs';
+import { labDefinition } from '../labs/registry';
+import BaseLayout from './BaseLayout.astro';
+
+/**
+ * Layout for interactive lab pages (L01 to L10). Lab pages exist only in builds where the lab is
+ * visible (see src/lib/labs.ts); they are noindex and labelled as drafts until the lab is approved.
+ */
+interface Props {
+  title: string;
+  description: string;
+  /** Lab id; defaults to L01. */
+  labId?: string;
+  /** Current module or scenario slug; undefined on the lab overview. */
+  module?: string;
+}
+const { title, description, module, labId = 'L01' } = Astro.props;
+const def = labDefinition(labId);
+const approved = labApproved(labId);
+const draftNote = approved ? '' : ' Draft for faculty review; not approved course material.';
+const lab = (await buildCatalog()).labs.find((l) => l.id === labId)!;
+const crumbs = [
+  { label: 'Labs', href: 'labs/' },
+  { label: `${labId} ${def.title}`, href: module ? labPath(labId) : undefined },
+  ...(module ? [{ label: def.modules.find((m) => m.slug === module)!.short }] : []),
+];
+const navLabel = def.moduleNoun === 'scenario' ? `Lab ${labId} scenarios` : `Lab ${labId} modules`;
+---
+
+<BaseLayout title={title} description={description} noindex={!approved} breadcrumbs={crumbs}>
+  <div class="container-wide pt-6" data-lab={labId}>
+    <div class="flex flex-wrap items-center gap-2 text-sm text-muted">
+      <span class="font-mono font-semibold text-primary">Lab {labId}</span>
+      <StatusPill status={approved ? 'approved' : 'draft'} />
+      <span>Unit {def.unit}</span>
+    </div>
+    {def.kind === 'captured' ? (
+      <div class="mt-3 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-lab-honesty>
+        <strong>Educational simulation.</strong> This lab replays programs that were really compiled and run with the .NET 10 SDK. It does
+        not compile or run C# in your browser. Labels show what is <em>captured</em> from real builds, what is <em>simulated</em> from that
+        data and what is a <em>conceptual</em> illustration.{draftNote}
+      </div>
+    ) : def.kind === 'database' ? (
+      <div class="mt-3 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-lab-honesty>
+        <strong>Browser simulation, not a database.</strong> No server is contacted and no SQL or C# is run in your browser. Representative
+        results were compared with real ADO.NET on SQL Server (see the lab overview).{draftNote}
+      </div>
+    ) : def.kind === 'winforms' ? (
+      <div class="mt-3 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-lab-honesty>
+        <strong>Browser simulation, not native Windows Forms.</strong> The controls here are drawn with HTML from a model written for this
+        lab. Your browser does not run Windows Forms or C#. Selected operations and the generated code were compared with compiled Windows
+        Forms programs (see the lab overview).{draftNote}
+      </div>
+    ) : (
+      <div class="mt-3 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-lab-honesty>
+        <strong>Educational model, not live C# execution.</strong> Each step is produced by a model of the program written for this lab.
+        Your browser does not compile or run C#. The model's calls, variable values, conditions and output were checked against real runs of
+        the same programs with the .NET SDK (see the lab overview).{draftNote}
+      </div>
+    )}
+    <nav class="mt-4" aria-label={navLabel}>
+      <ul class="flex flex-wrap gap-2 text-sm" data-lab-nav>
+        <li>
+          <a
+            href={withBase(labPath(labId))}
+            class:list={[
+              'inline-block rounded-chip border px-3 py-1.5 font-medium no-underline',
+              !module ? 'border-primary bg-primary text-on-primary' : 'border-line bg-surface text-ink hover:border-primary',
+            ]}
+            aria-current={!module ? 'page' : undefined}
+          >
+            Overview
+          </a>
+        </li>
+        {def.modules.map((m, i) => (
+          <li>
+            <a
+              href={withBase(labPath(labId, m.slug))}
+              class:list={[
+                'inline-block rounded-chip border px-3 py-1.5 font-medium no-underline',
+                module === m.slug ? 'border-primary bg-primary text-on-primary' : 'border-line bg-surface text-ink hover:border-primary',
+              ]}
+              aria-current={module === m.slug ? 'page' : undefined}
+            >
+              {def.moduleNoun === 'scenario' ? `${i + 1}. ` : `${String.fromCharCode(65 + i)}. `}
+              {m.short}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <div class="mt-4" data-pagefind-ignore>
+      <LabProgress client:load lab={lab} module={module} noun={def.moduleNoun} />
+    </div>
+  </div>
+  <slot />
+</BaseLayout>

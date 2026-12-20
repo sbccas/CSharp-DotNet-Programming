@@ -1,0 +1,5 @@
+(form)	Form	Filtered search	
+txtName	TextBox		(form)
+nudMinimum	NumericUpDown	0	(form)
+dgvStudents	DataGridView		(form)
+lblCount	Label	6 of 6 shown.	(form)

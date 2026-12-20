@@ -1,0 +1,59 @@
+{
+  "$comment": "Lab L06 scenarios: program file, bounded inputs and the input values verified against real runs (all = every allowed value). Read by src/labs/l06 and scripts/verify-lab-programs.mjs.",
+  "lab": "L06",
+  "scenarios": [
+    {
+      "slug": "basic-call",
+      "file": "basic-call.cs",
+      "inputs": [{ "name": "side", "label": "Value of side", "min": 0, "max": 12, "default": 4 }],
+      "verify": "all"
+    },
+    {
+      "slug": "parameters",
+      "file": "parameters.cs",
+      "inputs": [{ "name": "qty", "label": "Value of qty", "min": 1, "max": 10, "default": 3 }],
+      "verify": "all"
+    },
+    {
+      "slug": "pass-by-value",
+      "file": "pass-by-value.cs",
+      "inputs": [{ "name": "score", "label": "Value of score", "min": 0, "max": 100, "default": 60 }],
+      "verify": "all"
+    },
+    {
+      "slug": "ref-out",
+      "file": "ref-out.cs",
+      "inputs": [
+        { "name": "total", "label": "Value of total", "min": 0, "max": 50, "default": 17 },
+        { "name": "groups", "label": "Value of groups", "min": 1, "max": 9, "default": 5 }
+      ],
+      "verify": [
+        { "total": 17, "groups": 5 },
+        { "total": 0, "groups": 1 },
+        { "total": 0, "groups": 9 },
+        { "total": 50, "groups": 1 },
+        { "total": 50, "groups": 9 },
+        { "total": 4, "groups": 5 },
+        { "total": 20, "groups": 4 },
+        { "total": 31, "groups": 7 },
+        { "total": 49, "groups": 2 },
+        { "total": 9, "groups": 9 }
+      ]
+    },
+    {
+      "slug": "nested-calls",
+      "file": "nested-calls.cs",
+      "inputs": [
+        { "name": "a", "label": "Value of a", "min": 0, "max": 9, "default": 3 },
+        { "name": "b", "label": "Value of b", "min": 0, "max": 9, "default": 4 }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "recursion",
+      "file": "recursion.cs",
+      "inputs": [{ "name": "n", "label": "Value of n", "min": 0, "max": 10, "default": 4 }],
+      "verify": "all"
+    }
+  ]
+}

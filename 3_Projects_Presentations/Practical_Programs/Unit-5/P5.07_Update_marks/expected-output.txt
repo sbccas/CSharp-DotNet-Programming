@@ -1,0 +1,4 @@
+102 <- '72': Marks updated. Stored: 72.00
+102 <- '150': Marks must be from 0 to 100. Stored: 72.00
+999 <- '50': No student has that roll number. Stored: 72.00
+102 <- '': Marks updated. Stored: NULL

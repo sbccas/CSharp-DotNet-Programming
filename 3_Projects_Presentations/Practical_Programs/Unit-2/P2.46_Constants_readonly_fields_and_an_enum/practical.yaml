@@ -1,0 +1,39 @@
+id: p2-46
+number: P2.46
+title: Constants, readonly fields and an enum
+unit: 2
+topics:
+  - c403-u2-t03
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: >-
+  Calculate the late fee for a library book. The fee per day is a constant, the opening year of the library is a
+  readonly field that is set when the program runs, and the type of member is an enum. Staff members pay no fee.
+objectives:
+  - Choose between const, readonly and enum.
+  - Use the members of an enum in a switch expression.
+  - Explain when the value of each kind of constant is fixed.
+approach:
+  - Declare FeePerDay and FreeDays with const.
+  - Declare a static readonly field and give it a value in the static constructor.
+  - Declare the enum MemberType with Student, Staff and Guest.
+  - Calculate the fee with a switch expression and print it for several cases.
+explanation: >-
+  A const gets its value when the program is compiled, so it must be a value the compiler can calculate. A readonly
+  field gets its value at run time, in its declaration or in a constructor, and cannot be changed afterwards. An enum
+  gives names to a small set of fixed values, so the compiler reports a spelling mistake such as MemberType.Studnet,
+  while a wrong string would be noticed only at run time.
+commonMistakes:
+  - Writing const with a value that is known only at run time, such as DateTime.Now. This does not compile.
+  - Using the numbers 0, 1 and 2 for the member types, which nobody can read later.
+variations:
+  - Add a maximum fee as another constant.
+  - Read the member type from the keyboard with Enum.TryParse.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

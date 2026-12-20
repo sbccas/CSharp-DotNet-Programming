@@ -1,0 +1,6 @@
+Visited at start: False
+After clicking help: Help: fill the form and press Save.
+Help visited: True
+Click outside the link area: (nothing)
+Click inside the link area: https://learn.microsoft.com/en-us/dotnet/desktop/winforms/
+Message: Opening the documentation

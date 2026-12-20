@@ -1,0 +1,7 @@
+(form)	Form	Quiz	
+radOption0	RadioButton	Text	(form)
+radOption1	RadioButton	Value	(form)
+radOption2	RadioButton	Caption	(form)
+lblQuestion	Label	Which property holds a TextBox's characters?	(form)
+btnNext	Button	Next	(form)
+lblStatus	Label	Question 1 of 3	(form)

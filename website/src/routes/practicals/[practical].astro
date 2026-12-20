@@ -1,0 +1,296 @@
+---
+import { Code } from 'astro:components';
+import CodeExample from '../../components/lesson/CodeExample.astro';
+import ExpectedOutput from '../../components/lesson/ExpectedOutput.astro';
+import PrevNext from '../../components/lesson/PrevNext.astro';
+import ActivityProgress from '../../components/progress/ActivityProgress';
+import StatusPill from '../../components/ui/StatusPill.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/base';
+import { lessonLinksByTopic } from '../../lib/lessons';
+import {
+  DIFFICULTY_LABEL,
+  getPracticals,
+  isMiniProject,
+  practicalControls,
+  practicalFile,
+  practicalPath,
+  practicalSlug,
+  type Practical,
+} from '../../lib/practicals';
+import { allTopics } from '../../lib/syllabus';
+
+// Production: only practicals approved in content-sources.json, so no page exists while all are drafts.
+export async function getStaticPaths() {
+  return (await getPracticals()).map((practical) => ({ params: { practical: practicalSlug(practical) }, props: { practical } }));
+}
+
+const { practical } = Astro.props as { practical: Practical };
+const d = practical.data;
+const all = await getPracticals();
+const i = all.findIndex((p) => p.id === practical.id);
+const links = await lessonLinksByTopic();
+const topics = d.topics.map((id) => allTopics().find((t) => t.id === id)!);
+const nav = (p?: Practical) => (p ? { title: `${p.data.number} ${p.data.title}`, href: practicalPath(p) } : undefined);
+const win = d.projectType === 'winforms';
+const files = d.sourceFiles.map((name) => ({
+  name: name.replace(/^App\//, ''),
+  lang: (name.endsWith('.cs') ? 'csharp' : 'xml') as 'csharp' | 'xml',
+  code: practicalFile(practical, name).trimEnd(),
+}));
+const runs = d.runs.map((run) => ({ ...run, output: practicalFile(practical, run.expectedOutputFile).trimEnd() }));
+const picture = d.picture ? practicalFile(practical, d.picture, 'base64') : null;
+const controls = win ? practicalControls(practical) : [];
+const project = d.sourceFiles.find((name) => name.endsWith('.csproj'))?.replace(/^App\/|\.csproj$/g, '');
+const mini = isMiniProject(practical);
+const setupSql = d.databaseSetup ? practicalFile(practical, d.databaseSetup).trimEnd() : null;
+const createSql = d.databaseSetup ? practicalFile(practical, '../_database/create-database.sql').trimEnd() : null;
+const hasDesigner = d.sourceFiles.some((name) => name.endsWith('.Designer.cs'));
+const source = d.sourceFiles.map((name) => practicalFile(practical, name)).join('\n');
+const packages = [
+  ...(source.includes('using Microsoft.Data.SqlClient;') ? ['Microsoft.Data.SqlClient'] : []),
+  ...(source.includes('using System.Data.OleDb;') ? ['System.Data.OleDb'] : []),
+];
+const draft = !['approved', 'published'].includes(d.status);
+---
+
+<BaseLayout
+  title={`${d.number} ${d.title}`}
+  description={`${mini ? 'Mini project' : 'Solved practice program'} for Unit ${d.unit} of Course 403 C#.NET: ${d.title}. Problem, approach, source code, sample run and explanation.`}
+  noindex={draft}
+  breadcrumbs={[{ label: 'Practicals', href: 'practicals/' }, { label: `${d.number} ${d.title}` }]}
+>
+  <article class="container-wide pt-6 pb-6" data-practical={d.id}>
+    <header class="max-w-[72ch]">
+      <div class="flex flex-wrap items-center gap-2 text-sm text-muted">
+        <span class="font-mono font-semibold text-primary">{d.number}</span>
+        <span>Unit {d.unit}</span>
+        {mini && <span>Mini project</span>}
+        <StatusPill status={d.status} />
+        <span data-difficulty={d.difficulty}>{DIFFICULTY_LABEL[d.difficulty]}</span>
+        <span>{win ? 'Windows Forms' : 'Console'}</span>
+      </div>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">{d.title}</h1>
+      {draft ? (
+        <p class="mt-4 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-draft-notice>
+          <strong>{mini ? 'Draft mini project' : 'Draft practice program'} for faculty review.</strong> It is not part of an official or
+          university-approved practical list.
+        </p>
+      ) : (
+        <p class="mt-4 rounded-card border border-line bg-surface-2 p-3 text-sm text-ink" role="note" data-practice-notice>
+          {mini ? 'Mini project' : 'Practice program'} written for this course. It is not part of an official or university-approved
+          practical list.
+        </p>
+      )}
+    </header>
+
+    <div class="prose-lab mt-8">
+      <h2 id="problem">Problem statement</h2>
+      <p>{d.problem}</p>
+      <h2 id="objectives">Learning objectives</h2>
+      <ul>
+        {d.objectives.map((o) => (
+          <li>{o}</li>
+        ))}
+      </ul>
+      {d.requirements && (
+        <>
+          <h2 id="requirements">Requirements</h2>
+          <ul>
+            {d.requirements.map((r) => (
+              <li>{r}</li>
+            ))}
+          </ul>
+        </>
+      )}
+      <h2 id="approach">{win ? 'Form design and event handling' : 'Approach'}</h2>
+      <ol>
+        {d.approach.map((a) => (
+          <li>{a}</li>
+        ))}
+      </ol>
+      {controls.length > 0 && (
+        <>
+          <h2 id="controls">Controls and properties</h2>
+          <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Controls and properties table">
+            <table data-controls-table>
+              <thead>
+                <tr>
+                  <th scope="col">Name</th>
+                  <th scope="col">Type</th>
+                  <th scope="col">Text when the form opens</th>
+                  <th scope="col">Inside</th>
+                </tr>
+              </thead>
+              <tbody>
+                {controls.map((c) => (
+                  <tr>
+                    <td>
+                      <code>{c.name}</code>
+                    </td>
+                    <td>{c.type}</td>
+                    <td>{c.text}</td>
+                    <td>{c.parent}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+      {setupSql && (
+        <>
+          <h2 id="database">Database setup</h2>
+          <p>
+            The program uses the fictional practice database <code>CS403_School</code> on SQL Server LocalDB. Run the first script once to
+            create the database, then run the second script inside it to create the tables, sample rows and stored procedures. Running the
+            second script again restores the sample data, and it deletes any rows you added. It refuses to run in a database whose name does
+            not start with <code>CS403_</code>.
+          </p>
+          <details>
+            <summary>Script 1: create the database</summary>
+            <Code
+              code={createSql!}
+              lang="sql"
+              themes={{ light: 'github-light-default', dark: 'github-dark-default' }}
+              defaultColor={false}
+              tabindex="0"
+              aria-label="Script that creates the practice database"
+            />
+          </details>
+          <details>
+            <summary>Script 2: tables, sample data and stored procedures</summary>
+            <Code
+              code={setupSql}
+              lang="sql"
+              themes={{ light: 'github-light-default', dark: 'github-dark-default' }}
+              defaultColor={false}
+              tabindex="0"
+              aria-label="Script that creates the practice tables"
+            />
+          </details>
+          <p>
+            The connection string is in <code>Db.cs</code>. It uses Windows authentication, so no password is stored. If your server has a
+            different name, set the <code>CS403_CONNECTION</code> environment variable or change the string.
+          </p>
+        </>
+      )}
+      {win && (
+        <>
+          <h2 id="setup">Setting up the project</h2>
+          <ol>
+            <li>
+              Create a <strong>Windows Forms App</strong> project named <code>{project}</code> in Visual Studio, or run{' '}
+              <code>dotnet new winforms -n {project}</code>.
+            </li>
+            <li>
+              Delete the generated <code>Form1.cs</code> and <code>Form1.Designer.cs</code>.
+            </li>
+            {packages.map((name) => (
+              <li>
+                Add the NuGet package <code>{name}</code>, for example with <code>dotnet add package {name}</code>.
+              </li>
+            ))}
+            <li>
+              Add <code>MainForm.cs</code>
+              {d.databaseSetup && (
+                <>
+                  {' '}
+                  and <code>Db.cs</code>
+                </>
+              )}{' '}
+              and replace <code>Program.cs</code> with the code below.{' '}
+              {hasDesigner
+                ? 'This program also needs MainForm.Designer.cs, which holds the controls and their bindings.'
+                : 'The controls are created in code, so no designer file is needed.'}
+            </li>
+            <li>
+              Press <kbd>F5</kbd>, or run <code>dotnet run</code> in the project folder.
+            </li>
+          </ol>
+        </>
+      )}
+      <h2 id="program">Program</h2>
+      {files.map((f) => (
+        <CodeExample title={f.name} lang={f.lang === 'csharp' ? 'C#' : 'Project file'}>
+          <Code
+            code={f.code}
+            lang={f.lang}
+            themes={{ light: 'github-light-default', dark: 'github-dark-default' }}
+            defaultColor={false}
+            tabindex="0"
+            aria-label={`Source code of ${f.name}`}
+          />
+        </CodeExample>
+      ))}
+      <h2 id="output">{win ? 'What the form does' : 'Sample input and output'}</h2>
+      {picture && (
+        <figure class="not-prose my-6">
+          <img
+            src={`data:image/png;base64,${picture}`}
+            alt={`The running form of ${d.title}, captured by the automated check`}
+            data-screenshot="genuine"
+            class="max-w-full rounded-card border border-line"
+          />
+          <figcaption class="mt-2 text-sm text-muted">
+            Genuine screenshot of the running program, taken by the automated check on Windows 10 with .NET 8.
+            {d.databaseSetup && ' The data is fictional and was read from a temporary practice database.'}
+          </figcaption>
+        </figure>
+      )}
+      {win ? (
+        <p>
+          An automated check opened the form, clicked its controls and printed what they showed. The same steps can be done by hand with the
+          mouse.
+        </p>
+      ) : (
+        <p>{runs.some((r) => r.input) ? 'Lines typed by the user follow the question they answer.' : 'The program needs no input.'}</p>
+      )}
+      {runs.map((r, n) => (
+        <ExpectedOutput
+          title={win ? 'Output of the automated check' : runs.length > 1 ? (n === 0 ? 'Sample run' : `Further test ${n}`) : 'Output'}
+          output={r.output}
+        />
+      ))}
+      <p class="text-sm" data-code-verification="verified-compat">
+        <strong>Code check:</strong> compiled and run with the .NET 8 SDK as a compatibility check. Not yet verified with .NET 10, the
+        course reference version.
+      </p>
+      <h2 id="explanation">Explanation</h2>
+      <p>{d.explanation}</p>
+      <h2 id="mistakes">Common mistakes</h2>
+      <ul>
+        {d.commonMistakes.map((m) => (
+          <li>{m}</li>
+        ))}
+      </ul>
+      <h2 id="variations">Try these variations</h2>
+      <ul>
+        {d.variations.map((v) => (
+          <li>{v}</li>
+        ))}
+      </ul>
+      <h2 id="lessons">Related lessons</h2>
+      <ul>
+        {topics.map((t) => (
+          <li>
+            {links.has(t.id) ? (
+              <a href={withBase(links.get(t.id)!.href)}>
+                {t.code} {t.officialTitle}
+              </a>
+            ) : (
+              `${t.code} ${t.officialTitle}`
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div data-pagefind-ignore>
+      <ActivityProgress client:load id={d.id} label={`${d.number} ${d.title}`} kind="practical" />
+    </div>
+    <PrevNext
+      prev={nav(all[i - 1]) ?? { title: 'All practicals', href: 'practicals/' }}
+      next={nav(all[i + 1]) ?? { title: 'All practicals', href: 'practicals/' }}
+    />
+  </article>
+</BaseLayout>

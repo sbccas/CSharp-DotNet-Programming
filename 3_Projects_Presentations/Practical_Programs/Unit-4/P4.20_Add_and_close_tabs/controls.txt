@@ -1,0 +1,5 @@
+(form)	Form	Note tabs	
+tabs	TabControl		(form)
+menu	MenuStrip		(form)
+mnuNew	ToolStripMenuItem	New tab	menu
+mnuClose	ToolStripMenuItem	Close tab	menu

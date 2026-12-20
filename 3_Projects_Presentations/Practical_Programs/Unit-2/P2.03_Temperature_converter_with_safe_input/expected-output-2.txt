@@ -1,0 +1,2 @@
+Temperature in Celsius: -300
+No temperature can be below -273.15 degrees Celsius.

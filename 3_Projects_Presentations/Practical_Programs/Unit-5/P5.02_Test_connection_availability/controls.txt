@@ -1,0 +1,5 @@
+(form)	Form	Test connection availability	
+lblServer	Label	Server:	(form)
+txtServer	TextBox	(localdb)\CS403Lab	(form)
+btnTest	Button	Test	(form)
+lblResult	Label	Press Test.	(form)

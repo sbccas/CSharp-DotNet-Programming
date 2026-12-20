@@ -1,0 +1,167 @@
+{
+  "$comment": "Lab L05 scenarios: program file, bounded inputs and the input values verified against real runs (all = every allowed value). Read by src/labs/l05 and scripts/verify-lab-programs.mjs.",
+  "lab": "L05",
+  "scenarios": [
+    {
+      "slug": "list-basics",
+      "file": "list-basics.cs",
+      "inputs": [
+        {
+          "name": "removeValue",
+          "label": "Value of removeValue",
+          "min": 0,
+          "max": 99,
+          "default": 20
+        }
+      ],
+      "verify": [
+        {
+          "removeValue": 20
+        },
+        {
+          "removeValue": 10
+        },
+        {
+          "removeValue": 15
+        },
+        {
+          "removeValue": 30
+        },
+        {
+          "removeValue": 40
+        },
+        {
+          "removeValue": 0
+        },
+        {
+          "removeValue": 99
+        }
+      ]
+    },
+    {
+      "slug": "count-capacity",
+      "file": "count-capacity.cs",
+      "inputs": [
+        {
+          "name": "items",
+          "label": "Value of items",
+          "min": 0,
+          "max": 10,
+          "default": 5
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "dictionary",
+      "file": "dictionary.cs",
+      "inputs": [
+        {
+          "name": "newMarks",
+          "label": "Value of newMarks",
+          "min": 0,
+          "max": 100,
+          "default": 65
+        }
+      ],
+      "verify": [
+        {
+          "newMarks": 65
+        },
+        {
+          "newMarks": 0
+        },
+        {
+          "newMarks": 58
+        },
+        {
+          "newMarks": 100
+        }
+      ]
+    },
+    {
+      "slug": "dictionary-keys",
+      "file": "dictionary-keys.cs",
+      "inputs": [
+        {
+          "name": "rollNo",
+          "label": "Value of rollNo",
+          "min": 1,
+          "max": 9,
+          "default": 3
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "stack",
+      "file": "stack.cs",
+      "inputs": [
+        {
+          "name": "pages",
+          "label": "Value of pages",
+          "min": 1,
+          "max": 5,
+          "default": 3
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "queue",
+      "file": "queue.cs",
+      "inputs": [
+        {
+          "name": "people",
+          "label": "Value of people",
+          "min": 1,
+          "max": 5,
+          "default": 3
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "empty-collections",
+      "file": "empty-collections.cs",
+      "inputs": [
+        {
+          "name": "start",
+          "label": "Value of start",
+          "min": 0,
+          "max": 9,
+          "default": 0
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "hashset",
+      "file": "hashset.cs",
+      "inputs": [
+        {
+          "name": "extra",
+          "label": "Value of extra",
+          "min": 101,
+          "max": 109,
+          "default": 102
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "non-generic",
+      "file": "non-generic.cs",
+      "inputs": [
+        {
+          "name": "position",
+          "label": "Value of position",
+          "min": 0,
+          "max": 2,
+          "default": 1
+        }
+      ],
+      "verify": "all"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "suite": true,
+  "windowsForms": true,
+  "buildOnly": "App/OpenFileDialogDemo.csproj",
+  "project": "Harness/Harness.csproj",
+  "picture": "2_Lecture_Notes/Unit-4/images/4-01-form.png"
+}

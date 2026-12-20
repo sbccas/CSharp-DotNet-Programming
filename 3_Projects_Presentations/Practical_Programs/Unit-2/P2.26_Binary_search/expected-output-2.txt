@@ -1,0 +1,6 @@
+Sorted data: 5 12 19 23 34 47 52 61 78 90
+Search for: 40
+  low = 0, high = 9, middle = 4 (34)
+  low = 5, high = 9, middle = 7 (61)
+  low = 5, high = 6, middle = 5 (47)
+Not found

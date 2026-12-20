@@ -1,0 +1,12 @@
+(form)	Form	Palette	
+flow	FlowLayoutPanel		(form)
+swCrimson	Button		flow
+swDarkOrange	Button		flow
+swGold	Button		flow
+swForestGreen	Button		flow
+swRoyalBlue	Button		flow
+swIndigo	Button		flow
+swViolet	Button		flow
+swGray	Button		flow
+chkColumns	CheckBox	Fill in columns	(form)
+lblPicked	Label	Pick a colour	(form)

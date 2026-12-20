@@ -1,0 +1,9 @@
+(form)	Form	Record navigation	
+btnFirst	Button	|<	(form)
+btnPrevious	Button	<	(form)
+btnNext	Button	>	(form)
+btnLast	Button	>|	(form)
+txtRoll	TextBox	101	(form)
+txtName	TextBox	Asha Patel	(form)
+txtCity	TextBox	Surat	(form)
+lblPosition	Label	Record 1 of 6	(form)

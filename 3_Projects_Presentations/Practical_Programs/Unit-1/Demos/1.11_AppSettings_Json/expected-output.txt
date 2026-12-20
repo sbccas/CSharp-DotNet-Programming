@@ -1,0 +1,6 @@
+College: Sample College of Computer Science
+Course: 403 C#.NET
+Lab room: Computer Lab 2, capacity 30
+Welcome to the C#.NET lab!
+Lab:Projector is not configured
+Database connection string found: True

@@ -1,0 +1,51 @@
+Start: 4 student(s) listed.
+Test connection: Connection successful.
+Connection dialog: Connection successful.
+Unknown database: Connection failed. The database was not found. Run 01-create-database.sql.
+Add: Student added.
+  rows in Students: 5
+Duplicate roll: That roll number, course code or enrolment already exists.
+Invalid input: Roll number must be above zero. Name is required. Email address is not valid.
+Text with quotes: Student added.
+  stored: O'Neil'); DROP TABLE dbo.Students;-- | NULL | NULL
+Update: Student updated.
+  stored: 201 | Valsad
+Search sh: Asha Patel, Ravi Shah
+Search percent sign: 0 student(s) listed.
+Filter semester 2: 2 student(s) listed.
+Clear: 6 student(s) listed.
+Register with courses: Student added and enrolled in 2 course(s).
+  rows in Enrollments: 6
+Register, no courses: Semester 6 has no courses, so nothing was saved.
+  roll 204 rows: 0
+Asked: Delete Asha Patel with all enrolments and marks?
+Answer No: Nothing was deleted.
+Answer Yes: Student deleted.
+  rows in Students: 6
+  rows in Enrollments: 4
+  rows in Marks: 1
+Courses tab: 3 course(s) listed.
+Add course: Course saved.
+Duplicate code: That roll number, course code or enrolment already exists.
+Delete used course: Other records still use this one, or a value breaks a database rule.
+Delete unused course: Course deleted.
+Student 102: 1 enrolment(s).
+Enrol IT402: Enrolled.
+Enrol again: The student is already enrolled in this course.
+Marks too high: Internal marks are 0 to 30 and external marks are 0 to 70, with at most two decimals.
+Preview: Total: 76.5 of 100 (76.5%), Distinction
+Save marks: Marks saved.
+  stored: IT401 | 37.00; IT402 | 76.50
+Remove IT401: Enrolment removed.
+  rows in Marks: 1
+Refused by the database with error: 50021
+Refused by the database with error: 50030
+Refused by the database with error: 547
+Report: Rows 4, with marks 1, passed 1, failed 0, average 76.50.
+Exported: True
+  "RollNo","FullName","CourseCode","CourseName","InternalMarks","ExternalMarks","Total","Grade"
+  "103","Neha Desai","IT201","Sample course: Fundamentals","","","","Pending"
+  "203","Kiran Modi","IT401","Sample course: Programming","","","","Pending"
+  "102","Ravi Shah","IT402","Sample course: Databases","24.50","52.00","76.50","Distinction"
+  "203","Kiran Modi","IT402","Sample course: Databases","","","","Pending"
+Menu New student shows tab: Students

@@ -1,0 +1,107 @@
+---
+import { Menu } from 'lucide-react';
+import { NAV, SITE } from '../../data/site';
+import { studyBuilt } from '../../lib/resources';
+import { stripBase, withBase } from '../../lib/base';
+import SearchDialog from '../islands/SearchDialog';
+import ThemeToggle from '../islands/ThemeToggle';
+import Logo from '../ui/Logo.astro';
+
+// The Study section exists only where its resources are part of the build.
+const nav = studyBuilt() ? [...NAV.slice(0, 4), { label: 'Study', href: 'resources/' }, ...NAV.slice(4)] : [...NAV];
+const current = stripBase(import.meta.env.BASE_URL, Astro.url.pathname);
+const isActive = (href: string) => (href === '' ? current === '/' : current.startsWith(`/${href}`));
+---
+
+<header class="sticky top-0 z-40 border-b border-line bg-bg/90 backdrop-blur supports-[backdrop-filter]:bg-bg/75">
+  <div class="container-wide flex h-16 items-center gap-3">
+    <a href={withBase()} class="mr-auto flex items-center gap-2.5 rounded-chip font-semibold text-ink no-underline">
+      <Logo class="size-8 shrink-0" />
+      <span class="leading-tight whitespace-nowrap">
+        <span class="block text-[0.95rem]">
+          <span class="sm:hidden">{SITE.shortName}</span>
+          <span class="hidden sm:inline">{SITE.name}</span>
+        </span>
+        <span class="block text-xs font-normal text-muted">
+          <span class="sm:hidden">Course 403</span>
+          <span class="hidden sm:inline">Course 403 · B.Sc. (I.T.) Sem IV</span>
+        </span>
+      </span>
+    </a>
+
+    <nav aria-label="Main" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {nav.map((item) => (
+          <li>
+            <a
+              href={withBase(item.href)}
+              aria-current={isActive(item.href) ? 'page' : undefined}
+              class="rounded-chip px-3 py-2 text-sm font-medium text-muted no-underline hover:bg-surface-2 hover:text-ink aria-[current=page]:bg-primary-soft aria-[current=page]:text-primary"
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <SearchDialog client:load base={import.meta.env.BASE_URL} />
+    <ThemeToggle client:load />
+
+    <button
+      type="button"
+      class="inline-flex size-10 items-center justify-center rounded-chip border border-line text-ink hover:bg-surface-2 lg:hidden"
+      aria-controls="mobile-nav"
+      aria-expanded="false"
+      data-mobile-nav-toggle
+    >
+      <span class="sr-only">Open menu</span>
+      <Menu aria-hidden="true" className="size-5" />
+    </button>
+  </div>
+
+  <nav id="mobile-nav" aria-label="Main (mobile)" class="hidden border-t border-line bg-surface lg:hidden" data-mobile-nav>
+    <ul class="container-wide grid gap-1 py-3">
+      {nav.map((item) => (
+        <li>
+          <a
+            href={withBase(item.href)}
+            aria-current={isActive(item.href) ? 'page' : undefined}
+            class="block rounded-chip px-3 py-2.5 font-medium text-ink no-underline hover:bg-surface-2 aria-[current=page]:bg-primary-soft aria-[current=page]:text-primary"
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
+      <li class="mt-2 border-t border-line pt-2 text-xs font-semibold tracking-wide text-muted uppercase">Units</li>
+      {[1, 2, 3, 4, 5].map((n) => (
+        <li>
+          <a href={withBase(`unit-${n}/`)} class="block rounded-chip px-3 py-2 text-ink no-underline hover:bg-surface-2">
+            Unit {n}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('[data-mobile-nav-toggle]');
+  const panel = document.querySelector<HTMLElement>('[data-mobile-nav]');
+  if (toggle && panel) {
+    const label = toggle.querySelector('.sr-only');
+    const set = (open: boolean) => {
+      toggle.setAttribute('aria-expanded', String(open));
+      panel.classList.toggle('hidden', !open);
+      if (label) label.textContent = open ? 'Close menu' : 'Open menu';
+    };
+    toggle.addEventListener('click', () => set(toggle.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        set(false);
+        toggle.focus();
+      }
+    });
+    window.matchMedia('(min-width: 64rem)').addEventListener('change', (m) => m.matches && set(false));
+  }
+</script>

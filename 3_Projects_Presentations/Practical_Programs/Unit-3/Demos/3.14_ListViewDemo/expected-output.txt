@@ -1,0 +1,7 @@
+Columns and rows: 3 and 3
+Nothing selected: Select a row first
+Second row selected: Ravi scored 64
+Remove: Removed. Rows: 2
+Marks 150: Enter a name and marks from 0 to 100
+Marks 55: Added. Rows: 3
+Last row: 104 | Kiran | 55

@@ -1,0 +1,1134 @@
+# Unit 2 practice MCQs (draft) - Course 403 C#.NET
+# Original practice questions written for this course. They are NOT previous-year university questions.
+# Answers are deliberately absent: the answer key is kept in _private/ (git-ignored, never published).
+# code = optional C# statements shown with the question (as inside Main of a console program).
+# Schema: docs/CONTENT_GUIDELINES.md section 7. Validated by website/scripts/validate-notes.mjs.
+unit: 2
+status: draft
+containsAnswers: false
+questions:
+  - id: u2-q001
+    topic: c403-u2-t01
+    type: single
+    difficulty: easy
+    question: How many bytes does a value of type long use?
+    options:
+      - '16'
+      - '4'
+      - '2'
+      - '8'
+  - id: u2-q002
+    topic: c403-u2-t01
+    type: single
+    difficulty: easy
+    question: Which type is the best choice for an amount of money?
+    options:
+      - double
+      - decimal
+      - float
+      - int
+  - id: u2-q003
+    topic: c403-u2-t01
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int a = 7, b = 2;
+      Console.Write(a / b);
+      Console.Write(" ");
+      Console.Write(a / 2.0);
+    options:
+      - 3 3.5
+      - 3 3
+      - 3.5 3.5
+      - 4 3.5
+  - id: u2-q004
+    topic: c403-u2-t01
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      double price = 9.78;
+      int rupees = (int)price;
+      Console.Write(rupees);
+    options:
+      - '9'
+      - '10'
+      - Nothing, because it does not compile
+      - '9.78'
+  - id: u2-q005
+    topic: c403-u2-t01
+    type: output
+    difficulty: challenging
+    question: What does this code print in a project with default settings?
+    code: |-
+      byte b = 250;
+      b += 10;
+      Console.Write(b);
+    options:
+      - It stops with an OverflowException
+      - '255'
+      - '4'
+      - '260'
+  - id: u2-q006
+    topic: c403-u2-t01
+    type: single
+    difficulty: moderate
+    question: What happens with this statement?
+    code: int n = 3.5;
+    options:
+      - It compiles, but stops with an exception at run time
+      - n becomes 3
+      - It does not compile, because double is not converted to int implicitly
+      - n becomes 4
+  - id: u2-q007
+    topic: c403-u2-t01
+    type: multiple
+    difficulty: moderate
+    question: Which of these are value types?
+    options:
+      - DateTime
+      - string
+      - bool
+      - int[]
+      - int
+  - id: u2-q008
+    topic: c403-u2-t01
+    type: true-false
+    difficulty: easy
+    question: >-
+      True or false: string is a reference type, and the characters of a string object cannot be changed after it is
+      created.
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q009
+    topic: c403-u2-t01
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int? marks = null;
+      Console.Write(marks ?? -1);
+    options:
+      - 'null'
+      - '-1'
+      - It stops with an InvalidOperationException
+      - '0'
+  - id: u2-q010
+    topic: c403-u2-t01
+    type: single
+    difficulty: moderate
+    question: >-
+      The user types a number in a text box. Which expression converts the text without an exception when the text
+      is not a number?
+    options:
+      - int.Parse(text)
+      - int.TryParse(text, out int n)
+      - Convert.ToInt32(text)
+      - (int)text
+  - id: u2-q011
+    topic: c403-u2-t01
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      char c = 'A';
+      Console.Write(c + 1);
+      Console.Write(" ");
+      Console.Write((char)(c + 1));
+    options:
+      - 65 B
+      - 66 B
+      - B B
+      - A1 B
+  - id: u2-q012
+    topic: c403-u2-t02
+    type: single
+    difficulty: easy
+    question: Which of these is a valid name for a C# variable?
+    options:
+      - 2total
+      - class
+      - _total2
+      - total-marks
+  - id: u2-q013
+    topic: c403-u2-t02
+    type: single
+    difficulty: moderate
+    question: What is the result of this code inside Main?
+    code: |-
+      int total;
+      Console.WriteLine(total);
+    options:
+      - It prints an empty line
+      - It does not compile, because total is used before it is assigned
+      - It prints 0
+      - It stops with a NullReferenceException
+  - id: u2-q014
+    topic: c403-u2-t02
+    type: output
+    difficulty: easy
+    question: What does this code print?
+    code: |-
+      int a = 5;
+      int b = a;
+      b = 9;
+      Console.Write(a);
+    options:
+      - '14'
+      - '0'
+      - '5'
+      - '9'
+  - id: u2-q015
+    topic: c403-u2-t02
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int[] x = { 1, 2 };
+      int[] y = x;
+      y[0] = 7;
+      Console.Write(x[0]);
+    options:
+      - '0'
+      - '1'
+      - '2'
+      - '7'
+  - id: u2-q016
+    topic: c403-u2-t02
+    type: true-false
+    difficulty: easy
+    question: 'True or false: a variable declared with var can later hold a value of a different, unrelated type.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q017
+    topic: c403-u2-t02
+    type: single
+    difficulty: moderate
+    question: 'What is the type of x in: var x = 10 / 4.0;'
+    options:
+      - double
+      - decimal
+      - int
+      - float
+  - id: u2-q018
+    topic: c403-u2-t02
+    type: single
+    difficulty: easy
+    question: 'A class has the field: int count; No code assigns it. What is its value in a new object?'
+    options:
+      - It is undefined and reading it does not compile
+      - '0'
+      - 'null'
+      - '-1'
+  - id: u2-q019
+    topic: c403-u2-t02
+    type: multiple
+    difficulty: moderate
+    question: Which statements about the scope of variables are correct?
+    options:
+      - A variable declared in the header of a for loop can be used only in that loop
+      - A local variable of one method can be used in every other method of the class
+      - A variable declared inside an if block can be used after that block
+      - A parameter can be used in the whole body of its method
+  - id: u2-q020
+    topic: c403-u2-t02
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int i = 5;
+      int j = i++ + ++i;
+      Console.Write(i + " " + j);
+    options:
+      - 7 12
+      - 6 12
+      - 7 13
+      - 7 11
+  - id: u2-q021
+    topic: c403-u2-t02
+    type: single
+    difficulty: easy
+    question: Which name follows the usual C# convention for a local variable?
+    options:
+      - total_marks
+      - totalMarks
+      - TOTALMARKS
+      - TotalMarks
+  - id: u2-q022
+    topic: c403-u2-t02
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      string s = "C#";
+      string t = s;
+      t += " 14";
+      Console.Write(s);
+    options:
+      - C#
+      - C# 14
+      - Nothing, because it does not compile
+      - ' 14'
+  - id: u2-q023
+    topic: c403-u2-t03
+    type: single
+    difficulty: easy
+    question: When is the value of a const fixed?
+    options:
+      - When the program starts
+      - When the constant is read for the first time
+      - When the first object of the class is created
+      - When the program is compiled
+  - id: u2-q024
+    topic: c403-u2-t03
+    type: single
+    difficulty: easy
+    question: What is the result of this code?
+    code: |-
+      const int Max = 10;
+      Max = 20;
+      Console.WriteLine(Max);
+    options:
+      - It prints 20
+      - It prints 10
+      - It stops with an exception at run time
+      - It does not compile
+  - id: u2-q025
+    topic: c403-u2-t03
+    type: single
+    difficulty: moderate
+    question: Which of these declarations does not compile?
+    options:
+      - const string City = "Surat";
+      - const int Days = 7 * 4;
+      - const bool Open = !false;
+      - const DateTime Start = DateTime.Now;
+  - id: u2-q026
+    topic: c403-u2-t03
+    type: true-false
+    difficulty: moderate
+    question: 'True or false: a const member of a class is used through the class name, not through an object.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q027
+    topic: c403-u2-t03
+    type: multiple
+    difficulty: moderate
+    question: Where can a readonly field of an object be assigned?
+    options:
+      - In its declaration
+      - In a constructor of the same class
+      - In Main, through an object variable
+      - In any method of the same class
+  - id: u2-q028
+    topic: c403-u2-t03
+    type: single
+    difficulty: moderate
+    question: A value is calculated once when the program starts and never changes after that. Which member fits best?
+    options:
+      - A const field
+      - A local variable
+      - An ordinary static field
+      - A static readonly field
+  - id: u2-q029
+    topic: c403-u2-t03
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      Console.Write((int)Day.Tue + " " + Day.Wed);
+
+      enum Day { Mon = 1, Tue, Wed }
+    options:
+      - Tue Wed
+      - 2 Wed
+      - 1 Wed
+      - 2 3
+  - id: u2-q030
+    topic: c403-u2-t03
+    type: output
+    difficulty: easy
+    question: What does this code print?
+    code: |-
+      const int A = 5;
+      const int B = A * 2 + 1;
+      Console.Write(B);
+    options:
+      - '11'
+      - '15'
+      - '10'
+      - Nothing, because it does not compile
+  - id: u2-q031
+    topic: c403-u2-t03
+    type: single
+    difficulty: easy
+    question: Which literal has the type decimal?
+    options:
+      - 19.5d
+      - 19.5f
+      - '19.5'
+      - 19.5m
+  - id: u2-q032
+    topic: c403-u2-t03
+    type: true-false
+    difficulty: challenging
+    question: 'True or false: if an array is stored in a readonly field, its elements cannot be changed.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q033
+    topic: c403-u2-t03
+    type: single
+    difficulty: challenging
+    question: >-
+      A library contains a public const. A new version of the library changes its value. What happens to a program
+      that was compiled with the old version and not compiled again?
+    options:
+      - It keeps using the old value
+      - It stops when it starts
+      - It uses 0
+      - It uses the new value
+  - id: u2-q034
+    topic: c403-u2-t04
+    type: single
+    difficulty: easy
+    question: 'What is the index of the last element of: int[] a = new int[8];'
+    options:
+      - '9'
+      - '1'
+      - '7'
+      - '8'
+  - id: u2-q035
+    topic: c403-u2-t04
+    type: output
+    difficulty: easy
+    question: What does this code print?
+    code: |-
+      int[] a = new int[3];
+      Console.Write(a[1]);
+    options:
+      - '0'
+      - Nothing, because it does not compile
+      - '1'
+      - 'null'
+  - id: u2-q036
+    topic: c403-u2-t04
+    type: single
+    difficulty: moderate
+    question: What is the result of this code?
+    code: |-
+      int[] a = { 1, 2, 3 };
+      Console.Write(a[3]);
+    options:
+      - It stops with an IndexOutOfRangeException
+      - It does not compile
+      - It prints 0
+      - It prints 3
+  - id: u2-q037
+    topic: c403-u2-t04
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int[,] m = { { 1, 2, 3 }, { 4, 5, 6 } };
+      Console.Write(m.Length + " " + m.GetLength(1));
+    options:
+      - 6 3
+      - 3 2
+      - 6 2
+      - 2 3
+  - id: u2-q038
+    topic: c403-u2-t04
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int[][] j = { new int[] { 1 }, new int[] { 2, 3 }, new int[] { 4 } };
+      Console.Write(j.Length + " " + j[1].Length);
+    options:
+      - 3 1
+      - 2 3
+      - 4 2
+      - 3 2
+  - id: u2-q039
+    topic: c403-u2-t04
+    type: single
+    difficulty: moderate
+    question: Which statement creates a rectangular array with 3 rows and 4 columns?
+    options:
+      - int m[3][4];
+      - int[][] m = new int[3, 4];
+      - int[,] m = new int[3, 4];
+      - int[3,4] m = new int[,];
+  - id: u2-q040
+    topic: c403-u2-t04
+    type: true-false
+    difficulty: moderate
+    question: 'True or false: the length of an array object can be changed after it is created.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q041
+    topic: c403-u2-t04
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int[] a = { 4, 1, 3 };
+      Array.Sort(a);
+      Array.Reverse(a);
+      Console.Write(string.Join(",", a));
+    options:
+      - 1,3,4
+      - 3,1,4
+      - 4,3,1
+      - 4,1,3
+  - id: u2-q042
+    topic: c403-u2-t04
+    type: multiple
+    difficulty: moderate
+    question: Which statements about foreach with an int array are correct?
+    options:
+      - The loop variable cannot be assigned in the body
+      - It visits the elements in index order
+      - It changes the elements when the loop variable is assigned
+      - It gives the index of each element automatically
+  - id: u2-q043
+    topic: c403-u2-t04
+    type: single
+    difficulty: moderate
+    question: What must be true before Array.BinarySearch is used?
+    options:
+      - The array contains no negative numbers
+      - The array has at least 100 elements
+      - The array has an even number of elements
+      - The array is sorted in ascending order
+  - id: u2-q044
+    topic: c403-u2-t04
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int[] a = { 5, 8, 2, 9 };
+      int p = 0;
+      for (int i = 1; i < a.Length; i++)
+      {
+          if (a[i] > a[p]) p = i;
+      }
+      Console.Write(p);
+    options:
+      - '9'
+      - '3'
+      - '4'
+      - '1'
+  - id: u2-q045
+    topic: c403-u2-t05
+    type: single
+    difficulty: easy
+    question: How is the idea of a control array realised in C# Windows Forms?
+    options:
+      - Controls are stored in an array or list and share one event handler
+      - The keyword controlarray is written before the declaration
+      - Controls with the same Name become a control array automatically
+      - The Index property of each control is set in the designer
+  - id: u2-q046
+    topic: c403-u2-t05
+    type: single
+    difficulty: easy
+    question: What does the parameter sender contain in an event handler?
+    options:
+      - The number of clicks
+      - The position of the mouse
+      - A reference to the object that raised the event
+      - The name of the form
+  - id: u2-q047
+    topic: c403-u2-t05
+    type: single
+    difficulty: moderate
+    question: >-
+      A shared Click handler is connected only to buttons. Which statement gives access to the Text of the clicked
+      button?
+    options:
+      - string s = Button.Text;
+      - string s = e.Text;
+      - string s = ((Button)sender).Text;
+      - string s = sender.Text;
+  - id: u2-q048
+    topic: c403-u2-t05
+    type: multiple
+    difficulty: moderate
+    question: Which steps are necessary so that a button created in code appears on the form and reacts to a click?
+    options:
+      - Set its Name property
+      - Declare it in Form1.Designer.cs
+      - Create it with new Button()
+      - Attach a handler to its Click event
+      - Add it to the Controls collection of the form
+  - id: u2-q049
+    topic: c403-u2-t05
+    type: single
+    difficulty: easy
+    question: A button is created in code, but the statement Controls.Add(button) is forgotten. What happens?
+    options:
+      - The program runs, but the button is not visible
+      - The program stops with a NullReferenceException
+      - The button appears in the top left corner
+      - The program does not compile
+  - id: u2-q050
+    topic: c403-u2-t05
+    type: true-false
+    difficulty: easy
+    question: 'True or false: the Tag property of a control can store any object, for example an index number.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q051
+    topic: c403-u2-t05
+    type: single
+    difficulty: challenging
+    question: What does a click on the first button show?
+    code: |-
+      for (int i = 0; i < 3; i++)
+      {
+          buttons[i].Click += (s, e) => MessageBox.Show(i.ToString());
+      }
+    options:
+      - '0'
+      - '3'
+      - '1'
+      - '2'
+  - id: u2-q052
+    topic: c403-u2-t05
+    type: single
+    difficulty: moderate
+    question: How many Button objects does this statement create?
+    code: Button[] buttons = new Button[5];
+    options:
+      - '0'
+      - '4'
+      - '1'
+      - '5'
+  - id: u2-q053
+    topic: c403-u2-t05
+    type: single
+    difficulty: easy
+    question: What does this statement do?
+    code: button.Click += Digit_Click;
+    options:
+      - It calls the method Digit_Click at once
+      - It replaces all handlers of the event
+      - It attaches the method Digit_Click to the Click event
+      - It adds two numbers
+  - id: u2-q054
+    topic: c403-u2-t05
+    type: single
+    difficulty: moderate
+    question: Which buttons does this loop visit?
+    code: |-
+      foreach (Button b in Controls.OfType<Button>())
+      {
+          b.Enabled = false;
+      }
+    options:
+      - All controls of the form
+      - Only the buttons that are already enabled
+      - All buttons of the form, also those inside panels
+      - Only the buttons placed directly on the form
+  - id: u2-q055
+    topic: c403-u2-t05
+    type: single
+    difficulty: moderate
+    question: Which method can be attached to the Click event of a button?
+    options:
+      - void Number_Click(object sender, EventArgs e)
+      - void Number_Click(string text, int index)
+      - int Number_Click(object sender, EventArgs e)
+      - void Number_Click(Button sender)
+  - id: u2-q056
+    topic: c403-u2-t06
+    type: single
+    difficulty: easy
+    question: Which namespace contains List<T> and Dictionary<TKey, TValue>?
+    options:
+      - System.Collections.Generic
+      - System.Collections
+      - System.Data
+      - System.Linq
+  - id: u2-q057
+    topic: c403-u2-t06
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      Stack<int> s = new Stack<int>();
+      s.Push(1);
+      s.Push(2);
+      s.Push(3);
+      s.Pop();
+      Console.Write(s.Peek());
+    options:
+      - '1'
+      - '0'
+      - '2'
+      - '3'
+  - id: u2-q058
+    topic: c403-u2-t06
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      Queue<string> q = new Queue<string>();
+      q.Enqueue("A");
+      q.Enqueue("B");
+      q.Enqueue("C");
+      q.Dequeue();
+      Console.Write(q.Peek() + q.Count);
+    options:
+      - A2
+      - B2
+      - C2
+      - B3
+  - id: u2-q059
+    topic: c403-u2-t06
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      Dictionary<string, int> d = new Dictionary<string, int>();
+      d["a"] = 1;
+      d["a"] = 5;
+      d["b"] = 2;
+      Console.Write(d.Count + " " + d["a"]);
+    options:
+      - 3 1
+      - 2 5
+      - 2 1
+      - 3 5
+  - id: u2-q060
+    topic: c403-u2-t06
+    type: single
+    difficulty: moderate
+    question: What is the result of this code?
+    code: |-
+      Dictionary<string, int> d = new Dictionary<string, int>();
+      d.Add("a", 1);
+      d.Add("a", 2);
+    options:
+      - It does not compile
+      - The second entry is ignored
+      - It stops with an ArgumentException
+      - The value of a becomes 2
+  - id: u2-q061
+    topic: c403-u2-t06
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      HashSet<int> h = new HashSet<int> { 1, 2, 2, 3 };
+      Console.Write(h.Count + " " + h.Add(3));
+    options:
+      - 4 True
+      - 3 False
+      - 3 True
+      - 4 False
+  - id: u2-q062
+    topic: c403-u2-t06
+    type: single
+    difficulty: easy
+    question: A program must find the record of a student from the roll number again and again. Which collection fits best?
+    options:
+      - Stack<Student>
+      - List<Student>
+      - Dictionary<int, Student>
+      - Queue<Student>
+  - id: u2-q063
+    topic: c403-u2-t06
+    type: multiple
+    difficulty: moderate
+    question: Which are advantages of List<int> over ArrayList?
+    options:
+      - The compiler rejects an item of a wrong type
+      - The numbers are stored without boxing
+      - The items are always kept in sorted order
+      - The same number cannot be added twice
+  - id: u2-q064
+    topic: c403-u2-t06
+    type: single
+    difficulty: moderate
+    question: What is the result of this code?
+    code: |-
+      List<int> list = new List<int> { 1, 2, 3 };
+      foreach (int n in list)
+      {
+          if (n == 1) list.Remove(n);
+      }
+    options:
+      - The list becomes 2, 3
+      - It does not compile
+      - It stops with an InvalidOperationException
+      - The list stays 1, 2, 3
+  - id: u2-q065
+    topic: c403-u2-t06
+    type: single
+    difficulty: moderate
+    question: The key 99 is not in the dictionary names (Dictionary<int, string>). What does the expression names[99] do?
+    options:
+      - It returns an empty string
+      - It returns null
+      - It throws a KeyNotFoundException
+      - It adds the key 99
+  - id: u2-q066
+    topic: c403-u2-t06
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      List<int> list = new List<int> { 5, 3, 8 };
+      list.Insert(1, 9);
+      list.Remove(8);
+      list.RemoveAt(0);
+      Console.Write(string.Join(",", list));
+    options:
+      - 3,9
+      - 9,3
+      - 5,9
+      - 9,3,8
+  - id: u2-q067
+    topic: c403-u2-t07
+    type: single
+    difficulty: easy
+    question: Which return type does a method have that returns no value?
+    options:
+      - 'null'
+      - object
+      - empty
+      - void
+  - id: u2-q068
+    topic: c403-u2-t07
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int x = 10;
+      Change(x);
+      Console.Write(x);
+
+      static void Change(int n)
+      {
+          n = 50;
+      }
+    options:
+      - '0'
+      - '60'
+      - '50'
+      - '10'
+  - id: u2-q069
+    topic: c403-u2-t07
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int x = 4;
+      Twice(ref x);
+      Twice(ref x);
+      Console.Write(x);
+
+      static void Twice(ref int n)
+      {
+          n *= 2;
+      }
+    options:
+      - '32'
+      - '8'
+      - '16'
+      - '4'
+  - id: u2-q070
+    topic: c403-u2-t07
+    type: single
+    difficulty: moderate
+    question: What is the difference between ref and out?
+    options:
+      - There is no difference
+      - A ref argument must be assigned before the call; an out parameter must be assigned in the method
+      - out passes a copy and ref passes the variable
+      - ref is for numbers and out is for strings
+  - id: u2-q071
+    topic: c403-u2-t07
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      Console.Write(Add(1, c: 10));
+
+      static int Add(int a, int b = 5, int c = 1)
+      {
+          return a + b + c;
+      }
+    options:
+      - '7'
+      - '11'
+      - '12'
+      - '16'
+  - id: u2-q072
+    topic: c403-u2-t07
+    type: single
+    difficulty: moderate
+    question: 'A class contains: int Area(int side). Which method can be added as an overload?'
+    options:
+      - int Area(int length, int width)
+      - static int Area(int side)
+      - int Area(int s)
+      - double Area(int side)
+  - id: u2-q073
+    topic: c403-u2-t07
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      Console.Write(F(5));
+
+      static int F(int n)
+      {
+          if (n <= 1) return 1;
+          return n * F(n - 1);
+      }
+    options:
+      - '15'
+      - '24'
+      - '120'
+      - '720'
+  - id: u2-q074
+    topic: c403-u2-t07
+    type: true-false
+    difficulty: easy
+    question: 'True or false: a params parameter must be the last parameter of a method.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q075
+    topic: c403-u2-t07
+    type: multiple
+    difficulty: moderate
+    question: Which statements about recursion are correct?
+    options:
+      - Recursion is always faster than a loop
+      - A base case must stop the calls
+      - Only static methods can be recursive
+      - Every call has its own parameters and local variables
+  - id: u2-q076
+    topic: c403-u2-t07
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int[] d = { 1 };
+      Set(d);
+      Console.Write(d[0]);
+
+      static void Set(int[] a)
+      {
+          a[0] = 9;
+          a = new int[] { 7 };
+      }
+    options:
+      - '0'
+      - '9'
+      - '1'
+      - '7'
+  - id: u2-q077
+    topic: c403-u2-t07
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      Console.Write(Count() + Count(4, 5, 6));
+
+      static int Count(params int[] numbers)
+      {
+          return numbers.Length;
+      }
+    options:
+      - '4'
+      - '3'
+      - '15'
+      - Nothing, because it does not compile
+  - id: u2-q078
+    topic: c403-u2-t08
+    type: output
+    difficulty: easy
+    question: What does this code print?
+    code: |-
+      for (int i = 1; i <= 10; i += 3)
+      {
+          Console.Write(i + " ");
+      }
+    options:
+      - 1 3 6 9
+      - 3 6 9
+      - 1 4 7
+      - 1 4 7 10
+  - id: u2-q079
+    topic: c403-u2-t08
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      int i = 5;
+      do
+      {
+          Console.Write(i);
+          i--;
+      } while (i > 5);
+    options:
+      - '55'
+      - '54321'
+      - Nothing
+      - '5'
+  - id: u2-q080
+    topic: c403-u2-t08
+    type: output
+    difficulty: moderate
+    question: What does this code print?
+    code: |-
+      for (int i = 1; i <= 6; i++)
+      {
+          if (i == 3) continue;
+          if (i == 5) break;
+          Console.Write(i);
+      }
+    options:
+      - '12'
+      - '124'
+      - '12456'
+      - '1245'
+  - id: u2-q081
+    topic: c403-u2-t08
+    type: single
+    difficulty: moderate
+    question: What is the result of this code?
+    code: |-
+      int day = 1;
+      switch (day)
+      {
+          case 1:
+              Console.WriteLine("Monday");
+          case 2:
+              Console.WriteLine("Tuesday");
+              break;
+      }
+    options:
+      - It prints Monday
+      - It prints Tuesday
+      - It does not compile
+      - It prints Monday and Tuesday
+  - id: u2-q082
+    topic: c403-u2-t08
+    type: output
+    difficulty: easy
+    question: What does this code print?
+    code: |-
+      int d = 3;
+      switch (d)
+      {
+          case 1:
+          case 3:
+              Console.Write("odd");
+              break;
+          default:
+              Console.Write("other");
+              break;
+      }
+    options:
+      - odd
+      - other
+      - oddother
+      - Nothing, because it does not compile
+  - id: u2-q083
+    topic: c403-u2-t08
+    type: single
+    difficulty: easy
+    question: The number of repetitions is not known, and the body may have to run zero times. Which loop fits best?
+    options:
+      - while
+      - for with a fixed limit
+      - foreach
+      - do-while
+  - id: u2-q084
+    topic: c403-u2-t08
+    type: true-false
+    difficulty: moderate
+    question: 'True or false: in C# the condition of an if statement may be an int value, where 0 means false.'
+    options:
+      - 'True'
+      - 'False'
+  - id: u2-q085
+    topic: c403-u2-t08
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int n = 0;
+      if (n != 0 && 10 / n > 1)
+          Console.Write("A");
+      else
+          Console.Write("B");
+    options:
+      - A
+      - Nothing, because it does not compile
+      - It stops with a DivideByZeroException
+      - B
+  - id: u2-q086
+    topic: c403-u2-t08
+    type: multiple
+    difficulty: moderate
+    question: Which statements end a loop immediately when they run inside its body?
+    options:
+      - return
+      - else
+      - break
+      - continue
+  - id: u2-q087
+    topic: c403-u2-t08
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int c = 0;
+      for (int i = 0; i < 3; i++)
+      {
+          for (int j = 0; j <= i; j++)
+          {
+              c++;
+          }
+      }
+      Console.Write(c);
+    options:
+      - '3'
+      - '12'
+      - '6'
+      - '9'
+  - id: u2-q088
+    topic: c403-u2-t08
+    type: output
+    difficulty: challenging
+    question: What does this code print?
+    code: |-
+      int marks = 68;
+      string grade = marks switch
+      {
+          >= 35 => "C",
+          >= 25 => "D",
+          _ => "F"
+      };
+      if (marks >= 60) grade = "B";
+      else if (marks >= 35) grade = "A";
+      Console.Write(grade);
+    options:
+      - B
+      - C
+      - A
+      - F

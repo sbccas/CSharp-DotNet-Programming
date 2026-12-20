@@ -1,0 +1,4 @@
+(form)	Form	Marks viewer	
+lvwMarks	ListView		(form)
+btnOpen	Button	Open marks file...	(form)
+lblSummary	Label	Open a marks file.	(form)

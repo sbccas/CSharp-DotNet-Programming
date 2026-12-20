@@ -1,0 +1,8 @@
+Saved: True
+Status: Saved note.txt
+File content: Practical submitted on Friday.
+Saved into a missing folder: False
+Status: Could not save note.txt.
+Dialog title: Save the note
+Status after Cancel: Save cancelled.
+Status with empty text: Type some text before saving.

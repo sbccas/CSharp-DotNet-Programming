@@ -1,0 +1,5 @@
+Duplicate key: That value already exists. (error 2627)
+Check constraint: The change breaks a rule of the database. (error 547)
+Foreign key: The change breaks a rule of the database. (error 547)
+Unknown table: A table is missing. Run the setup script. (error 208)
+Too long a wait: The database took too long to answer. (error -2)

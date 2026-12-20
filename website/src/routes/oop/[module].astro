@@ -1,0 +1,39 @@
+---
+import { render } from 'astro:content';
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import { getOopModules, oopPath, type OopModule } from '../../lib/oop';
+
+export async function getStaticPaths() {
+  return (await getOopModules()).map((module) => ({
+    params: { module: oopPath(module).split('/')[1] },
+    props: { module },
+  }));
+}
+
+const { module } = Astro.props as { module: OopModule };
+const { Content, headings } = await render(module);
+const all = await getOopModules();
+const i = all.findIndex((m) => m.id === module.id);
+const overview = { title: 'Overview of the supplementary modules', href: 'oop/' };
+const nav = (m?: OopModule) => (m ? { title: `${m.data.code} ${m.data.title}`, href: oopPath(m) } : overview);
+---
+
+<LessonLayout
+  frontmatter={{
+    title: module.data.title,
+    description: module.data.description,
+    status: module.data.status,
+    readingMinutes: module.data.estimatedMinutes,
+    codeVerification: module.data.codeVerification,
+  }}
+  headings={headings}
+  supplementary={{
+    id: module.data.id,
+    code: module.data.code,
+    modules: all.map((m) => ({ id: m.data.id, code: m.data.code, title: m.data.title, href: oopPath(m) })),
+  }}
+  prev={nav(all[i - 1])}
+  next={nav(all[i + 1])}
+>
+  <Content />
+</LessonLayout>

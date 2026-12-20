@@ -1,0 +1,5 @@
+Reference shown for cash: False
+Result: Paid by Cash
+Caption: Cheque number
+Result: Enter the cheque number.
+Result: Paid by Cheque: 004512

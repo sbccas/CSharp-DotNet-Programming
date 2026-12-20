@@ -1,0 +1,6 @@
+Nodes at start: 7
+Selected path: College\B.Sc. (I.T.)\Semester 2
+Level of the selected node: 2
+After adding a child: Nodes in the tree: 8
+Removing the root: Select a node below the root
+Removing a course with its semesters: Nodes in the tree: 5

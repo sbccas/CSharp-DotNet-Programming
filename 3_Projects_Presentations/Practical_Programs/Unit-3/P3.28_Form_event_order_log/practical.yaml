@@ -1,0 +1,38 @@
+id: p3-28
+number: P3.28
+title: "Form event order log"
+unit: 3
+topics:
+  - c403-u3-t01
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Record the order in which a form raises its events and ask before it closes with unsaved work."
+objectives:
+  - "Observe Load, Activated, Shown, TextChanged and FormClosing."
+  - "Cancel closing from FormClosing."
+requirements:
+  - "Each event is listed once, except text changes, which are counted."
+  - "Closing is refused while the Unsaved box is ticked."
+approach:
+  - "Lay out the form: a list of events, a check box and a Close button."
+  - "Form, Load, Shown: Add the name of the event to the list."
+  - "Form, FormClosing: Set e.Cancel while there is unsaved work."
+explanation: "Load happens before the form is first shown and Shown after it. FormClosing can set Cancel to keep the window open; FormClosed cannot, because the form is already closing."
+commonMistakes:
+  - "Asking the question in FormClosed."
+  - "Cancelling always, so the user can never leave."
+variations:
+  - "Ask with a MessageBox instead of the check box."
+  - "Log the Resize event."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/FormEventOrderLog.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

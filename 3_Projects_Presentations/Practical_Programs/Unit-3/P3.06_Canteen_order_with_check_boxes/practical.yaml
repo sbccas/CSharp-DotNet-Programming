@@ -1,0 +1,39 @@
+id: p3-06
+number: P3.06
+title: "Canteen order with check boxes"
+unit: 3
+topics:
+  - c403-u3-t07
+  - c403-u3-t04
+difficulty: beginner
+projectType: winforms
+problem: "Let a customer tick snacks and show the items chosen and the total price."
+objectives:
+  - "Use CheckBox for independent choices."
+  - "Recalculate on every CheckedChanged."
+requirements:
+  - "Each item has a fixed price kept in its Tag."
+  - "The total updates immediately."
+  - "A Clear button unticks everything."
+approach:
+  - "Lay out the form: four check boxes, a total label and a Clear button."
+  - "Each check box, CheckedChanged: Add the Tag prices of the ticked boxes."
+  - "btnClear, Click: Untick every box."
+explanation: "The Tag property carries the price with the control that represents it. Recalculating the whole total from the boxes is safer than adding and subtracting on each click."
+commonMistakes:
+  - "Keeping a running total that drifts when a box is unticked."
+  - "Parsing the price out of the caption."
+variations:
+  - "Add a quantity box for each item."
+  - "Apply a discount above Rs 80."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/CanteenOrderWithCheckBoxes.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

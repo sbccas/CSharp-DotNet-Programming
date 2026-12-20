@@ -1,0 +1,6 @@
+(form)	Form	SQL Server data provider demo	
+lblRoll	Label	Roll no:	(form)
+txtRoll	TextBox	101	(form)
+btnTypes	Button	Provider types	(form)
+btnDuplicate	Button	Insert this roll	(form)
+lstInfo	ListBox		(form)

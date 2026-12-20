@@ -1,0 +1,13 @@
+(form)	Form	Student grade calculator	
+txtRoll	TextBox		(form)
+txtName	TextBox		(form)
+cboSemester	ComboBox	4	(form)
+txtMarks0	TextBox		(form)
+txtMarks1	TextBox		(form)
+txtMarks2	TextBox		(form)
+btnAdd	Button	Add result	(form)
+btnClear	Button	Clear form	(form)
+btnReset	Button	Reset all	(form)
+lvwResults	ListView		(form)
+status	StatusStrip		(form)
+lblStatus	ToolStripStatusLabel	Ready	status

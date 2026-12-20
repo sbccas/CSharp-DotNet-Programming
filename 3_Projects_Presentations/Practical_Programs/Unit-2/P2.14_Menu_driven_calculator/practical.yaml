@@ -1,0 +1,47 @@
+id: p2-14
+number: P2.14
+title: Menu-driven calculator
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: >-
+  Write a calculator that shows a menu, performs the chosen operation on two numbers and returns to the menu until the
+  user chooses Exit.
+objectives:
+  - Build a menu with do-while and switch.
+  - Use a method for repeated input.
+  - Handle invalid choices and division by zero.
+approach:
+  - Show the menu and read the choice.
+  - For choices 1 to 4 read two numbers with the method ReadNumber.
+  - Select the operation with switch.
+  - Repeat until the choice is 5.
+explanation: >-
+  A do-while loop fits a menu because the menu must appear at least once. The switch selects one case; each case ends
+  with break. ReadNumber repeats its question until the text is a valid number, so the rest of the program can rely on
+  its result. If the input ends unexpectedly, ReadLine returns null and the method stops asking.
+commonMistakes:
+  - Forgetting break. C# does not allow a case with statements to fall through, so the program does not compile.
+  - Asking for two numbers even when the user chose Exit.
+variations:
+  - Add remainder and power.
+  - Keep the last result and offer it as the first number of the next calculation.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      1
+      12
+      30
+      4
+      9
+      0
+      7
+      5
+    expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,4 @@
+(form)	Form	Department summary	
+btnCalculate	Button	Calculate	(form)
+lvwSummary	ListView		(form)
+lblStatus	Label	Press Calculate.	(form)

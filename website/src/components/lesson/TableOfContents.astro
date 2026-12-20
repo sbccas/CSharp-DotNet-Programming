@@ -1,0 +1,25 @@
+---
+export interface Props {
+  headings: { depth: number; slug: string; text: string }[];
+  id?: string;
+}
+const { headings, id = 'toc' } = Astro.props;
+const items = headings.filter((h) => h.depth === 2 || h.depth === 3);
+---
+
+{items.length > 0 && (
+  <nav aria-labelledby={`${id}-title`} class="lesson-toc" data-toc>
+    <p id={`${id}-title`} class="text-xs font-semibold tracking-wider text-muted uppercase">
+      On this page
+    </p>
+    <ol class="mt-3 grid gap-1 text-sm">
+      {items.map((h) => (
+        <li class:list={[h.depth === 3 && 'pl-3']}>
+          <a href={`#${h.slug}`} class="lesson-toc__link" data-toc-link={h.slug}>
+            {h.text}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </nav>
+)}

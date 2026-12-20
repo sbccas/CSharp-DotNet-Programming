@@ -1,0 +1,18 @@
+Save first: False
+STUDENT MARKS BY DEPARTMENT
+
+Commerce
+  105  Meena Joshi      55.25
+  106  Kiran Modi       38.00
+
+Computer Applications
+  103  Neha Desai       91.00
+  104  Imran Khan      absent
+
+Information Technology
+  101  Asha Patel       78.50
+  102  Ravi Shah        64.00
+
+Students listed: 6
+Saved: True
+File lines: 15

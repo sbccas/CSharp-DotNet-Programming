@@ -1,0 +1,38 @@
+id: p4-15
+number: P4.15
+title: "Colour palette in a flow panel"
+unit: 4
+topics:
+  - c403-u4-t09
+  - c403-u4-t04
+difficulty: beginner
+projectType: winforms
+problem: "Show a palette of colour swatches that wraps to the panel width and report the colour clicked."
+objectives:
+  - "Generate controls from a list of colours."
+  - "Change the flow direction."
+requirements:
+  - "The clicked colour name is shown and previewed."
+  - "A check box switches between rows and columns."
+approach:
+  - "Lay out the form: a flow panel of swatches, a check box, a preview label."
+  - "Swatch, Click: Show the swatch colour and name."
+  - "chkColumns, CheckedChanged: Change FlowDirection."
+explanation: "A button that shows only a colour still needs a name for screen readers, given here by AccessibleName. Changing FlowDirection rearranges all swatches without any positions in code."
+commonMistakes:
+  - "Buttons with no text and no accessible name."
+  - "Calculating positions that the panel calculates anyway."
+variations:
+  - "Add the colour chosen from ColorDialog to the palette."
+  - "Show the hexadecimal code."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ColourPaletteInAFlowPanel.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

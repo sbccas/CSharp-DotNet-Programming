@@ -1,0 +1,37 @@
+id: p3-12
+number: P3.12
+title: "Age calculator with DateTimePicker"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Calculate a person's age in completed years from a date of birth, on a chosen date."
+objectives:
+  - "Use DateTimePicker values."
+  - "Calculate completed years correctly."
+requirements:
+  - "The date of birth cannot be after the chosen date."
+  - "DateTimePicker is a supplementary control, not a named syllabus topic."
+approach:
+  - "Lay out the form: two date pickers with labels, a Calculate button and a result label."
+  - "btnCalculate, Click: Compare the dates and compute completed years."
+explanation: "Subtracting the years alone counts a birthday that has not happened yet, so the program takes one year off when the birthday in the chosen year is still to come. The Date property removes the time of day before comparing."
+commonMistakes:
+  - "Dividing the number of days by 365."
+  - "Comparing values that still contain the time of day."
+variations:
+  - "Show the days until the next birthday."
+  - "Use today's date by default."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/AgeCalculatorWithDateTimePicker.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

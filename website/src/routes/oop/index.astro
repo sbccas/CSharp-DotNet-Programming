@@ -1,0 +1,72 @@
+---
+import StatusPill from '../../components/ui/StatusPill.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/base';
+import { getOopModules, oopPath } from '../../lib/oop';
+import { OFFICIAL_TOTAL_TOPICS } from '../../lib/syllabus';
+
+const modules = await getOopModules();
+const draft = modules.some((m) => !['approved', 'published'].includes(m.data.status));
+---
+
+<BaseLayout
+  title="Supplementary: object-oriented programming"
+  description="Supplementary modules on object-oriented programming in C#, as preparation for Windows Forms and ADO.NET. Not an official syllabus topic."
+  noindex={draft}
+  breadcrumbs={[{ label: 'Supplementary OOP', href: 'oop/' }]}
+>
+  <div class="container-wide pt-6" data-oop-index>
+    <p class="text-xs font-semibold tracking-wider text-primary uppercase">Supplementary · supports CO1</p>
+    <h1 class="mt-1 text-3xl font-bold tracking-tight text-ink sm:text-4xl">Object-oriented programming</h1>
+    <p class="mt-3 max-w-3xl text-lg text-muted">
+      Windows Forms and ADO.NET are built from classes. These {modules.length} short modules explain the ideas you need before Unit 3.
+    </p>
+    <p
+      class="mt-4 max-w-3xl rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink"
+      role="note"
+      data-supplementary-notice
+    >
+      <strong>Not an official syllabus topic.</strong>{' '}
+      {draft ? 'These draft modules are extra support for faculty review.' : 'These modules are extra support.'} They are not part of the{' '}
+      {OFFICIAL_TOTAL_TOPICS} official topics and do not count in the syllabus coverage.
+    </p>
+    <ol class="mt-8 grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3" data-oop-list>
+      {modules.map((m) => (
+        <li class="rounded-card border border-line bg-surface p-4">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-mono text-sm font-semibold text-primary">{m.data.code}</span>
+            <StatusPill status={m.data.status} />
+          </div>
+          <h2 class="mt-1 font-semibold text-ink">
+            <a href={withBase(oopPath(m))}>{m.data.title}</a>
+          </h2>
+          <p class="mt-1.5 text-sm text-muted">{m.data.description}</p>
+          <p class="mt-2 text-xs text-muted">{m.data.estimatedMinutes} min</p>
+        </li>
+      ))}
+    </ol>
+    <section class="mt-10 max-w-3xl" aria-labelledby="where">
+      <h2 id="where" class="text-xl font-bold text-ink">
+        Where you will meet these ideas
+      </h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5 text-ink">
+        <li>
+          <strong>Classes and objects:</strong> a form is a class, and every button on it is an object.
+        </li>
+        <li>
+          <strong>Properties:</strong> the Properties window shows the properties of a control.
+        </li>
+        <li>
+          <strong>Inheritance:</strong> your form derives from the class <code>Form</code>.
+        </li>
+        <li>
+          <strong>Interfaces:</strong> database connections implement <code>IDisposable</code> and are used in a <code>using</code>{' '}
+          statement.
+        </li>
+        <li>
+          <strong>Exceptions:</strong> a database program must handle a server that does not answer.
+        </li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

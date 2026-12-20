@@ -1,0 +1,38 @@
+id: p4-13
+number: P4.13
+title: "Batch job progress in the status bar"
+unit: 4
+topics:
+  - c403-u4-t08
+difficulty: intermediate
+projectType: winforms
+problem: "Process a list of sample files one per timer tick and show progress and the current name in a status strip."
+objectives:
+  - "Use ToolStripProgressBar with a Timer."
+  - "Disable the start command while working."
+requirements:
+  - "The files are only names; nothing is read."
+  - "The status shows done out of total."
+  - "Start is disabled until the job ends."
+approach:
+  - "Lay out the form: a list of names, a Start button and a status strip with a label and a progress bar."
+  - "btnStart, Click: Reset the progress and start the timer."
+  - "timer, Tick: Process one name and stop after the last."
+explanation: "The progress bar maximum is the number of items, so each tick adds one. The timer keeps the window responsive, which a long loop in the click handler would not."
+commonMistakes:
+  - "Leaving Start enabled so that a second job overlaps the first."
+  - "Setting Value above Maximum."
+variations:
+  - "Add a Cancel button."
+  - "Process real temporary files."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/BatchJobProgressInTheStatusBar.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

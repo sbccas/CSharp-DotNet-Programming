@@ -1,0 +1,5 @@
+(form)	Form	PrintDialog demo	
+txtReport	TextBox		(form)
+btnPrint	Button	Print...	(form)
+btnPreview	Button	Preview...	(form)
+lblStatus	Label	Ready	(form)

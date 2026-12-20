@@ -1,0 +1,5 @@
+(form)	Form	Transaction	
+txtAmount	TextBox		(form)
+chkFail	CheckBox	Simulate a failure after the first update	(form)
+btnTransfer	Button	Transfer 1 to 2	(form)
+lblStatus	Label		(form)

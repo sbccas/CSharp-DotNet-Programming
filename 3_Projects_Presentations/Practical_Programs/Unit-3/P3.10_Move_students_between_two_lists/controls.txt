@@ -1,0 +1,6 @@
+(form)	Form	Attendance	
+lstPresent	ListBox		(form)
+lstAbsent	ListBox		(form)
+btnToAbsent	Button	>	(form)
+btnToPresent	Button	<	(form)
+lblCount	Label	Present 4, absent 0	(form)

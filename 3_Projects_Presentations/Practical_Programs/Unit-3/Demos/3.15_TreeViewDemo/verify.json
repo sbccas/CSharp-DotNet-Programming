@@ -1,0 +1,7 @@
+{
+  "suite": true,
+  "windowsForms": true,
+  "buildOnly": "App/TreeViewDemo.csproj",
+  "project": "Harness/Harness.csproj",
+  "picture": "2_Lecture_Notes/Unit-3/images/3-15-form.png"
+}

@@ -1,0 +1,7 @@
+(form)	Form	Stationery bill	
+cboItem	ComboBox	Notebook	(form)
+numQuantity	NumericUpDown	1	(form)
+btnAdd	Button	Add	(form)
+lvwBill	ListView		(form)
+btnNew	Button	New bill	(form)
+lblTotal	Label	Total: Rs 0.00	(form)

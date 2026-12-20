@@ -1,0 +1,9 @@
+(form)	Form	RadioButton demo	
+grpMode	GroupBox	Payment mode	(form)
+radCash	RadioButton	Cash	grpMode
+radUPI	RadioButton	UPI	grpMode
+radCard	RadioButton	Card	grpMode
+grpWhen	GroupBox	When	(form)
+radNow	RadioButton	Now	grpWhen
+radLater	RadioButton	Later	grpWhen
+lblSummary	Label	Pay by Cash, now (mode events: 0)	(form)

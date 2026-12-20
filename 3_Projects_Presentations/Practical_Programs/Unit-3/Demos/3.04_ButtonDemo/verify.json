@@ -1,0 +1,7 @@
+{
+  "suite": true,
+  "windowsForms": true,
+  "buildOnly": "App/ButtonDemo.csproj",
+  "project": "Harness/Harness.csproj",
+  "picture": "2_Lecture_Notes/Unit-3/images/3-04-form.png"
+}

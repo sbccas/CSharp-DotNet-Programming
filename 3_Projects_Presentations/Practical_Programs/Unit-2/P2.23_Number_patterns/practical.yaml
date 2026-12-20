@@ -1,0 +1,41 @@
+id: p2-23
+number: P2.23
+title: Number patterns
+unit: 2
+topics:
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: >-
+  Print three number patterns for a given number of rows - 1 to r in row r, Floyd's triangle and a palindromic pyramid
+  (1, 121, 12321, ...).
+objectives:
+  - Use the inner loop variable in the output.
+  - Keep a counter that continues across rows.
+  - Combine a rising and a falling loop in one row.
+approach:
+  - 'Pattern 1: print c from 1 to r.'
+  - 'Floyd''s triangle: print a counter that is never reset.'
+  - 'Pyramid: print spaces, then 1 to r, then r - 1 down to 1.'
+explanation: >-
+  In pattern 1 the inner loop starts at 1 again in every row. In Floyd's triangle the counter is declared before the
+  outer loop, so it continues. The difference between the two patterns is only the place where a variable is declared
+  and reset. The pyramid is limited to 9 rows because two-digit numbers would break the alignment.
+commonMistakes:
+  - Declaring the Floyd counter inside the outer loop.
+  - Starting the falling loop at r instead of r - 1, which prints the middle digit twice.
+variations:
+  - Print the letters A, AB, ABC in the same way.
+  - Print Pascal's triangle.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      4
+    expectedOutputFile: expected-output.txt
+  - input: |
+      9
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

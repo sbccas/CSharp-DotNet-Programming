@@ -1,0 +1,3 @@
+(form)	Form	ExecuteScalar figures	
+btnShow	Button	Show figures	(form)
+lstFigures	ListBox		(form)

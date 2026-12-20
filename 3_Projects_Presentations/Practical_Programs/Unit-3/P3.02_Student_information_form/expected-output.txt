@@ -1,0 +1,3 @@
+Bad roll: Enter a positive roll number.
+No name: Enter the name.
+Summary: Roll 12 | Ravi | Surat

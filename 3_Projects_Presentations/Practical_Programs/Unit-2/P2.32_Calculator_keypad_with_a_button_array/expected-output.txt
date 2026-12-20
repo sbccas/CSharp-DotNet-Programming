@@ -1,0 +1,6 @@
+Display after 1, 2, 0: 120
+Total: 120
+Total: 125
+Empty display added: Total: 125
+Digits accepted: 9
+After C: Total: 0, display length 0

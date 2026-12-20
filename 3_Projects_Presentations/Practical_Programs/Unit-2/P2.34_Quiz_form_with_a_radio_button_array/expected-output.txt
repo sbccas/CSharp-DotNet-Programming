@@ -1,0 +1,8 @@
+Which keyword declares a constant?
+Next enabled: False
+Next enabled after a choice: True
+What is the index of the first array element?
+Next enabled: False
+Which collection works in first-in, first-out order?
+Score: 2 of 3
+Visible options: 0

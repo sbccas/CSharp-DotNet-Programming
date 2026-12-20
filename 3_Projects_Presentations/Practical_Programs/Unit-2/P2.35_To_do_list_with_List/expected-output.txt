@@ -1,0 +1,18 @@
+A add, R remove, S show, X exit: A
+Task: Buy notebook
+A add, R remove, S show, X exit: A
+Task: Submit assignment
+A add, R remove, S show, X exit: S
+Tasks: 2
+  1. Buy notebook
+  2. Submit assignment
+A add, R remove, S show, X exit: R
+Number of the task: 5
+There is no task with this number.
+A add, R remove, S show, X exit: R
+Number of the task: 1
+Removed: Buy notebook
+A add, R remove, S show, X exit: S
+Tasks: 1
+  1. Submit assignment
+A add, R remove, S show, X exit: X

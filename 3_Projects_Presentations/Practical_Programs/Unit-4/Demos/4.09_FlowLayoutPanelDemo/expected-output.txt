@@ -1,0 +1,6 @@
+Seats in the first row: 4
+After narrowing the form: 2
+Status: Seats picked: 2 (last: Seat 5)
+Seat 3 enabled: False
+Seats in the first row, top to bottom: True
+Seat 2 below seat 1: True

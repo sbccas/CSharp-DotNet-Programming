@@ -1,0 +1,7 @@
+Status: 3 row(s) returned.
+101 Asha Patel
+103 Neha Desai
+106 Kiran Modi
+Status: Department 1 has 2 student(s).
+Status: There is no department 7.
+Status: 0 row(s) returned.

@@ -1,0 +1,51 @@
+---
+import { withBase } from '../../lib/base';
+import type { Topic } from '../../lib/syllabus';
+import type { LessonLink } from '../../lib/lessons';
+import StatusPill from '../ui/StatusPill.astro';
+
+export interface Props {
+  unit: { number: number; officialTitle: string; topics: Topic[] };
+  links: Map<string, LessonLink>;
+  currentId?: string;
+  label?: string;
+}
+const { unit, links, currentId, label = `Unit ${unit.number} lessons` } = Astro.props;
+---
+
+<nav aria-label={label} class="lesson-sidebar" data-lesson-sidebar>
+  <p class="text-xs font-semibold tracking-wider text-primary uppercase">Unit {unit.number}</p>
+  <p class="mt-1 text-sm leading-snug font-semibold text-ink">
+    <a href={withBase(`unit-${unit.number}/`)} class="text-ink no-underline hover:text-primary">
+      {unit.officialTitle}
+    </a>
+  </p>
+  <ol class="mt-4 grid gap-0.5">
+    {unit.topics.map((t) => {
+      const link = links.get(t.id);
+      const current = t.id === currentId;
+      return (
+        <li>
+          {link ? (
+            <a
+              href={withBase(link.href)}
+              aria-current={current ? 'page' : undefined}
+              class="lesson-sidebar__link"
+              data-status={link.status}
+            >
+              <span class="font-mono text-xs text-muted">{t.code}</span>
+              <span>{t.officialTitle}</span>
+            </a>
+          ) : (
+            <span class="lesson-sidebar__link lesson-sidebar__link--planned" title="Lesson not available yet">
+              <span class="font-mono text-xs">{t.code}</span>
+              <span>
+                {t.officialTitle} <StatusPill status={t.status} class="ml-1 scale-90" />
+              </span>
+            </span>
+          )}
+        </li>
+      );
+    })}
+  </ol>
+</nav>

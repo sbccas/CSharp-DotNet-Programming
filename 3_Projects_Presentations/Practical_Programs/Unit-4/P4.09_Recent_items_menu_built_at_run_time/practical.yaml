@@ -1,0 +1,39 @@
+id: p4-09
+number: P4.09
+title: "Recent items menu built at run time"
+unit: 4
+topics:
+  - c403-u4-t06
+  - c403-u4-t04
+difficulty: advanced
+projectType: winforms
+problem: "Keep the last three topics entered and offer them in a Recent menu that is rebuilt by code."
+objectives:
+  - "Add and remove menu items at run time."
+  - "Keep a list without duplicates."
+requirements:
+  - "The newest topic is first."
+  - "Only three are kept."
+  - "Choosing one puts it back in the box."
+approach:
+  - "Lay out the form: a File menu with a Recent submenu, a topic box and an Add button."
+  - "btnAdd, Click: Add the topic to the recent list and rebuild the submenu."
+  - "Recent item, Click: Copy the item text into the box."
+explanation: "The list holds the data and the menu is rebuilt from it after every change, so the two cannot disagree. Removing before inserting moves a repeated topic to the top instead of listing it twice."
+commonMistakes:
+  - "Adding new menu items without clearing the old ones."
+  - "Using one captured variable for all the handlers."
+variations:
+  - "Add Clear recent."
+  - "Save the list to a file."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/RecentItemsMenuBuiltAtRunTime.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

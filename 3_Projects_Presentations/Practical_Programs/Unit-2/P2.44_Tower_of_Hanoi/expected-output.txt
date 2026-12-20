@@ -1,0 +1,9 @@
+Discs (1 to 6): 3
+Disc 1: A -> C
+Disc 2: A -> B
+Disc 1: C -> B
+Disc 3: A -> C
+Disc 1: B -> A
+Disc 2: B -> C
+Disc 1: A -> C
+Moves: 7

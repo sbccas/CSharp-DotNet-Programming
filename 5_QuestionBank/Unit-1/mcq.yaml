@@ -1,0 +1,453 @@
+# Unit 1 practice MCQs (draft) - Course 403 C#.NET
+# Original practice questions written for this course. They are NOT previous-year university questions.
+# Answers are deliberately absent: the answer key is kept in _private/ (git-ignored, never published).
+# Schema: docs/CONTENT_GUIDELINES.md section 7. Validated by website/scripts/validate-notes.mjs.
+unit: 1
+status: draft
+revision: 3
+containsAnswers: false
+questions:
+- id: u1-q001
+  topic: c403-u1-t01
+  type: single
+  difficulty: easy
+  question: From which version was ".NET Core" renamed simply ".NET"?
+  options:
+  - .NET Core 3.1
+  - .NET 5
+  - .NET 6
+  - .NET Framework 4.8
+- id: u1-q002
+  topic: c403-u1-t01
+  type: single
+  difficulty: easy
+  question: Which of the following runs only on Windows?
+  options:
+  - .NET 10
+  - .NET Framework 4.8
+  - .NET Core 3.1
+  - .NET 11
+- id: u1-q003
+  topic: c403-u1-t01
+  type: single
+  difficulty: moderate
+  question: How long is free support for an LTS release of modern .NET?
+  options:
+  - 1 year
+  - 18 months
+  - 2 years
+  - 3 years
+- id: u1-q004
+  topic: c403-u1-t01
+  type: true-false
+  difficulty: easy
+  question: 'True or false: the .NET SDK is needed to build a program, while the .NET runtime is enough to run a
+    framework-dependent program.'
+  options:
+  - 'True'
+  - 'False'
+- id: u1-q005
+  topic: c403-u1-t02
+  type: single
+  difficulty: easy
+  question: Which layer of .NET converts CIL into native machine code?
+  options:
+  - Base Class Library
+  - Roslyn compiler
+  - JIT compiler
+  - NuGet
+- id: u1-q006
+  topic: c403-u1-t02
+  type: single
+  difficulty: moderate
+  question: Which application model runs only on Windows?
+  options:
+  - Windows Forms
+  - Console
+  - ASP.NET Core
+  - Class library
+- id: u1-q007
+  topic: c403-u1-t02
+  type: single
+  difficulty: moderate
+  question: 'A self-contained deployment of an app:'
+  options:
+  - needs the .NET runtime installed on the target computer
+  - can run only on Linux
+  - contains only C# source files
+  - includes a private copy of the runtime with the app
+- id: u1-q008
+  topic: c403-u1-t02
+  type: single
+  difficulty: easy
+  question: What is the name of the main runtime implementation that modern .NET uses on desktops and servers?
+  options:
+  - CoreCLR
+  - JVM
+  - Mono
+  - Win32
+- id: u1-q009
+  topic: c403-u1-t03
+  type: single
+  difficulty: easy
+  question: 'Code that runs under the control of the CLR is called:'
+  options:
+  - managed code
+  - native code
+  - unmanaged code
+  - script code
+- id: u1-q010
+  topic: c403-u1-t03
+  type: single
+  difficulty: moderate
+  question: When does the JIT compiler compile a method?
+  options:
+  - When the source file is saved
+  - When the project is built with the .NET SDK
+  - Only when the program ends
+  - At run time, on its first call
+- id: u1-q011
+  topic: c403-u1-t03
+  type: single
+  difficulty: moderate
+  question: How many generations does the .NET garbage collector use for ordinary objects?
+  options:
+  - One (0)
+  - Two (0 and 1)
+  - Three (0, 1 and 2)
+  - Five (0, 1, 2, 3 and 4)
+- id: u1-q012
+  topic: c403-u1-t03
+  type: output
+  difficulty: moderate
+  question: What does this program print?
+  code: |-
+    int[] a = { 1, 2, 3 };
+    try
+    {
+        Console.WriteLine(a[3]);
+    }
+    catch (IndexOutOfRangeException)
+    {
+        Console.WriteLine("Error");
+    }
+  options:
+  - '3'
+  - '0'
+  - Error
+  - Nothing; the program does not compile
+- id: u1-q013
+  topic: c403-u1-t04
+  type: single
+  difficulty: easy
+  question: The C# keyword int is an alias for which CTS type?
+  options:
+  - System.Integer
+  - System.Int16
+  - System.Int32
+  - System.Int64
+- id: u1-q014
+  topic: c403-u1-t04
+  type: single
+  difficulty: easy
+  question: Which of these is a reference type?
+  options:
+  - int
+  - bool
+  - string
+  - struct Point
+- id: u1-q015
+  topic: c403-u1-t04
+  type: single
+  difficulty: moderate
+  question: Which type is the base class, directly or indirectly, of every class and struct in .NET?
+  options:
+  - System.ValueType
+  - System.Type
+  - System.Root
+  - System.Object
+- id: u1-q016
+  topic: c403-u1-t04
+  type: multiple
+  difficulty: moderate
+  question: Which of the following are value types? (Choose all that apply.)
+  options:
+  - double
+  - enum Grade
+  - int[]
+  - DateTime
+  - interface IShape
+- id: u1-q017
+  topic: c403-u1-t05
+  type: single
+  difficulty: easy
+  question: 'The CLS is best described as:'
+  options:
+  - a subset of the CTS that all .NET languages support
+  - a superset of the CTS
+  - a C# compiler option
+  - the .NET garbage collector
+- id: u1-q018
+  topic: c403-u1-t05
+  type: single
+  difficulty: moderate
+  question: Which type should NOT appear in a public member of a CLS-compliant library?
+  options:
+  - int
+  - uint
+  - long
+  - byte
+- id: u1-q019
+  topic: c403-u1-t05
+  type: single
+  difficulty: moderate
+  question: 'An assembly is marked [assembly: CLSCompliant(true)]. What happens when a public method of one of its public classes takes a uint parameter?'
+  options:
+  - A compile error
+  - A run-time exception when the method is called
+  - A compiler warning (CS3001)
+  - Nothing
+- id: u1-q020
+  topic: c403-u1-t05
+  type: true-false
+  difficulty: easy
+  question: 'True or false: private members of a class must also follow CLS rules.'
+  options:
+  - 'True'
+  - 'False'
+- id: u1-q021
+  topic: c403-u1-t06
+  type: single
+  difficulty: easy
+  question: 'MSIL is also known as:'
+  options:
+  - CLS
+  - CIL
+  - CTS
+  - JIT
+- id: u1-q022
+  topic: c403-u1-t06
+  type: single
+  difficulty: moderate
+  question: Which standard defines CIL and the Common Language Infrastructure?
+  options:
+  - ISO C++
+  - ECMA-335
+  - IEEE 754
+  - RFC 8259
+- id: u1-q023
+  topic: c403-u1-t06
+  type: single
+  difficulty: moderate
+  question: 'In IL, the instruction ldarg.0 in a static method:'
+  options:
+  - adds the two values on top of the evaluation stack
+  - returns from the method
+  - pushes the first argument onto the stack
+  - loads the constant zero
+- id: u1-q024
+  topic: c403-u1-t06
+  type: single
+  difficulty: challenging
+  question: Why does IL from a Debug build usually contain nop instructions?
+  options:
+  - They make the program faster
+  - They are required before the JIT compiler can translate the method
+  - They give the debugger places to stop on source lines
+  - They encrypt the code
+- id: u1-q025
+  topic: c403-u1-t07
+  type: single
+  difficulty: easy
+  question: Which part of an assembly contains its name, version and list of referenced assemblies?
+  options:
+  - Manifest
+  - Resources
+  - IL code
+  - pdb file
+- id: u1-q026
+  topic: c403-u1-t07
+  type: single
+  difficulty: moderate
+  question: In modern .NET, which file contains the compiled code of a console app named StudentApp?
+  options:
+  - StudentApp.exe only
+  - StudentApp.dll
+  - StudentApp.runtimeconfig.json
+  - StudentApp.pdb
+- id: u1-q027
+  topic: c403-u1-t07
+  type: true-false
+  difficulty: moderate
+  question: 'True or false: modern .NET apps install shared assemblies in the Global Assembly Cache (GAC).'
+  options:
+  - 'True'
+  - 'False'
+- id: u1-q028
+  topic: c403-u1-t07
+  type: single
+  difficulty: moderate
+  question: Why are .NET assemblies called self-describing?
+  options:
+  - They contain the full source code and comments of the program
+  - They are written in English
+  - They include the operating system
+  - They carry metadata and a manifest about their types
+- id: u1-q029
+  topic: c403-u1-t08
+  type: single
+  difficulty: easy
+  question: What is the main purpose of a namespace?
+  options:
+  - To group related types and avoid name conflicts
+  - To speed up programs
+  - To store data in a database
+  - To compile code to IL
+- id: u1-q030
+  topic: c403-u1-t08
+  type: single
+  difficulty: moderate
+  question: Which directive creates an alias named Exams for the namespace College.Exams?
+  options:
+  - using College.Exams as Exams;
+  - namespace Exams = College.Exams;
+  - using Exams = College.Exams;
+  - import Exams from College.Exams;
+- id: u1-q031
+  topic: c403-u1-t08
+  type: true-false
+  difficulty: moderate
+  question: 'True or false: the directive using System; also imports System.Collections.Generic.'
+  options:
+  - 'True'
+  - 'False'
+- id: u1-q032
+  topic: c403-u1-t08
+  type: single
+  difficulty: moderate
+  question: Which statement about namespaces and assemblies is correct?
+  options:
+  - One assembly can contain only one namespace
+  - A namespace is a physical .dll file
+  - One assembly can contain many namespaces
+  - A using directive adds an assembly reference
+- id: u1-q033
+  topic: c403-u1-t09
+  type: single
+  difficulty: easy
+  question: 'A class library project:'
+  options:
+  - produces a .dll with reusable types and no entry point
+  - has a Main method and runs on its own
+  - can only be used by console apps
+  - is the same as a namespace
+- id: u1-q034
+  topic: c403-u1-t09
+  type: single
+  difficulty: moderate
+  question: 'A top-level class declared without an access modifier is:'
+  options:
+  - public
+  - internal
+  - private
+  - protected
+- id: u1-q035
+  topic: c403-u1-t09
+  type: single
+  difficulty: moderate
+  question: Which element in a .csproj file links a console app to a class library in the same solution?
+  options:
+  - <PackageReference>
+  - <Compile>
+  - <TargetFramework>
+  - <ProjectReference>
+- id: u1-q036
+  topic: c403-u1-t09
+  type: single
+  difficulty: challenging
+  question: A library must be shared by a .NET Framework 4.8 app and a .NET 10 app. Which target framework fits?
+  options:
+  - netstandard2.0
+  - net10.0
+  - net48
+  - netcoreapp1.0
+- id: u1-q037
+  topic: c403-u1-t10
+  type: single
+  difficulty: easy
+  question: Which Visual Studio window shows the solution, its projects and files?
+  options:
+  - Toolbox
+  - Solution Explorer
+  - Properties
+  - Output
+- id: u1-q038
+  topic: c403-u1-t10
+  type: single
+  difficulty: easy
+  question: Which key starts a program without the debugger in Visual Studio?
+  options:
+  - F5
+  - Ctrl+F5
+  - F9
+  - F11
+- id: u1-q039
+  topic: c403-u1-t10
+  type: single
+  difficulty: moderate
+  question: Which shortcut steps over the current line while debugging?
+  options:
+  - F9
+  - F10
+  - F11
+  - F12
+- id: u1-q040
+  topic: c403-u1-t10
+  type: single
+  difficulty: moderate
+  question: 'A Visual Studio solution file (.slnx or .sln):'
+  options:
+  - contains compiled code
+  - is required by the CLR at run time
+  - stores NuGet packages
+  - groups one or more related projects
+- id: u1-q041
+  topic: c403-u1-t11
+  type: single
+  difficulty: easy
+  question: In which format is appsettings.json written?
+  options:
+  - JSON
+  - XML
+  - INI
+  - YAML
+- id: u1-q042
+  topic: c403-u1-t11
+  type: single
+  difficulty: moderate
+  question: Which NuGet package lets a plain console app read appsettings.json with ConfigurationBuilder?
+  options:
+  - System.Text.Json
+  - Microsoft.Extensions.Logging.Abstractions
+  - Microsoft.Data.SqlClient
+  - Microsoft.Extensions.Configuration.Json
+- id: u1-q043
+  topic: c403-u1-t11
+  type: single
+  difficulty: moderate
+  question: What does config["Lab:Room"] return if the key does not exist?
+  options:
+  - 'null'
+  - An empty string
+  - It throws KeyNotFoundException
+  - '0'
+- id: u1-q044
+  topic: c403-u1-t11
+  type: single
+  difficulty: moderate
+  question: Where should a production database password be stored?
+  options:
+  - In appsettings.Development.json, committed with the source code
+  - As a constant in a class library that users do not open
+  - In appsettings.json, copied only to the output folder on build
+  - In a secret store or environment variable outside the repository

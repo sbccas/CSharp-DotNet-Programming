@@ -1,0 +1,203 @@
+{
+  "$comment": "Lab L03 scenarios: program file, bounded inputs and the input values verified against real runs (all = every allowed value). Read by src/labs/l03 and scripts/verify-lab-programs.mjs.",
+  "lab": "L03",
+  "scenarios": [
+    {
+      "slug": "declare-assign",
+      "file": "declare-assign.cs",
+      "inputs": [
+        {
+          "name": "bonus",
+          "label": "Value of bonus",
+          "min": 0,
+          "max": 20,
+          "default": 5
+        }
+      ],
+      "verify": [
+        {
+          "bonus": 5
+        },
+        {
+          "bonus": 0
+        },
+        {
+          "bonus": 1
+        },
+        {
+          "bonus": 10
+        },
+        {
+          "bonus": 20
+        }
+      ]
+    },
+    {
+      "slug": "scope",
+      "file": "scope.cs",
+      "inputs": [
+        {
+          "name": "limit",
+          "label": "Value of limit",
+          "min": 0,
+          "max": 5,
+          "default": 2
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "value-copy",
+      "file": "value-copy.cs",
+      "inputs": [
+        {
+          "name": "a",
+          "label": "Value of a",
+          "min": 0,
+          "max": 50,
+          "default": 10
+        }
+      ],
+      "verify": [
+        {
+          "a": 10
+        },
+        {
+          "a": 0
+        },
+        {
+          "a": 1
+        },
+        {
+          "a": 25
+        },
+        {
+          "a": 50
+        }
+      ]
+    },
+    {
+      "slug": "reference-copy",
+      "file": "reference-copy.cs",
+      "inputs": [
+        {
+          "name": "newMarks",
+          "label": "Value of newMarks",
+          "min": 0,
+          "max": 100,
+          "default": 88
+        }
+      ],
+      "verify": [
+        {
+          "newMarks": 88
+        },
+        {
+          "newMarks": 0
+        },
+        {
+          "newMarks": 60
+        },
+        {
+          "newMarks": 100
+        }
+      ]
+    },
+    {
+      "slug": "mutate-reassign",
+      "file": "mutate-reassign.cs",
+      "inputs": [
+        {
+          "name": "bonus",
+          "label": "Value of bonus",
+          "min": 0,
+          "max": 20,
+          "default": 5
+        }
+      ],
+      "verify": [
+        {
+          "bonus": 5
+        },
+        {
+          "bonus": 0
+        },
+        {
+          "bonus": 10
+        },
+        {
+          "bonus": 20
+        }
+      ]
+    },
+    {
+      "slug": "const-readonly",
+      "file": "const-readonly.cs",
+      "inputs": [
+        {
+          "name": "booked",
+          "label": "Value of booked",
+          "min": 0,
+          "max": 59,
+          "default": 12
+        }
+      ],
+      "verify": [
+        {
+          "booked": 12
+        },
+        {
+          "booked": 0
+        },
+        {
+          "booked": 30
+        },
+        {
+          "booked": 59
+        }
+      ]
+    },
+    {
+      "slug": "null-reference",
+      "file": "null-reference.cs",
+      "inputs": [
+        {
+          "name": "create",
+          "label": "Create a Student object?",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "options": ["0 (no)", "1 (yes)"]
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "method-lifetime",
+      "file": "method-lifetime.cs",
+      "inputs": [
+        {
+          "name": "marks",
+          "label": "Value of marks",
+          "min": 0,
+          "max": 100,
+          "default": 72
+        }
+      ],
+      "verify": [
+        {
+          "marks": 72
+        },
+        {
+          "marks": 0
+        },
+        {
+          "marks": 40
+        },
+        {
+          "marks": 100
+        }
+      ]
+    }
+  ]
+}

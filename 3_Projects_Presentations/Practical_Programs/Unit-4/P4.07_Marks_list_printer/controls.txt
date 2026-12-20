@@ -1,0 +1,4 @@
+(form)	Form	Print marks	
+lstMarks	ListBox		(form)
+btnPrint	Button	Print...	(form)
+lblStatus	Label		(form)

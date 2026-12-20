@@ -1,0 +1,45 @@
+id: p2-43
+number: P2.43
+title: Recursive methods
+unit: 2
+topics:
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: >-
+  Solve three problems with recursive methods - the factorial of n, the power of a number and the sum of the digits of a
+  number.
+objectives:
+  - Identify the base case and the recursive case.
+  - Trace the calls and the returned values.
+  - Decide when a loop is simpler.
+approach:
+  - 'Factorial(n): 1 for n = 0, otherwise n * Factorial(n - 1).'
+  - 'Power(x, n): 1 for n = 0, otherwise x * Power(x, n - 1).'
+  - 'DigitSum(n): n for n < 10, otherwise n % 10 + DigitSum(n / 10).'
+explanation: >-
+  Every recursive method needs a base case that returns without a further call, and every call must bring the problem
+  closer to it. Factorial(4) waits for Factorial(3), which waits for Factorial(2), and so on; the results are combined
+  while the calls return. Each call needs its own memory for its parameters, so a very deep recursion ends with a
+  StackOverflowException, which a program cannot catch.
+commonMistakes:
+  - Forgetting the base case.
+  - Calling the method with the same value, for example DigitSum(n) instead of DigitSum(n / 10).
+variations:
+  - Write the three methods with loops and compare them.
+  - Print the calls with indentation to see their depth.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      5
+    expectedOutputFile: expected-output.txt
+  - input: |
+      0
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      13
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,4 @@
+(form)	Form	Departments and students	
+btnBuild	Button	Build	(form)
+tvwSchool	TreeView		(form)
+lblStatus	Label	Press Build.	(form)

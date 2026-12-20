@@ -1,0 +1,36 @@
+id: p2-01
+number: P2.01
+title: Size and range of built-in types
+unit: 2
+topics:
+  - c403-u2-t01
+difficulty: beginner
+projectType: console
+problem: >-
+  Display the size in bytes and the smallest and largest value of the common C# number types, and the size of char and
+  bool.
+objectives:
+  - Use sizeof with built-in types.
+  - Read the MinValue and MaxValue constants.
+  - Choose a type that is large enough for a value.
+approach:
+  - Print a heading.
+  - For each type print its name, sizeof(type), MinValue and MaxValue.
+  - Print the sizes of char and bool, which have no number range to show.
+explanation: >-
+  Every built-in number type has a fixed size that is the same on all computers, so its range is fixed too. A byte has 8
+  bits and holds 0 to 255; an int has 32 bits. The numbers after the commas in the output, such as {0,-8}, only set the
+  column width. A decimal uses 16 bytes but is chosen for exact decimal fractions, not for a larger range than double.
+commonMistakes:
+  - 'Choosing byte for marks totals: a total above 255 does not fit.'
+  - Thinking that decimal has the largest range. double has the larger range; decimal has more exact digits.
+variations:
+  - Add sbyte, ushort, uint and ulong to the table.
+  - Ask for a whole number and print the smallest type that can hold it.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

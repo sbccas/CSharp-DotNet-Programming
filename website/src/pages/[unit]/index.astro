@@ -1,0 +1,154 @@
+---
+import { collectionApproved, labApproved } from '../../lib/approval';
+import { getCollection } from 'astro:content';
+import UnitProgress from '../../components/progress/UnitProgress';
+import TopicTable from '../../components/ui/TopicTable.astro';
+import { buildCatalog } from '../../lib/catalog';
+import ExperienceBadge from '../../components/ui/ExperienceBadge.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { labsForUnit } from '../../data/labs';
+import { withBase } from '../../lib/base';
+import { course, unitSlug, units, unitSummary, type Unit } from '../../lib/syllabus';
+import { isLabBuilt, labPath } from '../../lib/labs';
+import { lessonLinksByTopic } from '../../lib/lessons';
+import { describeProgress } from '../../lib/status';
+
+export function getStaticPaths() {
+  return units.map((unit) => ({ params: { unit: unitSlug(unit.number) }, props: { unit } }));
+}
+
+const { unit } = Astro.props as { unit: Unit };
+const prev = units.find((u) => u.number === unit.number - 1);
+const next = units.find((u) => u.number === unit.number + 1);
+const s = unitSummary(unit);
+const unitLabs = labsForUnit(unit.number);
+const links = await lessonLinksByTopic();
+const catalog = await buildCatalog();
+const unitQuiz = catalog.quizzes.find((q) => q.unit === unit.number);
+const practicalCount = catalog.practicals.filter((p) => p.id.startsWith(`p${unit.number}-`)).length;
+const hasBank = (await getCollection('questions')).some((q) => q.data.unit === unit.number);
+const hasLessons = catalog.lessons.some((l) => l.unit === unit.number);
+---
+
+<BaseLayout
+  title={`Unit ${unit.number}: ${unit.officialTitle}`}
+  description={`Unit ${unit.number} of Course ${course.code} ${course.title}: ${unit.officialTitle}. ${unit.topics.length} official topics with lesson status.`}
+  breadcrumbs={[
+    { label: 'Syllabus', href: 'syllabus/' },
+    { label: `Unit ${unit.number}`, href: `${unitSlug(unit.number)}/` },
+  ]}
+>
+  <div class="container-wide pt-6">
+    <p class="text-sm font-semibold tracking-wider text-primary uppercase">Unit {unit.number} of 5</p>
+    <h1 class="mt-1 text-3xl font-bold tracking-tight text-ink sm:text-4xl">{unit.officialTitle}</h1>
+    <p class="mt-3 max-w-3xl text-lg text-muted">
+      {unit.topics.length} official topics. {describeProgress(s)}.
+    </p>
+  </div>
+
+  {(hasLessons || unitQuiz || hasBank || practicalCount > 0) && (
+    <div class="container-wide space-y-3 pt-6" data-pagefind-ignore>
+      {hasLessons && <UnitProgress client:load catalog={catalog} unit={unit.number} />}
+      {unitQuiz && (
+        <p class="rounded-card border border-line bg-surface p-4 text-sm text-ink" data-unit-quiz-link>
+          <a href={unitQuiz.href} class="font-semibold">
+            {unitQuiz.title}
+          </a>
+          : self-assessment practice questions{collectionApproved('questions') ? '' : ' (draft, local review build only)'}.
+        </p>
+      )}
+      {hasBank && (
+        <p class="rounded-card border border-line bg-surface p-4 text-sm text-ink" data-unit-bank-link>
+          <a href={withBase(`question-bank/unit-${unit.number}/`)} class="font-semibold">
+            Unit {unit.number} question bank
+          </a>
+          : short, descriptive, programming and debugging questions, without answers{collectionApproved('questions') ? '' : ' (draft)'}.
+        </p>
+      )}
+      {practicalCount > 0 && (
+        <p class="rounded-card border border-line bg-surface p-4 text-sm text-ink" data-unit-practicals-link>
+          <a href={withBase('practicals/')} class="font-semibold">
+            {practicalCount} solved practice programs
+          </a>{' '}
+          for this unit ({collectionApproved('practicals') ? '' : 'drafts, '}not an official practical list).
+        </p>
+      )}
+      {unit.number === 2 && catalog.supplementary.length > 0 && (
+        <p class="rounded-card border border-line bg-surface p-4 text-sm text-ink" data-unit-oop-link>
+          <a href={withBase('oop/')} class="font-semibold">
+            Supplementary module: object-oriented programming
+          </a>
+          : preparation for Units 3 to 5. It is not an official syllabus topic.
+        </p>
+      )}
+    </div>
+  )}
+
+  <section class="container-wide pt-10" aria-labelledby="topics-title">
+    <h2 id="topics-title" class="text-xl font-bold text-ink">
+      Topics
+    </h2>
+    <div class="mt-4">
+      <TopicTable topics={unit.topics} links={links} />
+    </div>
+  </section>
+
+  {unitLabs.length > 0 && (
+    <section class="container-wide pt-12" aria-labelledby="labs-title" data-pagefind-ignore>
+      <h2 id="labs-title" class="text-xl font-bold text-ink">
+        {unitLabs.some((l) => isLabBuilt(l.id)) ? 'Interactive labs for this unit' : 'Labs for this unit'}
+      </h2>
+      <ul class="mt-4 grid gap-3 md:grid-cols-2">
+        {unitLabs.map((l) => (
+          <li class="rounded-card border border-line bg-surface p-4">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-semibold text-ink">
+                <span class="font-mono text-primary">{l.id}</span>{' '}
+                {isLabBuilt(l.id) ? <a href={withBase(labPath(l.id))}>{l.title}</a> : l.title}
+              </p>
+              <span class="flex gap-1">
+                {l.experiences.map((e) => (
+                  <ExperienceBadge kind={e} />
+                ))}
+              </span>
+            </div>
+            <p class="mt-1.5 text-sm text-muted">{l.summary}</p>
+            <p class="mt-2 text-xs text-muted">
+              Topics {l.topics.join(', ')} ·{' '}
+              {labApproved(l.id) ? 'Published' : isLabBuilt(l.id) ? 'Draft (local review build)' : 'Not yet published'}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <nav aria-label="Unit navigation" class="container-wide mt-14 grid gap-3 sm:grid-cols-2" data-pagefind-ignore>
+    {prev ? (
+      <a
+        href={withBase(`${unitSlug(prev.number)}/`)}
+        class="rounded-card border border-line bg-surface p-4 no-underline hover:border-primary"
+        rel="prev"
+      >
+        <span class="block text-xs text-muted">Previous unit</span>
+        <span class="font-semibold text-ink">
+          Unit {prev.number}: {prev.officialTitle}
+        </span>
+      </a>
+    ) : (
+      <span />
+    )}
+    {next && (
+      <a
+        href={withBase(`${unitSlug(next.number)}/`)}
+        class="rounded-card border border-line bg-surface p-4 text-right no-underline hover:border-primary"
+        rel="next"
+      >
+        <span class="block text-xs text-muted">Next unit</span>
+        <span class="font-semibold text-ink">
+          Unit {next.number}: {next.officialTitle}
+        </span>
+      </a>
+    )}
+  </nav>
+</BaseLayout>

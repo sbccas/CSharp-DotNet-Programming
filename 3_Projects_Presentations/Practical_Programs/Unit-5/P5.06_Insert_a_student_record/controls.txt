@@ -1,0 +1,7 @@
+(form)	Form	Insert a student	
+txtRoll	TextBox		(form)
+txtName	TextBox		(form)
+txtCity	TextBox		(form)
+nudSemester	NumericUpDown	1	(form)
+btnInsert	Button	Insert	(form)
+lblStatus	Label	Ready	(form)

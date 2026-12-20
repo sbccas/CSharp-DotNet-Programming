@@ -1,0 +1,68 @@
+(form)	Form	Student Management System (learning project)	
+tabMain	TabControl		(form)
+tabStudents	TabPage	Students	tabMain
+studentsPage	StudentsPage		tabStudents
+dgvStudents	DataGridView		studentsPage
+pnlStudent	TableLayoutPanel		studentsPage
+txtRollNo	TextBox	101	pnlStudent
+txtFullName	TextBox	Asha Patel	pnlStudent
+txtCity	TextBox	Surat	pnlStudent
+txtEmail	TextBox	asha@example.com	pnlStudent
+nudSemester	NumericUpDown	4	pnlStudent
+dtpAdmission	DateTimePicker	Mon 16-06-2025	pnlStudent
+chkRegister	CheckBox	Enrol in this semester's courses	pnlStudent
+pnlStudentButtons	FlowLayoutPanel		pnlStudent
+btnNew	Button	New	pnlStudentButtons
+btnSave	Button	Save	pnlStudentButtons
+btnDelete	Button	Delete	pnlStudentButtons
+pnlSearch	FlowLayoutPanel		studentsPage
+txtSearch	TextBox		pnlSearch
+cboSemester	ComboBox	All semesters	pnlSearch
+btnSearch	Button	Search	pnlSearch
+btnClear	Button	Clear	pnlSearch
+tabCourses	TabPage	Courses	tabMain
+coursesPage	CoursesPage		tabCourses
+dgvCourses	DataGridView		coursesPage
+pnlCourse	TableLayoutPanel		coursesPage
+txtCode	TextBox		pnlCourse
+txtCourseName	TextBox		pnlCourse
+nudCourseSemester	NumericUpDown	1	pnlCourse
+pnlCourseButtons	FlowLayoutPanel		pnlCourse
+btnNewCourse	Button	New	pnlCourseButtons
+btnSaveCourse	Button	Save	pnlCourseButtons
+btnDeleteCourse	Button	Delete	pnlCourseButtons
+tabEnrolment	TabPage	Enrolment and marks	tabMain
+enrolmentPage	EnrollmentPage		tabEnrolment
+dgvEnrolments	DataGridView		enrolmentPage
+pnlMarks	TableLayoutPanel		enrolmentPage
+txtInternal	TextBox		pnlMarks
+txtExternal	TextBox		pnlMarks
+lblPreview	Label	Total: -	pnlMarks
+btnSaveMarks	Button	Save marks	pnlMarks
+pnlEnrol	FlowLayoutPanel		enrolmentPage
+cboStudent	ComboBox		pnlEnrol
+cboCourse	ComboBox		pnlEnrol
+btnEnrol	Button	Enrol	pnlEnrol
+btnRemove	Button	Remove	pnlEnrol
+tabReports	TabPage	Reports	tabMain
+reportsPage	ReportsPage		tabReports
+dgvReport	DataGridView		reportsPage
+lblSummary	Label		reportsPage
+pnlReport	FlowLayoutPanel		reportsPage
+cboReportCourse	ComboBox		pnlReport
+btnRunReport	Button	Show	pnlReport
+btnExport	Button	Export CSV...	pnlReport
+toolMain	ToolStrip		(form)
+tsbRefresh	ToolStripButton	Refresh	toolMain
+tsbTest	ToolStripButton	Test connection	toolMain
+menuMain	MenuStrip		(form)
+mnuFile	ToolStripMenuItem	File	menuMain
+mnuConnection	ToolStripMenuItem	Connection...	menuMain
+mnuRefresh	ToolStripMenuItem	Refresh	menuMain
+mnuExit	ToolStripMenuItem	Exit	menuMain
+mnuRecords	ToolStripMenuItem	Records	menuMain
+mnuNewStudent	ToolStripMenuItem	New student	menuMain
+mnuHelp	ToolStripMenuItem	Help	menuMain
+mnuAbout	ToolStripMenuItem	About	menuMain
+statusMain	StatusStrip		(form)
+lblStatus	ToolStripStatusLabel	4 student(s) listed.	statusMain

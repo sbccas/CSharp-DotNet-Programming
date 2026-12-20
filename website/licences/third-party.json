@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "reviewed": "2026-12-20",
+  "note": "Third-party material that is present in the built website. Licence texts are copied from the installed, locked package version by scripts/third-party-notices.mjs; do not edit licences/texts by hand. A component may add a committed file under licences/vendor/ for material compiled into its released files, which the installed package does not carry.",
+  "components": [
+    {
+      "package": "@fontsource-variable/inter",
+      "name": "Inter font",
+      "version": "5.3.1",
+      "licence": "OFL-1.1",
+      "files": ["LICENSE"],
+      "shipped": "WOFF2 font files"
+    },
+    {
+      "package": "@fontsource-variable/jetbrains-mono",
+      "name": "JetBrains Mono font",
+      "version": "5.3.1",
+      "licence": "OFL-1.1",
+      "files": ["LICENSE"],
+      "shipped": "WOFF2 font files"
+    },
+    {
+      "package": "lucide-react",
+      "name": "Lucide icons",
+      "version": "1.89.0",
+      "licence": "ISC, with MIT for icons derived from Feather",
+      "files": ["LICENSE"],
+      "shipped": "Icons in pages and scripts"
+    },
+    { "package": "react", "name": "React", "version": "19.3.1", "licence": "MIT", "files": ["LICENSE"], "shipped": "Browser scripts" },
+    {
+      "package": "react-dom",
+      "name": "React DOM",
+      "version": "19.3.1",
+      "licence": "MIT",
+      "files": ["LICENSE"],
+      "shipped": "Browser scripts"
+    },
+    {
+      "package": "scheduler",
+      "name": "Scheduler",
+      "version": "0.28.0",
+      "licence": "MIT",
+      "files": ["LICENSE"],
+      "shipped": "Browser scripts"
+    },
+    {
+      "package": "@astrojs/react",
+      "name": "Astro React integration",
+      "version": "7.1.9",
+      "licence": "MIT",
+      "files": ["LICENSE"],
+      "shipped": "Browser scripts"
+    },
+    {
+      "package": "astro",
+      "name": "Astro browser runtime",
+      "version": "7.4.14",
+      "licence": "MIT (includes parts from SvelteKit and Vite, MIT)",
+      "files": ["LICENSE"],
+      "shipped": "Small inline scripts in pages"
+    },
+    {
+      "package": "@babel/types",
+      "name": "Babel helper functions",
+      "version": "7.29.18",
+      "licence": "MIT",
+      "files": ["LICENSE"],
+      "shipped": "Helper code added to inline scripts by the build tool; licence text taken from the Babel project package"
+    },
+    {
+      "package": "rolldown",
+      "name": "Rolldown runtime helpers",
+      "version": "1.3.4",
+      "licence": "MIT (includes parts from Rollup and esbuild, MIT)",
+      "files": ["LICENSE", "THIRD-PARTY-LICENSE"],
+      "shipped": "Module helper script"
+    },
+    {
+      "package": "tailwindcss",
+      "name": "Tailwind CSS",
+      "version": "4.3.5",
+      "licence": "MIT",
+      "files": ["LICENSE"],
+      "shipped": "Base styles in the style sheet"
+    },
+    {
+      "package": "pagefind",
+      "name": "Pagefind search",
+      "version": "1.6.0",
+      "licence": "MIT",
+      "files": ["LICENSE/LICENSE"],
+      "vendored": "licences/vendor/pagefind-wasm.txt",
+      "shipped": "Search script, worker and WebAssembly (production build only)"
+    }
+  ]
+}

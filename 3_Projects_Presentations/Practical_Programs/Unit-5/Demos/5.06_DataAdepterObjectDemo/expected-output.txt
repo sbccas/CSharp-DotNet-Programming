@@ -1,0 +1,8 @@
+Status: Loaded 6 rows into memory.
+Status: There is nothing to save.
+In memory: 80.0
+In database before Save: 78.50
+Status: Saved 1 row(s) to the database.
+In database after Save: 80.00
+Status: Saved 1 row(s) to the database.
+Rows in database: 5

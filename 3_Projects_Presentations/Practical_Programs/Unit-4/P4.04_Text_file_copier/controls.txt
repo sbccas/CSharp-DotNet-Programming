@@ -1,0 +1,5 @@
+(form)	Form	Upper case copier	
+btnSource	Button	Choose source...	(form)
+lblSource	Label	No source file.	(form)
+btnConvert	Button	Convert...	(form)
+lblStatus	Label		(form)

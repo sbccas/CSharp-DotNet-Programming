@@ -1,0 +1,4 @@
+(form)	Form	Theme colour	
+pnlTheme	Panel		(form)
+lblSample	Label	Sample heading #FFFFFF	pnlTheme
+btnColour	Button	Choose colour...	(form)

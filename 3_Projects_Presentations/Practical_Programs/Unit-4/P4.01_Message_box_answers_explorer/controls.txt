@@ -1,0 +1,4 @@
+(form)	Form	Message boxes	
+btnDelete	Button	Delete draft	(form)
+btnSend	Button	Submit form	(form)
+lblAnswer	Label	No question yet.	(form)

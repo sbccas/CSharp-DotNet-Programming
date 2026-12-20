@@ -1,0 +1,180 @@
+---
+/** Overview page of an execution-model lab (L02 to L07). Rendered only in builds where the lab is visible. */
+import LabLayout from '../../../layouts/LabLayout.astro';
+import { withBase } from '../../../lib/base';
+import { labPath } from '../../../lib/labs';
+import { lessonLinksByTopic } from '../../../lib/lessons';
+import type { ScenarioSpec } from '../../../labs/exec/types';
+import { EXEC_LABS } from './content';
+
+interface Props {
+  labId: string;
+}
+const { labId } = Astro.props;
+const lab = EXEC_LABS[labId];
+// Server side only: the recordings and scenario files of all execution-model labs, picked by id.
+const evidences = import.meta.glob<{
+  capturedWith: { sdk: string; targetFramework: string; date: string; mode: string };
+  runs: Record<string, unknown>;
+}>('../../../labs/l0[2-7]/captured/verification.json', { eager: true, import: 'default' });
+const specs = import.meta.glob<{ scenarios: ScenarioSpec[] }>('../../../../lab-sources/l0[2-7]/scenarios.json', {
+  eager: true,
+  import: 'default',
+});
+const pick = <T,>(all: Record<string, T>) => {
+  const key = Object.keys(all).find((k) => k.includes(`/${labId.toLowerCase()}/`));
+  if (!key) throw new Error(`No data file for lab ${labId}`);
+  return all[key];
+};
+const evidence = pick(evidences);
+const spec = pick(specs);
+const recorded = Number(labId.slice(1)) <= 5;
+const cw = evidence.capturedWith;
+const runs = Object.keys(evidence.runs).length;
+const links = await lessonLinksByTopic();
+const related = lab.topics.map((t) => links.get(t)).filter((l) => l !== undefined);
+const inputsOf = (slug: string) => spec.scenarios.find((s) => s.slug === slug)?.inputs ?? [];
+---
+
+<LabLayout
+  title={`Lab ${labId}: ${lab.title}`}
+  description={`${lab.intro} Lab ${labId} overview with scenarios, learning objectives and how the model was checked.`}
+  labId={labId}
+>
+  <div class="container-wide mt-6 space-y-10 pb-12" data-exec-overview={labId}>
+    <header class="max-w-3xl">
+      <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{lab.title}</h1>
+      <p class="mt-3 text-lg text-muted">{lab.intro}</p>
+    </header>
+
+    <section aria-labelledby="objectives-title" class="max-w-3xl" data-lab-objectives>
+      <h2 id="objectives-title" class="text-2xl font-semibold text-ink">
+        Learning objectives
+      </h2>
+      <ul class="mt-3 list-disc space-y-1 pl-5 text-ink">
+        {lab.objectives.map((o) => (
+          <li>{o}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="first-time" class="max-w-3xl rounded-card border border-line bg-surface p-5" data-first-time>
+      <h2 id="first-time" class="text-xl font-semibold text-ink">
+        How to use this lab
+      </h2>
+      <ol class="mt-3 list-decimal space-y-2 pl-5 text-ink">
+        <li>Choose a scenario below. Start with scenario 1 if this topic is new to you.</li>
+        <li>
+          Press <strong>Next</strong> to run one step, or <strong>Play</strong> to run the steps automatically. Pick a speed that suits you.
+        </li>
+        <li>At each step, read the highlighted line and the explanation, then look at {lab.watch}.</li>
+        <li>
+          When a <strong>Predict</strong> box appears, answer it before you press Next.
+        </li>
+        <li>Change the input values and run the program again to see a different path.</li>
+      </ol>
+      <p class="mt-3 text-sm text-muted">
+        Keyboard: Left and Right arrows move between steps, K plays or pauses, R restarts, Home and End jump to the first or last step.
+        Playback starts only when you press Play. For classroom projection, use the browser zoom; the layout adapts.
+      </p>
+    </section>
+
+    <section aria-labelledby="scenarios-title">
+      <h2 id="scenarios-title" class="text-2xl font-semibold text-ink">
+        Scenarios
+      </h2>
+      <ul class="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-3" data-scenario-cards>
+        {lab.scenarios.map((s, i) => (
+          <li class="rounded-card border border-line bg-surface p-5" data-scenario-card={s.slug}>
+            <p class="font-mono text-sm font-semibold text-primary">Scenario {i + 1}</p>
+            <h3 class="mt-1 text-lg font-semibold">
+              <a href={withBase(labPath(labId, s.slug))}>{s.title}</a>
+            </h3>
+            <p class="mt-1.5 text-sm text-muted">{s.summary}</p>
+            <p class="mt-2 text-xs text-muted">
+              {inputsOf(s.slug).length
+                ? `You can change: ${inputsOf(s.slug)
+                    .map((x) => (x.options ? `${x.name} (${x.options.length} choices)` : `${x.name} (${x.min} to ${x.max})`))
+                    .join(', ')}`
+                : 'Fixed data, no input to change'}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="model-title" class="max-w-3xl" data-model-evidence>
+      <h2 id="model-title" class="text-2xl font-semibold text-ink">
+        What is simulated and how it was checked
+      </h2>
+      <p class="mt-2 text-ink">
+        The steps are produced by a model of each program written for this lab. It is an <strong>educational model</strong>: your browser
+        does not compile or run C#, and you cannot type your own code here.
+      </p>
+      <p class="mt-2 text-ink">
+        Each scenario's program is a complete C# console program. These programs, and copies of them that print every call, assignment,
+        condition and output, were compiled and run with the .NET SDK. The model's steps were compared with those real runs for {runs} input
+        combinations: not only the final output, but every intermediate value, branch, loop pass{labId === 'L06' ? ', call and return' : ''}
+        .{recorded ? ' The recording statements were inserted into the programs automatically.' : ''} These are selected runs, not every
+        possible input.
+      </p>
+      <p class="mt-2 text-sm text-muted" data-evidence-sdk>
+        Real runs: .NET SDK {cw.sdk}, target framework {cw.targetFramework}, {cw.date}.
+        {cw.mode === 'compatibility'
+          ? ' This is a compatibility run with an older SDK; the check against the .NET 10 reference SDK used by this course is still outstanding.'
+          : ' Reference run with the .NET 10 SDK.'}
+      </p>
+      {recorded && (
+        <p class="mt-2 text-sm text-muted" data-concept-note>
+          <strong>Conceptual memory model.</strong> Variables, objects and arrows are a teaching picture. A value type is not "always on the
+          stack", and a reference is not kept in one fixed kind of place: the CLR and its JIT compiler may use processor registers, remove
+          variables or combine them. The rules of C# shown here, such as scope, copying and shared references, do not depend on that.
+        </p>
+      )}
+      {labId === 'L05' && (
+        <p class="mt-2 text-sm text-muted">
+          Capacity values are those observed in the recorded .NET runs. They are an implementation detail and not a guarantee.
+        </p>
+      )}
+      {labId === 'L06' && (
+        <p class="mt-2 text-sm text-muted">
+          The call stack is a conceptual model of method frames. The real CLR and its JIT compiler may keep values in processor registers,
+          inline small methods and organise memory differently.
+        </p>
+      )}
+    </section>
+
+    {related.length > 0 && (
+      <section aria-labelledby="related-title" class="max-w-3xl" data-related-lessons>
+        <h2 id="related-title" class="text-2xl font-semibold text-ink">
+          Related lessons
+        </h2>
+        <ul class="mt-3 space-y-1">
+          {related.map((l) => (
+            <li>
+              <a href={withBase(l!.href)}>
+                {l!.code} {l!.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section aria-labelledby="refs-title" class="max-w-3xl">
+      <h2 id="refs-title" class="text-2xl font-semibold text-ink">
+        References
+      </h2>
+      <ul class="mt-3 space-y-1 text-sm">
+        {lab.references.map((r) => (
+          <li>
+            <a href={r.url} rel="noopener" target="_blank">
+              {r.title}
+            </a>{' '}
+            <span class="text-muted">({r.publisher})</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</LabLayout>

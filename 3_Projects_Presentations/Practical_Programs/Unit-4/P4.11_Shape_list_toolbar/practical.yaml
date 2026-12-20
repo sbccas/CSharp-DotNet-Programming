@@ -1,0 +1,37 @@
+id: p4-11
+number: P4.11
+title: "Shape list toolbar"
+unit: 4
+topics:
+  - c403-u4-t07
+difficulty: beginner
+projectType: winforms
+problem: "Add shape names to a list from toolbar buttons and undo the last addition."
+objectives:
+  - "Use several ToolStripButton items with one handler."
+  - "Enable Undo only when there is something to undo."
+requirements:
+  - "Each button adds its own shape."
+  - "Undo removes the latest entry."
+approach:
+  - "Lay out the form: a tool strip with Circle, Square, Triangle and Undo above a list."
+  - "Shape buttons, Click: Add the button text to the list."
+  - "tsbUndo, Click: Remove the last entry."
+explanation: "Because Undo is disabled when the list is empty, its handler never needs to remove from an empty list. Creating the buttons in a loop keeps one rule in one place."
+commonMistakes:
+  - "Leaving Undo enabled on an empty list, which raises an exception."
+  - "Adding the separator before the buttons exist."
+variations:
+  - "Add Redo with a second list."
+  - "Give the buttons small pictures."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ShapeListToolbar.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

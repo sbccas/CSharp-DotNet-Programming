@@ -1,0 +1,38 @@
+id: p4-14
+number: P4.14
+title: "Tag cloud with FlowLayoutPanel"
+unit: 4
+topics:
+  - c403-u4-t09
+difficulty: intermediate
+projectType: winforms
+problem: "Add keyword buttons to a flow panel and remove one by clicking it."
+objectives:
+  - "Create and dispose controls at run time."
+  - "Let the panel arrange them."
+requirements:
+  - "Duplicate words are not added."
+  - "The count is shown."
+  - "Removed buttons are disposed."
+approach:
+  - "Lay out the form: a word box with an Add button, a flow panel and a count label."
+  - "btnAdd, Click: Create a button for a new word."
+  - "Word button, Click: Remove and dispose it."
+explanation: "The panel places each new button after the last one, so no positions are calculated. A removed control must be disposed, because removing it from the panel does not release it."
+commonMistakes:
+  - "Removing a control without disposing it."
+  - "Comparing words without making the case the same."
+variations:
+  - "Colour the buttons in turn."
+  - "Sort the tags."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TagCloudWithFlowLayoutPanel.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

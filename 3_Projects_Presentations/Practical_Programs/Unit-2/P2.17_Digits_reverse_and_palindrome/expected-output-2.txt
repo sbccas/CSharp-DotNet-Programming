@@ -1,0 +1,4 @@
+Enter a positive whole number: 4520
+Sum of digits: 11
+Reversed:      254
+Not a palindrome

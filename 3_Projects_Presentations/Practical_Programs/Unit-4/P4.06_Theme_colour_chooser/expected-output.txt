@@ -1,0 +1,3 @@
+After Cancel: Sample heading #FFFFFF
+Sample heading #000080: White
+Sample heading #FFFFE0: Black

@@ -1,0 +1,4 @@
+Commerce | 2 | 2 | 46.63
+Computer Applications | 2 | 1 | 91.00
+Information Technology | 2 | 2 | 71.25
+Averages ignore students without marks.

@@ -1,0 +1,5 @@
+(form)	Form	Age calculator	
+dtpBirth	DateTimePicker	Wed 15-03-2006	(form)
+dtpOn	DateTimePicker	Sat 14-03-2026	(form)
+btnCalculate	Button	Calculate	(form)
+lblResult	Label		(form)

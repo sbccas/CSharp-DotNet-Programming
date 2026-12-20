@@ -1,0 +1,11 @@
+---
+/** Figure wrapper for SVG/HTML diagrams with a required caption and text alternative. */
+const { caption, description } = Astro.props as { caption: string; description: string };
+---
+
+<figure class="lesson-figure not-prose">
+  <div role="img" aria-label={description} class="overflow-x-auto">
+    <slot />
+  </div>
+  <figcaption class="mt-3 text-sm text-muted">{caption}</figcaption>
+</figure>

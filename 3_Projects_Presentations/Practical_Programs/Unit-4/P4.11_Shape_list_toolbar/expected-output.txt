@@ -1,0 +1,3 @@
+Undo enabled: False
+Shapes: Circle, Triangle
+Undo enabled: False

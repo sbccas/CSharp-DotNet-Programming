@@ -1,0 +1,37 @@
+id: p5-10
+number: P5.10
+unit: 5
+projectType: winforms
+title: "DataReader traversal with two result sets"
+topics: [c403-u5-t05]
+difficulty: intermediate
+problem: "Run two SELECT statements in one command and print every row of both results."
+objectives:
+  - "Use FieldCount and GetName to describe a result."
+  - "Move between result sets with NextResult."
+requirements:
+  - "Both results are read with one reader."
+  - "Column names are taken from the result, not typed."
+approach:
+  - "Lay out a Read button and a read-only text box."
+  - "Loop with Read inside a do loop that ends when NextResult is false."
+explanation: "A command can return several result sets. The reader is placed before the first row of each one, so the inner Read loop is the same for both."
+commonMistakes:
+  - "Calling NextResult before the first result is read, and so skipping it."
+  - "Starting another command on the connection while the reader is open."
+variations:
+  - "Print every column, whatever their number."
+  - "Write the report to a text file."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ReaderTraversal.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

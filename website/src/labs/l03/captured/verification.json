@@ -1,0 +1,652 @@
+{
+  "lab": "L03",
+  "capturedWith": {
+    "sdk": "8.0.100",
+    "targetFramework": "net8.0",
+    "mode": "compatibility",
+    "os": "Windows_NT 10.0.17763 (win32 x64)",
+    "date": "2026-12-12"
+  },
+  "runs": {
+    "declare-assign?bonus=5": {
+      "output": "marks = 90, copy = 65\nname = Ravi\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | bonus=5",
+        "S 8 Main | bonus=5",
+        "S 9 Main | bonus=5; marks=60",
+        "S 10 Main | bonus=5; marks=65",
+        "S 11 Main | bonus=5; marks=65; copy=65",
+        "S 12 Main | bonus=5; marks=90; copy=65",
+        "S 13 Main | bonus=5; marks=90; copy=65; name=\"Asha\"",
+        "S 14 Main | bonus=5; marks=90; copy=65; name=\"Ravi\"",
+        "S 15 Main | bonus=5; marks=90; copy=65; name=\"Ravi\" | > marks = 90, copy = 65\\n",
+        "S 16 Main | bonus=5; marks=90; copy=65; name=\"Ravi\" | > name = Ravi\\n",
+        "R 17 Main | bonus=5; marks=90; copy=65; name=\"Ravi\""
+      ]
+    },
+    "declare-assign?bonus=0": {
+      "output": "marks = 90, copy = 60\nname = Ravi\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | bonus=0",
+        "S 8 Main | bonus=0",
+        "S 9 Main | bonus=0; marks=60",
+        "S 10 Main | bonus=0; marks=60",
+        "S 11 Main | bonus=0; marks=60; copy=60",
+        "S 12 Main | bonus=0; marks=90; copy=60",
+        "S 13 Main | bonus=0; marks=90; copy=60; name=\"Asha\"",
+        "S 14 Main | bonus=0; marks=90; copy=60; name=\"Ravi\"",
+        "S 15 Main | bonus=0; marks=90; copy=60; name=\"Ravi\" | > marks = 90, copy = 60\\n",
+        "S 16 Main | bonus=0; marks=90; copy=60; name=\"Ravi\" | > name = Ravi\\n",
+        "R 17 Main | bonus=0; marks=90; copy=60; name=\"Ravi\""
+      ]
+    },
+    "declare-assign?bonus=1": {
+      "output": "marks = 90, copy = 61\nname = Ravi\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | bonus=1",
+        "S 8 Main | bonus=1",
+        "S 9 Main | bonus=1; marks=60",
+        "S 10 Main | bonus=1; marks=61",
+        "S 11 Main | bonus=1; marks=61; copy=61",
+        "S 12 Main | bonus=1; marks=90; copy=61",
+        "S 13 Main | bonus=1; marks=90; copy=61; name=\"Asha\"",
+        "S 14 Main | bonus=1; marks=90; copy=61; name=\"Ravi\"",
+        "S 15 Main | bonus=1; marks=90; copy=61; name=\"Ravi\" | > marks = 90, copy = 61\\n",
+        "S 16 Main | bonus=1; marks=90; copy=61; name=\"Ravi\" | > name = Ravi\\n",
+        "R 17 Main | bonus=1; marks=90; copy=61; name=\"Ravi\""
+      ]
+    },
+    "declare-assign?bonus=10": {
+      "output": "marks = 90, copy = 70\nname = Ravi\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | bonus=10",
+        "S 8 Main | bonus=10",
+        "S 9 Main | bonus=10; marks=60",
+        "S 10 Main | bonus=10; marks=70",
+        "S 11 Main | bonus=10; marks=70; copy=70",
+        "S 12 Main | bonus=10; marks=90; copy=70",
+        "S 13 Main | bonus=10; marks=90; copy=70; name=\"Asha\"",
+        "S 14 Main | bonus=10; marks=90; copy=70; name=\"Ravi\"",
+        "S 15 Main | bonus=10; marks=90; copy=70; name=\"Ravi\" | > marks = 90, copy = 70\\n",
+        "S 16 Main | bonus=10; marks=90; copy=70; name=\"Ravi\" | > name = Ravi\\n",
+        "R 17 Main | bonus=10; marks=90; copy=70; name=\"Ravi\""
+      ]
+    },
+    "declare-assign?bonus=20": {
+      "output": "marks = 90, copy = 80\nname = Ravi\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | bonus=20",
+        "S 8 Main | bonus=20",
+        "S 9 Main | bonus=20; marks=60",
+        "S 10 Main | bonus=20; marks=80",
+        "S 11 Main | bonus=20; marks=80; copy=80",
+        "S 12 Main | bonus=20; marks=90; copy=80",
+        "S 13 Main | bonus=20; marks=90; copy=80; name=\"Asha\"",
+        "S 14 Main | bonus=20; marks=90; copy=80; name=\"Ravi\"",
+        "S 15 Main | bonus=20; marks=90; copy=80; name=\"Ravi\" | > marks = 90, copy = 80\\n",
+        "S 16 Main | bonus=20; marks=90; copy=80; name=\"Ravi\" | > name = Ravi\\n",
+        "R 17 Main | bonus=20; marks=90; copy=80; name=\"Ravi\""
+      ]
+    },
+    "scope?limit=0": {
+      "output": "total = 0\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | limit=0",
+        "S 8 Main | limit=0; total=0",
+        "S 9 Main | limit=0; total=0; i=1",
+        "C 9 Main i <= limit = False | limit=0; total=0; i=1",
+        "C 14 Main total > 4 = False | limit=0; total=0",
+        "S 19 Main | limit=0; total=0 | > total = 0\\n",
+        "R 20 Main | limit=0; total=0"
+      ]
+    },
+    "scope?limit=1": {
+      "output": "total = 1\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | limit=1",
+        "S 8 Main | limit=1; total=0",
+        "S 9 Main | limit=1; total=0; i=1",
+        "C 9 Main i <= limit = True | limit=1; total=0; i=1",
+        "S 11 Main | limit=1; total=0; i=1; square=1",
+        "S 12 Main | limit=1; total=1; i=1; square=1",
+        "S 9 Main | limit=1; total=1; i=2",
+        "C 9 Main i <= limit = False | limit=1; total=1; i=2",
+        "C 14 Main total > 4 = False | limit=1; total=1",
+        "S 19 Main | limit=1; total=1 | > total = 1\\n",
+        "R 20 Main | limit=1; total=1"
+      ]
+    },
+    "scope?limit=2": {
+      "output": "More than 4\ntotal = 5\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | limit=2",
+        "S 8 Main | limit=2; total=0",
+        "S 9 Main | limit=2; total=0; i=1",
+        "C 9 Main i <= limit = True | limit=2; total=0; i=1",
+        "S 11 Main | limit=2; total=0; i=1; square=1",
+        "S 12 Main | limit=2; total=1; i=1; square=1",
+        "S 9 Main | limit=2; total=1; i=2",
+        "C 9 Main i <= limit = True | limit=2; total=1; i=2",
+        "S 11 Main | limit=2; total=1; i=2; square=4",
+        "S 12 Main | limit=2; total=5; i=2; square=4",
+        "S 9 Main | limit=2; total=5; i=3",
+        "C 9 Main i <= limit = False | limit=2; total=5; i=3",
+        "C 14 Main total > 4 = True | limit=2; total=5",
+        "S 16 Main | limit=2; total=5; message=\"More than 4\"",
+        "S 17 Main | limit=2; total=5; message=\"More than 4\" | > More than 4\\n",
+        "S 19 Main | limit=2; total=5 | > total = 5\\n",
+        "R 20 Main | limit=2; total=5"
+      ]
+    },
+    "scope?limit=3": {
+      "output": "More than 4\ntotal = 14\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | limit=3",
+        "S 8 Main | limit=3; total=0",
+        "S 9 Main | limit=3; total=0; i=1",
+        "C 9 Main i <= limit = True | limit=3; total=0; i=1",
+        "S 11 Main | limit=3; total=0; i=1; square=1",
+        "S 12 Main | limit=3; total=1; i=1; square=1",
+        "S 9 Main | limit=3; total=1; i=2",
+        "C 9 Main i <= limit = True | limit=3; total=1; i=2",
+        "S 11 Main | limit=3; total=1; i=2; square=4",
+        "S 12 Main | limit=3; total=5; i=2; square=4",
+        "S 9 Main | limit=3; total=5; i=3",
+        "C 9 Main i <= limit = True | limit=3; total=5; i=3",
+        "S 11 Main | limit=3; total=5; i=3; square=9",
+        "S 12 Main | limit=3; total=14; i=3; square=9",
+        "S 9 Main | limit=3; total=14; i=4",
+        "C 9 Main i <= limit = False | limit=3; total=14; i=4",
+        "C 14 Main total > 4 = True | limit=3; total=14",
+        "S 16 Main | limit=3; total=14; message=\"More than 4\"",
+        "S 17 Main | limit=3; total=14; message=\"More than 4\" | > More than 4\\n",
+        "S 19 Main | limit=3; total=14 | > total = 14\\n",
+        "R 20 Main | limit=3; total=14"
+      ]
+    },
+    "scope?limit=4": {
+      "output": "More than 4\ntotal = 30\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | limit=4",
+        "S 8 Main | limit=4; total=0",
+        "S 9 Main | limit=4; total=0; i=1",
+        "C 9 Main i <= limit = True | limit=4; total=0; i=1",
+        "S 11 Main | limit=4; total=0; i=1; square=1",
+        "S 12 Main | limit=4; total=1; i=1; square=1",
+        "S 9 Main | limit=4; total=1; i=2",
+        "C 9 Main i <= limit = True | limit=4; total=1; i=2",
+        "S 11 Main | limit=4; total=1; i=2; square=4",
+        "S 12 Main | limit=4; total=5; i=2; square=4",
+        "S 9 Main | limit=4; total=5; i=3",
+        "C 9 Main i <= limit = True | limit=4; total=5; i=3",
+        "S 11 Main | limit=4; total=5; i=3; square=9",
+        "S 12 Main | limit=4; total=14; i=3; square=9",
+        "S 9 Main | limit=4; total=14; i=4",
+        "C 9 Main i <= limit = True | limit=4; total=14; i=4",
+        "S 11 Main | limit=4; total=14; i=4; square=16",
+        "S 12 Main | limit=4; total=30; i=4; square=16",
+        "S 9 Main | limit=4; total=30; i=5",
+        "C 9 Main i <= limit = False | limit=4; total=30; i=5",
+        "C 14 Main total > 4 = True | limit=4; total=30",
+        "S 16 Main | limit=4; total=30; message=\"More than 4\"",
+        "S 17 Main | limit=4; total=30; message=\"More than 4\" | > More than 4\\n",
+        "S 19 Main | limit=4; total=30 | > total = 30\\n",
+        "R 20 Main | limit=4; total=30"
+      ]
+    },
+    "scope?limit=5": {
+      "output": "More than 4\ntotal = 55\n",
+      "records": [
+        "E 5 Main | ",
+        "S 7 Main | limit=5",
+        "S 8 Main | limit=5; total=0",
+        "S 9 Main | limit=5; total=0; i=1",
+        "C 9 Main i <= limit = True | limit=5; total=0; i=1",
+        "S 11 Main | limit=5; total=0; i=1; square=1",
+        "S 12 Main | limit=5; total=1; i=1; square=1",
+        "S 9 Main | limit=5; total=1; i=2",
+        "C 9 Main i <= limit = True | limit=5; total=1; i=2",
+        "S 11 Main | limit=5; total=1; i=2; square=4",
+        "S 12 Main | limit=5; total=5; i=2; square=4",
+        "S 9 Main | limit=5; total=5; i=3",
+        "C 9 Main i <= limit = True | limit=5; total=5; i=3",
+        "S 11 Main | limit=5; total=5; i=3; square=9",
+        "S 12 Main | limit=5; total=14; i=3; square=9",
+        "S 9 Main | limit=5; total=14; i=4",
+        "C 9 Main i <= limit = True | limit=5; total=14; i=4",
+        "S 11 Main | limit=5; total=14; i=4; square=16",
+        "S 12 Main | limit=5; total=30; i=4; square=16",
+        "S 9 Main | limit=5; total=30; i=5",
+        "C 9 Main i <= limit = True | limit=5; total=30; i=5",
+        "S 11 Main | limit=5; total=30; i=5; square=25",
+        "S 12 Main | limit=5; total=55; i=5; square=25",
+        "S 9 Main | limit=5; total=55; i=6",
+        "C 9 Main i <= limit = False | limit=5; total=55; i=6",
+        "C 14 Main total > 4 = True | limit=5; total=55",
+        "S 16 Main | limit=5; total=55; message=\"More than 4\"",
+        "S 17 Main | limit=5; total=55; message=\"More than 4\" | > More than 4\\n",
+        "S 19 Main | limit=5; total=55 | > total = 55\\n",
+        "R 20 Main | limit=5; total=55"
+      ]
+    },
+    "value-copy?a=10": {
+      "output": "a = 10, b = 11\np.X = 3, q.X = 99\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | a=10",
+        "S 14 Main | a=10; b=10",
+        "S 15 Main | a=10; b=11",
+        "S 16 Main | a=10; b=11 | > a = 10, b = 11\\n",
+        "S 17 Main | a=10; b=11; p=Point{X=0,Y=0}",
+        "S 18 Main | a=10; b=11; p=Point{X=3,Y=0}",
+        "S 19 Main | a=10; b=11; p=Point{X=3,Y=4}",
+        "S 20 Main | a=10; b=11; p=Point{X=3,Y=4}; q=Point{X=3,Y=4}",
+        "S 21 Main | a=10; b=11; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}",
+        "S 22 Main | a=10; b=11; p=Point{X=3,Y=4}; q=Point{X=99,Y=4} | > p.X = 3, q.X = 99\\n",
+        "R 23 Main | a=10; b=11; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}"
+      ]
+    },
+    "value-copy?a=0": {
+      "output": "a = 0, b = 1\np.X = 3, q.X = 99\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | a=0",
+        "S 14 Main | a=0; b=0",
+        "S 15 Main | a=0; b=1",
+        "S 16 Main | a=0; b=1 | > a = 0, b = 1\\n",
+        "S 17 Main | a=0; b=1; p=Point{X=0,Y=0}",
+        "S 18 Main | a=0; b=1; p=Point{X=3,Y=0}",
+        "S 19 Main | a=0; b=1; p=Point{X=3,Y=4}",
+        "S 20 Main | a=0; b=1; p=Point{X=3,Y=4}; q=Point{X=3,Y=4}",
+        "S 21 Main | a=0; b=1; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}",
+        "S 22 Main | a=0; b=1; p=Point{X=3,Y=4}; q=Point{X=99,Y=4} | > p.X = 3, q.X = 99\\n",
+        "R 23 Main | a=0; b=1; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}"
+      ]
+    },
+    "value-copy?a=1": {
+      "output": "a = 1, b = 2\np.X = 3, q.X = 99\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | a=1",
+        "S 14 Main | a=1; b=1",
+        "S 15 Main | a=1; b=2",
+        "S 16 Main | a=1; b=2 | > a = 1, b = 2\\n",
+        "S 17 Main | a=1; b=2; p=Point{X=0,Y=0}",
+        "S 18 Main | a=1; b=2; p=Point{X=3,Y=0}",
+        "S 19 Main | a=1; b=2; p=Point{X=3,Y=4}",
+        "S 20 Main | a=1; b=2; p=Point{X=3,Y=4}; q=Point{X=3,Y=4}",
+        "S 21 Main | a=1; b=2; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}",
+        "S 22 Main | a=1; b=2; p=Point{X=3,Y=4}; q=Point{X=99,Y=4} | > p.X = 3, q.X = 99\\n",
+        "R 23 Main | a=1; b=2; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}"
+      ]
+    },
+    "value-copy?a=25": {
+      "output": "a = 25, b = 26\np.X = 3, q.X = 99\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | a=25",
+        "S 14 Main | a=25; b=25",
+        "S 15 Main | a=25; b=26",
+        "S 16 Main | a=25; b=26 | > a = 25, b = 26\\n",
+        "S 17 Main | a=25; b=26; p=Point{X=0,Y=0}",
+        "S 18 Main | a=25; b=26; p=Point{X=3,Y=0}",
+        "S 19 Main | a=25; b=26; p=Point{X=3,Y=4}",
+        "S 20 Main | a=25; b=26; p=Point{X=3,Y=4}; q=Point{X=3,Y=4}",
+        "S 21 Main | a=25; b=26; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}",
+        "S 22 Main | a=25; b=26; p=Point{X=3,Y=4}; q=Point{X=99,Y=4} | > p.X = 3, q.X = 99\\n",
+        "R 23 Main | a=25; b=26; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}"
+      ]
+    },
+    "value-copy?a=50": {
+      "output": "a = 50, b = 51\np.X = 3, q.X = 99\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | a=50",
+        "S 14 Main | a=50; b=50",
+        "S 15 Main | a=50; b=51",
+        "S 16 Main | a=50; b=51 | > a = 50, b = 51\\n",
+        "S 17 Main | a=50; b=51; p=Point{X=0,Y=0}",
+        "S 18 Main | a=50; b=51; p=Point{X=3,Y=0}",
+        "S 19 Main | a=50; b=51; p=Point{X=3,Y=4}",
+        "S 20 Main | a=50; b=51; p=Point{X=3,Y=4}; q=Point{X=3,Y=4}",
+        "S 21 Main | a=50; b=51; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}",
+        "S 22 Main | a=50; b=51; p=Point{X=3,Y=4}; q=Point{X=99,Y=4} | > p.X = 3, q.X = 99\\n",
+        "R 23 Main | a=50; b=51; p=Point{X=3,Y=4}; q=Point{X=99,Y=4}"
+      ]
+    },
+    "reference-copy?newMarks=88": {
+      "output": "first.Marks = 88\nSame object: True\nSame object: False\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | newMarks=88",
+        "S 14 Main | newMarks=88; first=@1 Student{Name=null,Marks=0}",
+        "S 15 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 16 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=60}",
+        "S 17 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1",
+        "S 18 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@1",
+        "S 19 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@1 | > first.Marks = 88\\n",
+        "S 20 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@1 | > Same object: True\\n",
+        "S 21 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@2 Student{Name=null,Marks=0}",
+        "S 22 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 23 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@2 Student{Name=\"Asha\",Marks=88}",
+        "S 24 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@2 Student{Name=\"Asha\",Marks=88} | > Same object: False\\n",
+        "R 25 Main | newMarks=88; first=@1 Student{Name=\"Asha\",Marks=88}; second=@2 Student{Name=\"Asha\",Marks=88}"
+      ]
+    },
+    "reference-copy?newMarks=0": {
+      "output": "first.Marks = 0\nSame object: True\nSame object: False\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | newMarks=0",
+        "S 14 Main | newMarks=0; first=@1 Student{Name=null,Marks=0}",
+        "S 15 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 16 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=60}",
+        "S 17 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1",
+        "S 18 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@1",
+        "S 19 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@1 | > first.Marks = 0\\n",
+        "S 20 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@1 | > Same object: True\\n",
+        "S 21 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@2 Student{Name=null,Marks=0}",
+        "S 22 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 23 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 24 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@2 Student{Name=\"Asha\",Marks=0} | > Same object: False\\n",
+        "R 25 Main | newMarks=0; first=@1 Student{Name=\"Asha\",Marks=0}; second=@2 Student{Name=\"Asha\",Marks=0}"
+      ]
+    },
+    "reference-copy?newMarks=60": {
+      "output": "first.Marks = 60\nSame object: True\nSame object: False\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | newMarks=60",
+        "S 14 Main | newMarks=60; first=@1 Student{Name=null,Marks=0}",
+        "S 15 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 16 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}",
+        "S 17 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1",
+        "S 18 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1",
+        "S 19 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1 | > first.Marks = 60\\n",
+        "S 20 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1 | > Same object: True\\n",
+        "S 21 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@2 Student{Name=null,Marks=0}",
+        "S 22 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 23 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@2 Student{Name=\"Asha\",Marks=60}",
+        "S 24 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@2 Student{Name=\"Asha\",Marks=60} | > Same object: False\\n",
+        "R 25 Main | newMarks=60; first=@1 Student{Name=\"Asha\",Marks=60}; second=@2 Student{Name=\"Asha\",Marks=60}"
+      ]
+    },
+    "reference-copy?newMarks=100": {
+      "output": "first.Marks = 100\nSame object: True\nSame object: False\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | newMarks=100",
+        "S 14 Main | newMarks=100; first=@1 Student{Name=null,Marks=0}",
+        "S 15 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 16 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=60}",
+        "S 17 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=60}; second=@1",
+        "S 18 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@1",
+        "S 19 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@1 | > first.Marks = 100\\n",
+        "S 20 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@1 | > Same object: True\\n",
+        "S 21 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@2 Student{Name=null,Marks=0}",
+        "S 22 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 23 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@2 Student{Name=\"Asha\",Marks=100}",
+        "S 24 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@2 Student{Name=\"Asha\",Marks=100} | > Same object: False\\n",
+        "R 25 Main | newMarks=100; first=@1 Student{Name=\"Asha\",Marks=100}; second=@2 Student{Name=\"Asha\",Marks=100}"
+      ]
+    },
+    "mutate-reassign?bonus=5": {
+      "output": "Inside: Nobody\nAsha: 65\n",
+      "records": [
+        "E 19 Main | ",
+        "S 21 Main | bonus=5",
+        "S 22 Main | bonus=5; asha=@1 Student{Name=null,Marks=0}",
+        "S 23 Main | bonus=5; asha=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 24 Main | bonus=5; asha=@1 Student{Name=\"Asha\",Marks=60}",
+        "E 11 Update | s=@1 Student{Name=\"Asha\",Marks=60}; extra=5",
+        "S 13 Update | s=@1 Student{Name=\"Asha\",Marks=65}; extra=5",
+        "S 14 Update | s=@1 Student{Name=null,Marks=0}; extra=5",
+        "S 15 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=5",
+        "S 16 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=5 | > Inside: Nobody\\n",
+        "R 17 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=5",
+        "S 25 Main | bonus=5; asha=@1 Student{Name=\"Asha\",Marks=65}",
+        "S 26 Main | bonus=5; asha=@1 Student{Name=\"Asha\",Marks=65} | > Asha: 65\\n",
+        "R 27 Main | bonus=5; asha=@1 Student{Name=\"Asha\",Marks=65}"
+      ]
+    },
+    "mutate-reassign?bonus=0": {
+      "output": "Inside: Nobody\nAsha: 60\n",
+      "records": [
+        "E 19 Main | ",
+        "S 21 Main | bonus=0",
+        "S 22 Main | bonus=0; asha=@1 Student{Name=null,Marks=0}",
+        "S 23 Main | bonus=0; asha=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 24 Main | bonus=0; asha=@1 Student{Name=\"Asha\",Marks=60}",
+        "E 11 Update | s=@1 Student{Name=\"Asha\",Marks=60}; extra=0",
+        "S 13 Update | s=@1 Student{Name=\"Asha\",Marks=60}; extra=0",
+        "S 14 Update | s=@1 Student{Name=null,Marks=0}; extra=0",
+        "S 15 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=0",
+        "S 16 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=0 | > Inside: Nobody\\n",
+        "R 17 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=0",
+        "S 25 Main | bonus=0; asha=@1 Student{Name=\"Asha\",Marks=60}",
+        "S 26 Main | bonus=0; asha=@1 Student{Name=\"Asha\",Marks=60} | > Asha: 60\\n",
+        "R 27 Main | bonus=0; asha=@1 Student{Name=\"Asha\",Marks=60}"
+      ]
+    },
+    "mutate-reassign?bonus=10": {
+      "output": "Inside: Nobody\nAsha: 70\n",
+      "records": [
+        "E 19 Main | ",
+        "S 21 Main | bonus=10",
+        "S 22 Main | bonus=10; asha=@1 Student{Name=null,Marks=0}",
+        "S 23 Main | bonus=10; asha=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 24 Main | bonus=10; asha=@1 Student{Name=\"Asha\",Marks=60}",
+        "E 11 Update | s=@1 Student{Name=\"Asha\",Marks=60}; extra=10",
+        "S 13 Update | s=@1 Student{Name=\"Asha\",Marks=70}; extra=10",
+        "S 14 Update | s=@1 Student{Name=null,Marks=0}; extra=10",
+        "S 15 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=10",
+        "S 16 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=10 | > Inside: Nobody\\n",
+        "R 17 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=10",
+        "S 25 Main | bonus=10; asha=@1 Student{Name=\"Asha\",Marks=70}",
+        "S 26 Main | bonus=10; asha=@1 Student{Name=\"Asha\",Marks=70} | > Asha: 70\\n",
+        "R 27 Main | bonus=10; asha=@1 Student{Name=\"Asha\",Marks=70}"
+      ]
+    },
+    "mutate-reassign?bonus=20": {
+      "output": "Inside: Nobody\nAsha: 80\n",
+      "records": [
+        "E 19 Main | ",
+        "S 21 Main | bonus=20",
+        "S 22 Main | bonus=20; asha=@1 Student{Name=null,Marks=0}",
+        "S 23 Main | bonus=20; asha=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 24 Main | bonus=20; asha=@1 Student{Name=\"Asha\",Marks=60}",
+        "E 11 Update | s=@1 Student{Name=\"Asha\",Marks=60}; extra=20",
+        "S 13 Update | s=@1 Student{Name=\"Asha\",Marks=80}; extra=20",
+        "S 14 Update | s=@1 Student{Name=null,Marks=0}; extra=20",
+        "S 15 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=20",
+        "S 16 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=20 | > Inside: Nobody\\n",
+        "R 17 Update | s=@1 Student{Name=\"Nobody\",Marks=0}; extra=20",
+        "S 25 Main | bonus=20; asha=@1 Student{Name=\"Asha\",Marks=80}",
+        "S 26 Main | bonus=20; asha=@1 Student{Name=\"Asha\",Marks=80} | > Asha: 80\\n",
+        "R 27 Main | bonus=20; asha=@1 Student{Name=\"Asha\",Marks=80}"
+      ]
+    },
+    "const-readonly?booked=12": {
+      "output": "403: 48 seats left\nAfter one more booking: 47\nNow: 402\n",
+      "records": [
+        "E 16 Main | ",
+        "S 18 Main | MaxSeats=60",
+        "S 19 Main | MaxSeats=60; booked=12",
+        "S 20 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"403\",Seats=0}",
+        "S 21 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"403\",Seats=48}",
+        "S 22 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"403\",Seats=48} | > 403: 48 seats left\\n",
+        "S 23 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"403\",Seats=47}",
+        "S 24 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"403\",Seats=47} | > After one more booking: 47\\n",
+        "S 25 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"402\",Seats=0}",
+        "S 26 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"402\",Seats=0} | > Now: 402\\n",
+        "R 27 Main | MaxSeats=60; booked=12; course=@1 Course{Code=\"402\",Seats=0}"
+      ]
+    },
+    "const-readonly?booked=0": {
+      "output": "403: 60 seats left\nAfter one more booking: 59\nNow: 402\n",
+      "records": [
+        "E 16 Main | ",
+        "S 18 Main | MaxSeats=60",
+        "S 19 Main | MaxSeats=60; booked=0",
+        "S 20 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"403\",Seats=0}",
+        "S 21 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"403\",Seats=60}",
+        "S 22 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"403\",Seats=60} | > 403: 60 seats left\\n",
+        "S 23 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"403\",Seats=59}",
+        "S 24 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"403\",Seats=59} | > After one more booking: 59\\n",
+        "S 25 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"402\",Seats=0}",
+        "S 26 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"402\",Seats=0} | > Now: 402\\n",
+        "R 27 Main | MaxSeats=60; booked=0; course=@1 Course{Code=\"402\",Seats=0}"
+      ]
+    },
+    "const-readonly?booked=30": {
+      "output": "403: 30 seats left\nAfter one more booking: 29\nNow: 402\n",
+      "records": [
+        "E 16 Main | ",
+        "S 18 Main | MaxSeats=60",
+        "S 19 Main | MaxSeats=60; booked=30",
+        "S 20 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"403\",Seats=0}",
+        "S 21 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"403\",Seats=30}",
+        "S 22 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"403\",Seats=30} | > 403: 30 seats left\\n",
+        "S 23 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"403\",Seats=29}",
+        "S 24 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"403\",Seats=29} | > After one more booking: 29\\n",
+        "S 25 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"402\",Seats=0}",
+        "S 26 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"402\",Seats=0} | > Now: 402\\n",
+        "R 27 Main | MaxSeats=60; booked=30; course=@1 Course{Code=\"402\",Seats=0}"
+      ]
+    },
+    "const-readonly?booked=59": {
+      "output": "403: 1 seats left\nAfter one more booking: 0\nNow: 402\n",
+      "records": [
+        "E 16 Main | ",
+        "S 18 Main | MaxSeats=60",
+        "S 19 Main | MaxSeats=60; booked=59",
+        "S 20 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"403\",Seats=0}",
+        "S 21 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"403\",Seats=1}",
+        "S 22 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"403\",Seats=1} | > 403: 1 seats left\\n",
+        "S 23 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"403\",Seats=0}",
+        "S 24 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"403\",Seats=0} | > After one more booking: 0\\n",
+        "S 25 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"402\",Seats=0}",
+        "S 26 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"402\",Seats=0} | > Now: 402\\n",
+        "R 27 Main | MaxSeats=60; booked=59; course=@1 Course{Code=\"402\",Seats=0}"
+      ]
+    },
+    "null-reference?create=0": {
+      "output": "student is null: True\nThere is no object to read from\nSafe name: unknown\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | create=0",
+        "S 14 Main | create=0; student=null",
+        "C 15 Main create == 1 = False | create=0; student=null",
+        "S 21 Main | create=0; student=null | > student is null: True\\n",
+        "K 26 Main NullReferenceException from line 24 | create=0; student=null",
+        "S 28 Main | create=0; student=null | > There is no object to read from\\n",
+        "S 30 Main | create=0; student=null; safe=\"unknown\"",
+        "S 31 Main | create=0; student=null; safe=\"unknown\" | > Safe name: unknown\\n",
+        "R 32 Main | create=0; student=null; safe=\"unknown\""
+      ]
+    },
+    "null-reference?create=1": {
+      "output": "student is null: False\nName: Asha\nSafe name: Asha\n",
+      "records": [
+        "E 11 Main | ",
+        "S 13 Main | create=1",
+        "S 14 Main | create=1; student=null",
+        "C 15 Main create == 1 = True | create=1; student=null",
+        "S 17 Main | create=1; student=@1 Student{Name=null,Marks=0}",
+        "S 18 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 19 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=60}",
+        "S 21 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=60} | > student is null: False\\n",
+        "S 24 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=60} | > Name: Asha\\n",
+        "S 30 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=60}; safe=\"Asha\"",
+        "S 31 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=60}; safe=\"Asha\" | > Safe name: Asha\\n",
+        "R 32 Main | create=1; student=@1 Student{Name=\"Asha\",Marks=60}; safe=\"Asha\""
+      ]
+    },
+    "method-lifetime?marks=72": {
+      "output": "Asha: 72\nkept is null: True\n",
+      "records": [
+        "E 21 Main | ",
+        "S 23 Main | marks=72",
+        "E 11 Create | marks=72",
+        "S 13 Create | marks=72; draft=@1 Student{Name=null,Marks=0}",
+        "S 14 Create | marks=72; draft=@1 Student{Name=\"Draft\",Marks=0}",
+        "S 15 Create | marks=72; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=null,Marks=0}",
+        "S 16 Create | marks=72; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 17 Create | marks=72; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=72}",
+        "R 18 Create | marks=72; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=72}; return=@2",
+        "S 24 Main | marks=72; kept=@1 Student{Name=\"Asha\",Marks=72}",
+        "S 25 Main | marks=72; kept=@1 Student{Name=\"Asha\",Marks=72} | > Asha: 72\\n",
+        "S 26 Main | marks=72; kept=null",
+        "S 27 Main | marks=72; kept=null | > kept is null: True\\n",
+        "R 28 Main | marks=72; kept=null"
+      ]
+    },
+    "method-lifetime?marks=0": {
+      "output": "Asha: 0\nkept is null: True\n",
+      "records": [
+        "E 21 Main | ",
+        "S 23 Main | marks=0",
+        "E 11 Create | marks=0",
+        "S 13 Create | marks=0; draft=@1 Student{Name=null,Marks=0}",
+        "S 14 Create | marks=0; draft=@1 Student{Name=\"Draft\",Marks=0}",
+        "S 15 Create | marks=0; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=null,Marks=0}",
+        "S 16 Create | marks=0; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 17 Create | marks=0; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=0}",
+        "R 18 Create | marks=0; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=0}; return=@2",
+        "S 24 Main | marks=0; kept=@1 Student{Name=\"Asha\",Marks=0}",
+        "S 25 Main | marks=0; kept=@1 Student{Name=\"Asha\",Marks=0} | > Asha: 0\\n",
+        "S 26 Main | marks=0; kept=null",
+        "S 27 Main | marks=0; kept=null | > kept is null: True\\n",
+        "R 28 Main | marks=0; kept=null"
+      ]
+    },
+    "method-lifetime?marks=40": {
+      "output": "Asha: 40\nkept is null: True\n",
+      "records": [
+        "E 21 Main | ",
+        "S 23 Main | marks=40",
+        "E 11 Create | marks=40",
+        "S 13 Create | marks=40; draft=@1 Student{Name=null,Marks=0}",
+        "S 14 Create | marks=40; draft=@1 Student{Name=\"Draft\",Marks=0}",
+        "S 15 Create | marks=40; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=null,Marks=0}",
+        "S 16 Create | marks=40; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 17 Create | marks=40; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=40}",
+        "R 18 Create | marks=40; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=40}; return=@2",
+        "S 24 Main | marks=40; kept=@1 Student{Name=\"Asha\",Marks=40}",
+        "S 25 Main | marks=40; kept=@1 Student{Name=\"Asha\",Marks=40} | > Asha: 40\\n",
+        "S 26 Main | marks=40; kept=null",
+        "S 27 Main | marks=40; kept=null | > kept is null: True\\n",
+        "R 28 Main | marks=40; kept=null"
+      ]
+    },
+    "method-lifetime?marks=100": {
+      "output": "Asha: 100\nkept is null: True\n",
+      "records": [
+        "E 21 Main | ",
+        "S 23 Main | marks=100",
+        "E 11 Create | marks=100",
+        "S 13 Create | marks=100; draft=@1 Student{Name=null,Marks=0}",
+        "S 14 Create | marks=100; draft=@1 Student{Name=\"Draft\",Marks=0}",
+        "S 15 Create | marks=100; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=null,Marks=0}",
+        "S 16 Create | marks=100; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=0}",
+        "S 17 Create | marks=100; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=100}",
+        "R 18 Create | marks=100; draft=@1 Student{Name=\"Draft\",Marks=0}; result=@2 Student{Name=\"Asha\",Marks=100}; return=@2",
+        "S 24 Main | marks=100; kept=@1 Student{Name=\"Asha\",Marks=100}",
+        "S 25 Main | marks=100; kept=@1 Student{Name=\"Asha\",Marks=100} | > Asha: 100\\n",
+        "S 26 Main | marks=100; kept=null",
+        "S 27 Main | marks=100; kept=null | > kept is null: True\\n",
+        "R 28 Main | marks=100; kept=null"
+      ]
+    }
+  }
+}

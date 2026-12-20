@@ -1,0 +1,48 @@
+id: p2-21
+number: P2.21
+title: GCD and LCM
+unit: 2
+topics:
+  - c403-u2-t07
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: >-
+  Read two positive whole numbers and display their greatest common divisor (GCD) and least common multiple (LCM), using
+  Euclid's method.
+objectives:
+  - Use a while loop that stops when the remainder is 0.
+  - Return a value from a method and use it in another method.
+  - Avoid overflow by dividing before multiplying.
+approach:
+  - 'Gcd: while b is not 0, replace (a, b) by (b, a % b).'
+  - The GCD is the remaining value of a.
+  - 'Lcm: a / Gcd(a, b) * b.'
+explanation: >-
+  Euclid's method uses the fact that the GCD does not change when the larger number is replaced by the remainder. For 48
+  and 36 the pairs are (48, 36), (36, 12), (12, 0), so the GCD is 12. In Lcm the division is done first to keep the
+  intermediate value small, and long is used because an LCM can be larger than both numbers.
+commonMistakes:
+  - Writing a = b; b = a % b; The second statement then uses the new a.
+  - Calculating a * b / gcd with int, which can overflow.
+variations:
+  - Use Gcd to reduce a fraction to its lowest terms.
+  - Calculate the GCD of all elements of an array.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      48
+      36
+    expectedOutputFile: expected-output.txt
+  - input: |
+      17
+      5
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      0
+      5
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

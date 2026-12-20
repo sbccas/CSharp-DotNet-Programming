@@ -1,0 +1,6 @@
+  inside AddBonusByValue: 65
+after AddBonusByValue:    60
+  inside AddBonusByRef:   65
+after AddBonusByRef:      65
+Lowest 12, highest 91
+Area 50

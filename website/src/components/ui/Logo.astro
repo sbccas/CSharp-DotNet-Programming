@@ -1,0 +1,16 @@
+---
+/* Project mark (original artwork, not an institutional logo). */
+const { class: className = '' } = Astro.props;
+---
+
+<svg viewBox="0 0 64 64" class={className} aria-hidden="true">
+  <defs>
+    <linearGradient id="lab-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d3ef0"></stop>
+      <stop offset="1" stop-color="#3949ab"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#lab-mark)"></rect>
+  <path d="M38 22a14 14 0 1 0 0 20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"></path>
+  <path d="M45 26v12M51 26v12M42 29h12M42 35h12" stroke="#5ee7df" stroke-width="3" stroke-linecap="round"></path>
+</svg>

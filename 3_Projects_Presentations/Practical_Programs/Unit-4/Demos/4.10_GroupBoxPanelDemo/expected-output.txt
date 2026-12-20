@@ -1,0 +1,6 @@
+Start: Course: BCA, shift: Morning
+After two choices: Course: B.Sc. (I.T.), shift: Noon
+BCA still checked: False
+Morning still checked: False
+Shift group off: Course: B.Sc. (I.T.), shift: not chosen
+Noon button enabled: False

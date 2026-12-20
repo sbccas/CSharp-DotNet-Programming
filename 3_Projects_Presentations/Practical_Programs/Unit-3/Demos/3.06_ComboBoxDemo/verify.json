@@ -1,0 +1,7 @@
+{
+  "suite": true,
+  "windowsForms": true,
+  "buildOnly": "App/ComboBoxDemo.csproj",
+  "project": "Harness/Harness.csproj",
+  "picture": "2_Lecture_Notes/Unit-3/images/3-06-form.png"
+}

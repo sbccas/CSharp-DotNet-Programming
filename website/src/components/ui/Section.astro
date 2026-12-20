@@ -1,0 +1,14 @@
+---
+const { title, eyebrow, id, intro } = Astro.props as { title: string; eyebrow?: string; id?: string; intro?: string };
+---
+
+<section id={id} class="container-wide py-14" aria-labelledby={id ? `${id}-title` : undefined}>
+  {eyebrow && <p class="text-sm font-semibold tracking-wider text-accent uppercase">{eyebrow}</p>}
+  <h2 id={id ? `${id}-title` : undefined} class="mt-1 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+    {title}
+  </h2>
+  {intro && <p class="mt-3 max-w-3xl text-muted">{intro}</p>}
+  <div class="mt-8">
+    <slot />
+  </div>
+</section>

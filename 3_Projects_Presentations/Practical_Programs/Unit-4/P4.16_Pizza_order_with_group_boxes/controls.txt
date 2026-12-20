@@ -1,0 +1,13 @@
+(form)	Form	Pizza order	
+grpSize	GroupBox	Size	(form)
+radSmall	RadioButton	Small	grpSize
+radMedium	RadioButton	Medium	grpSize
+radLarge	RadioButton	Large	grpSize
+grpBase	GroupBox	Base	(form)
+radThin	RadioButton	Thin	grpBase
+radCheese	RadioButton	Cheese	grpBase
+grpToppings	GroupBox	Toppings	(form)
+chkCorn	CheckBox	Corn	grpToppings
+chkOnion	CheckBox	Onion	grpToppings
+chkPaneer	CheckBox	Paneer	grpToppings
+lblPrice	Label	Price: Rs 120	(form)

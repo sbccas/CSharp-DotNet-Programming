@@ -1,0 +1,35 @@
+id: p5-28
+number: P5.28
+unit: 5
+projectType: winforms
+title: "Access phone book with OLE DB"
+topics: [c403-u5-t08]
+difficulty: advanced
+problem: "Keep a small phone book in a Microsoft Access file using the OLE DB data provider."
+objectives:
+  - "Connect to an Access database with the ACE provider."
+  - "Use positional parameters for insert, update and delete."
+requirements:
+  - "The Access Database Engine with the same bitness as the program is installed."
+  - "The database file is created on first use; all names and numbers are invented."
+approach:
+  - "Open or create the file, then run parameterised statements."
+  - "Refresh the grid on the same connection after each change."
+explanation: "OLE DB matches parameters by position, so the order of the values must follow the question marks. Using the same connection to read shows the change at once."
+commonMistakes:
+  - "Giving parameters in the wrong order."
+  - "A bitness mismatch between program and driver."
+variations:
+  - "Search by part of a name."
+  - "Add an email column."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/AccessPhoneBook.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

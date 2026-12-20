@@ -1,0 +1,18 @@
+---
+/**
+ * Development-only pages. They exist only in the local review build
+ * (npm run build:review); the production build generates no /dev/ pages.
+ */
+import { REVIEW_MODE } from '../../config/build-mode.mjs';
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import * as Sample from '../../dev-samples/lesson-framework-sample.mdx';
+
+export function getStaticPaths() {
+  return REVIEW_MODE ? [{ params: { sample: 'lesson-framework-sample' } }] : [];
+}
+const fm = Sample.frontmatter as { title: string; description: string; status: 'draft'; devSample: true; readingMinutes: number };
+---
+
+<LessonLayout frontmatter={fm} headings={Sample.getHeadings()}>
+  <Sample.default />
+</LessonLayout>

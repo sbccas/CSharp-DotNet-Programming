@@ -1,0 +1,4 @@
+(form)	Form	File tabs	
+tabs	TabControl		(form)
+btnOpen	Button	Open files...	(form)
+lblStatus	Label	No files open.	(form)

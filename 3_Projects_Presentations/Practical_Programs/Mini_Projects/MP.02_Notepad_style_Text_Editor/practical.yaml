@@ -1,0 +1,52 @@
+id: mp-02
+number: MP.02
+title: "Notepad style Text Editor"
+unit: 4
+topics:
+  - c403-u4-t01
+  - c403-u4-t02
+  - c403-u4-t03
+  - c403-u4-t04
+  - c403-u4-t06
+  - c403-u4-t07
+  - c403-u4-t08
+difficulty: advanced
+projectType: winforms
+problem: "Build a small text editor with New, Open, Save, Save As, Cut, Copy, Paste, Font and Colour commands on a menu and a tool strip, a status strip and protection for unsaved changes."
+objectives:
+  - "Organise commands on MenuStrip and ToolStrip that share the same methods."
+  - "Track unsaved changes and ask before discarding them."
+  - "Handle file errors without losing the text."
+requirements:
+  - "New, Open and closing the window ask what to do with unsaved changes: Save, discard or cancel."
+  - "Save writes to the current file; a new document asks for a name."
+  - "A failed save keeps the text and the unsaved mark."
+  - "The title shows the file name and a star for unsaved changes."
+  - "The status strip shows characters, lines and the last action."
+  - "Files larger than 1 MB are refused."
+approach:
+  - "Architecture: every command is one method on MainForm that both the menu item and the tool button call; the fields path and modified hold the document state. Form design: menu and tool strip at the top, a multi-line box filling the window and a status strip."
+  - "Menu and tool items, Click: Call the shared command method."
+  - "txtText, TextChanged: Mark the document as modified and count characters and lines."
+  - "Form, FormClosing: Cancel closing when the user chooses Cancel."
+explanation: "All document state is in two fields, the path and the modified flag, and every command that would lose text goes through ConfirmDiscard. Save returns false when it did not happen, so a cancelled or failed save also cancels the action that asked for it. The check uses temporary files and calls the reading and writing methods directly; the file dialogs themselves are not operated. Its copy and paste steps use the Windows clipboard and replace what it held."
+commonMistakes:
+  - "Marking the document as saved before the write succeeds."
+  - "Writing the menu and the tool strip commands twice."
+  - "Ignoring the Cancel answer when the window is closed."
+variations:
+  - "Add Undo and Select All."
+  - "Add Find with a small dialog."
+  - "Show the line and column of the cursor."
+  - "Remember the last five files in a Recent menu."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/NotepadStyleTextEditor.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

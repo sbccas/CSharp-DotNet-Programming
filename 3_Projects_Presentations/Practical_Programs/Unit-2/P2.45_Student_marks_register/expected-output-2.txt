@@ -1,0 +1,5 @@
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 3
+The register is empty.
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 4

@@ -1,0 +1,7 @@
+(form)	Form	Command object demo	
+txtCity	TextBox	Surat	(form)
+btnScalar	Button	Count	(form)
+btnReader	Button	List	(form)
+btnNonQuery	Button	Add bonus	(form)
+lstRows	ListBox		(form)
+lblResult	Label	Ready	(form)

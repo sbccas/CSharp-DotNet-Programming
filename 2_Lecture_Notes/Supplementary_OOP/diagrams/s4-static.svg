@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-labelledby="s4-static-title s4-static-desc">
+<title id="s4-static-title">Instance fields and a shared static field</title>
+<desc id="s4-static-desc">Two Student objects each have their own RollNumber and Name: 101 Asha and 102 Ravi. The static members nextRoll with value 103 and Count with value 2 exist once, in the class, and both objects use them.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="s4-static-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="290" fill="var(--surface,#ffffff)"/>
+<rect class="dg-accent" x="220" y="24" width="320" height="92" rx="10"/>
+<text class="dg-t dg-b" x="380" y="57.5" text-anchor="middle">class Student (static members)</text>
+<text class="dg-t dg-s dg-m" x="380" y="75.5" text-anchor="middle">_nextRoll = 103</text>
+<text class="dg-t dg-s dg-m" x="380" y="93.5" text-anchor="middle">Count = 2</text>
+<rect class="dg-secondary" x="60" y="180" width="240" height="84" rx="10"/>
+<text class="dg-t dg-b" x="180" y="209.5" text-anchor="middle">object asha</text>
+<text class="dg-t dg-s dg-m" x="180" y="227.5" text-anchor="middle">RollNumber = 101</text>
+<text class="dg-t dg-s dg-m" x="180" y="245.5" text-anchor="middle">Name = "Asha"</text>
+<rect class="dg-secondary" x="460" y="180" width="240" height="84" rx="10"/>
+<text class="dg-t dg-b" x="580" y="209.5" text-anchor="middle">object ravi</text>
+<text class="dg-t dg-s dg-m" x="580" y="227.5" text-anchor="middle">RollNumber = 102</text>
+<text class="dg-t dg-s dg-m" x="580" y="245.5" text-anchor="middle">Name = "Ravi"</text>
+<path class="dg-line" d="M200 178 L290 120" marker-end="url(#s4-static-arrow)"/>
+<path class="dg-line" d="M560 178 L470 120" marker-end="url(#s4-static-arrow)"/>
+<text class="dg-t dg-s" x="380" y="156" text-anchor="middle">one copy, shared by all objects</text>
+<text class="dg-t dg-s" x="380" y="226" text-anchor="middle">own copy in each</text>
+</svg>

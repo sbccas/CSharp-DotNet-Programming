@@ -1,0 +1,16 @@
+Commerce: 2 student(s)
+Computer Applications: 2 student(s)
+Information Technology: 2 student(s)
+First student: Asha Patel, marks 78.50, Unchanged
+Status: Loaded. HasChanges: False
+Commerce: 2 student(s)
+Computer Applications: 2 student(s)
+Information Technology: 2 student(s)
+First student: Asha Patel, marks 99.00, Modified
+Status: Changed only in memory. HasChanges: True
+In database: 78.50
+Commerce: 2 student(s)
+Computer Applications: 2 student(s)
+Information Technology: 2 student(s)
+First student: Asha Patel, marks 78.50, Unchanged
+Status: Changes undone. HasChanges: False

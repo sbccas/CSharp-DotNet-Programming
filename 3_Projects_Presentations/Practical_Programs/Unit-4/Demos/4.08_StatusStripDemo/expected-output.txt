@@ -1,0 +1,5 @@
+Start: Ready | 0 characters, 1 line
+After typing: Editing | 13 characters, 2 lines
+Progress: 13
+Long text: Over the 100 character limit | 120 characters, 1 line
+Progress: 100

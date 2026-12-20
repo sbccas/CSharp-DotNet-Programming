@@ -1,0 +1,6 @@
+Empty: Enter two numbers.
+mnuAdd: 21 + 4 = 25
+mnuSubtract: 21 - 4 = 17
+mnuMultiply: 21 * 4 = 84
+mnuDivide: 21 / 4 = 5.25
+Shortcut of Divide: D4, Control

@@ -1,0 +1,37 @@
+id: p5-02
+number: P5.02
+unit: 5
+projectType: winforms
+title: "Test connection availability"
+topics: [c403-u5-t03, c403-u5-t07]
+difficulty: intermediate
+problem: "Let the user test whether a SQL Server with a given name can be reached, without freezing the form."
+objectives:
+  - "Build a connection string safely with SqlConnectionStringBuilder."
+  - "Open a connection asynchronously and handle failure."
+requirements:
+  - "The button is disabled while the test runs."
+  - "An empty name is refused."
+approach:
+  - "Lay out a server name box, a Test button and a result label."
+  - "In the Click handler change only the server and timeout of the settings, then await OpenAsync."
+explanation: "OpenAsync lets the form keep responding while the server is searched. The finally block enables the button again whatever happens."
+commonMistakes:
+  - "Joining the typed server name into the connection string by hand."
+  - "Forgetting to enable the button again after an error."
+variations:
+  - "Show how long the test took."
+  - "Offer a list with LocalDB and SQL Server Express names."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TestConnection.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

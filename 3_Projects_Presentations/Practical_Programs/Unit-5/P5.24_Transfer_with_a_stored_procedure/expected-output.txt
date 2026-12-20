@@ -1,0 +1,4 @@
+200 to 2: Transfer completed. Balances: 300.00; 200.00
+900 to 2: The balance is too small. Balances: 300.00; 200.00
+0 to 2: The amount must be greater than zero. Balances: 300.00; 200.00
+10 to 7: The target account does not exist. Balances: 300.00; 200.00

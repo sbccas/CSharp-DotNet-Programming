@@ -1,0 +1,37 @@
+id: p5-14
+number: P5.14
+unit: 5
+projectType: winforms
+title: "Result list in a DataGridView"
+topics: [c403-u5-t10, c403-u5-t12]
+difficulty: intermediate
+problem: "Show every student with a Pass, Fail or Absent result and highlight failures."
+objectives:
+  - "Bind a grid and give columns readable names."
+  - "Add a computed column and format cells."
+requirements:
+  - "Missing marks are Absent, not Fail."
+  - "The pass rule shown is a practice rule, not an institutional one."
+approach:
+  - "Fill a DataTable when the form loads and add the computed column."
+  - "Colour failing results in CellFormatting."
+explanation: "Column aliases in the query become column headers. CellFormatting changes only how a value looks, not the value itself."
+commonMistakes:
+  - "Treating NULL as zero marks."
+  - "Colouring rows once and losing the colour after sorting."
+variations:
+  - "Add a distinction class."
+  - "Right-align the marks."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/GridFormatting.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

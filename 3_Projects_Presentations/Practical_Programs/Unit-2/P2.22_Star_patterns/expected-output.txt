@@ -1,0 +1,16 @@
+Rows (1 to 20): 4
+Triangle
+*
+**
+***
+****
+Inverted triangle
+****
+***
+**
+*
+Pyramid
+   *
+  ***
+ *****
+*******

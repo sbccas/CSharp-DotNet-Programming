@@ -1,0 +1,18 @@
+---
+/** Lab L06 scenario pages. Injected by astro.config.mjs only when content-sources.json makes L06 visible. */
+import ExecLabScenario from '../../../components/labs/exec/ExecLabScenario.astro';
+import L06Simulator from '../../../components/labs/exec/L06Simulator';
+import { L06_TEXT, LAB_ID } from '../../../labs/l06/meta';
+import { isLabBuilt } from '../../../lib/labs';
+
+export function getStaticPaths() {
+  if (!isLabBuilt(LAB_ID)) return [];
+  return L06_TEXT.map((s) => ({ params: { scenario: s.slug } }));
+}
+
+const { scenario } = Astro.params as { scenario: string };
+---
+
+<ExecLabScenario labId="L06" slug={scenario}>
+  <L06Simulator client:load slug={scenario} />
+</ExecLabScenario>

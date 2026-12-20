@@ -1,0 +1,66 @@
+---
+/** Study hub. Injected only where resources or the glossary are visible. */
+import { collectionApproved } from '../../lib/approval';
+import manifest from '../../../content-sources.json';
+import { collectionVisible, type Manifest } from '../../../scripts/lib/content-sources.mjs';
+import { REVIEW_MODE } from '../../config/build-mode.mjs';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { builtAssessments } from '../../lib/assessments';
+import { withBase } from '../../lib/base';
+import { getGlossary, getResources, GROUPS, type GroupId } from '../../lib/resources';
+
+const resources = await getResources();
+const book = collectionVisible(manifest as unknown as Manifest, 'ebook', REVIEW_MODE);
+const terms = (await getGlossary()).length;
+const groups = (Object.keys(GROUPS) as GroupId[]).filter((g) => resources.some((r) => r.group === g));
+const cards = [
+  ...groups.map((g) => ({
+    href: `resources/${g}/`,
+    title: GROUPS[g].title,
+    text: GROUPS[g].summary,
+    count: `${resources.filter((r) => r.group === g).length} documents`,
+  })),
+  ...(terms
+    ? [{ href: 'resources/glossary/', title: 'Glossary', text: 'Short definitions linked to lessons.', count: `${terms} terms` }]
+    : []),
+  ...(book ? [{ href: 'resources/ebook/', title: 'Course book', text: 'All lessons on one printable page.', count: '64 lessons' }] : []),
+  { href: 'resources/roadmap/', title: 'Learning roadmap', text: 'The order of study, from Unit 1 to final revision.', count: '9 stages' },
+  ...(builtAssessments().length
+    ? [
+        {
+          href: 'quiz/',
+          title: 'Quiz Centre',
+          text: 'Unit, mixed, weak-topic and timed practice.',
+          count: `${builtAssessments().length} units`,
+        },
+      ]
+    : []),
+];
+---
+
+<BaseLayout
+  title="Study"
+  description="Study resources for Course 403 C#.NET: cheat sheets, examination preparation, glossary, roadmap and teaching resources."
+  noindex={REVIEW_MODE}
+  breadcrumbs={[{ label: 'Study' }]}
+>
+  <div class="container-wide space-y-6 pt-6 pb-10" data-resource="hub">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Study</h1>
+    {REVIEW_MODE && !collectionApproved('resources') && (
+      <p class="max-w-[72ch] rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-draft-notice>
+        <strong>Draft for faculty review.</strong> None of these resources is approved course material.
+      </p>
+    )}
+    <ul class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+      {cards.map((c) => (
+        <li class="rounded-card border border-line bg-surface p-5">
+          <h2 class="text-lg font-semibold">
+            <a href={withBase(c.href)}>{c.title}</a>
+          </h2>
+          <p class="mt-1 text-sm text-muted">{c.text}</p>
+          <p class="mt-2 text-xs text-muted">{c.count}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</BaseLayout>

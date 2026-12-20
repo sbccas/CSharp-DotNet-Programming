@@ -1,0 +1,37 @@
+id: p4-01
+number: P4.01
+title: "Message box answers explorer"
+unit: 4
+topics:
+  - c403-u4-t06
+difficulty: beginner
+projectType: winforms
+problem: "Ask questions with different message box buttons and report which button the user pressed."
+objectives:
+  - "Choose MessageBoxButtons and MessageBoxIcon."
+  - "Act on the returned DialogResult."
+requirements:
+  - "One question uses Yes and No, another OK and Cancel."
+  - "The answer is written on the form."
+approach:
+  - "Lay out the form: two buttons above an answer label."
+  - "btnDelete, Click: Ask a Yes or No question with a warning icon."
+  - "btnSend, Click: Ask an OK or Cancel question."
+explanation: "MessageBox.Show does not return until the user has answered, and its return value names the button. The program must test that value; showing the box alone does nothing with the answer."
+commonMistakes:
+  - "Ignoring the returned value."
+  - "Using Yes and No for a message that only informs."
+variations:
+  - "Add an Abort, Retry, Ignore box."
+  - "Make No the default button."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MessageBoxAnswersExplorer.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

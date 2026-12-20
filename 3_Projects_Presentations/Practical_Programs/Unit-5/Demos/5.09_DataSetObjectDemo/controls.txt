@@ -1,0 +1,6 @@
+(form)	Form	DataSet demo	
+btnLoad	Button	Load	(form)
+btnChange	Button	Change in memory	(form)
+btnUndo	Button	Undo	(form)
+lstOutput	ListBox		(form)
+lblStatus	Label	Press Load.	(form)

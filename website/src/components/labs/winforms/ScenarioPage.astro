@@ -1,0 +1,110 @@
+---
+/**
+ * One scenario page of a Windows Forms lab (L08, L09). The simulator island is passed in the default slot by
+ * the route file, so each lab's page loads only that lab's demonstrations.
+ */
+import LabLayout from '../../../layouts/LabLayout.astro';
+import { withBase } from '../../../lib/base';
+import { labPath } from '../../../lib/labs';
+import { lessonLinksByTopic } from '../../../lib/lessons';
+import type { WinFormsText } from '../../../labs/winforms/completion';
+
+interface Props {
+  labId: string;
+  texts: WinFormsText[];
+  /** Only the teaching texts beside the simulator are needed here. */
+  scenarios: { slug: string; explore: string[]; mistakes: { title: string; text: string }[] }[];
+  slug: string;
+  /** What the browser model imitates, for the page description. */
+  kind?: string;
+}
+const { labId, texts, scenarios, slug, kind = 'model of the control' } = Astro.props;
+const i = texts.findIndex((t) => t.slug === slug);
+const t = texts[i];
+const s = scenarios.find((x) => x.slug === slug)!;
+const prev = texts[i - 1];
+const next = texts[i + 1];
+const links = await lessonLinksByTopic();
+const related = t.topics.map((c) => links.get(c)).filter((l) => l !== undefined);
+---
+
+<LabLayout
+  title={`Lab ${labId}: ${t.title}`}
+  description={`${t.summary} Lab ${labId} demonstration ${i + 1}: a browser ${kind}.`}
+  labId={labId}
+  module={slug}
+>
+  <div class="container-wide mt-6 pb-12" data-winforms-page={slug}>
+    <h1 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+      <span class="text-primary">{`${i + 1}. `}</span>
+      {t.title}
+    </h1>
+    <p class="mt-2 max-w-3xl text-muted">{t.summary}</p>
+
+    <div class="mt-4 grid gap-4 md:grid-cols-2">
+      <section aria-labelledby="sc-objectives" class="rounded-card border border-line bg-surface p-4" data-scenario-objectives>
+        <h2 id="sc-objectives" class="text-base font-semibold text-ink">
+          Learning objectives
+        </h2>
+        <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">
+          {t.objectives.map((o) => (
+            <li>{o}</li>
+          ))}
+        </ul>
+      </section>
+      <section aria-labelledby="sc-explore" class="rounded-card border border-line bg-surface p-4" data-scenario-explore>
+        <h2 id="sc-explore" class="text-base font-semibold text-ink">
+          Try this
+        </h2>
+        <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">
+          {s.explore.map((o) => (
+            <li>{o}</li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <div class="mt-6" data-lab-island={slug}>
+      <slot />
+    </div>
+    <noscript>
+      <p class="mt-4 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm">This interactive demonstration needs JavaScript.</p>
+    </noscript>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <section aria-labelledby="sc-mistakes" data-common-mistakes>
+        <h2 id="sc-mistakes" class="text-lg font-semibold text-ink">
+          Common mistakes
+        </h2>
+        <dl class="mt-2 space-y-2 text-sm">
+          {s.mistakes.map((m) => (
+            <div>
+              <dt class="font-semibold text-ink">{m.title}</dt>
+              <dd class="text-muted">{m.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+      {related.length > 0 && (
+        <section aria-labelledby="sc-related" data-related-lessons>
+          <h2 id="sc-related" class="text-lg font-semibold text-ink">
+            Related lesson
+          </h2>
+          <ul class="mt-2 space-y-1 text-sm">
+            {related.map((l) => (
+              <li>
+                <a href={withBase(l!.href)}>
+                  {l!.code} {l!.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+    <nav class="mt-10 flex flex-wrap justify-between gap-3 border-t border-line pt-4 text-sm" aria-label={`Lab ${labId} previous and next`}>
+      {prev ? <a href={withBase(labPath(labId, prev.slug))}>← {prev.title}</a> : <a href={withBase(labPath(labId))}>← Lab overview</a>}
+      {next ? <a href={withBase(labPath(labId, next.slug))}>{next.title} →</a> : <a href={withBase(labPath(labId))}>Lab overview →</a>}
+    </nav>
+  </div>
+</LabLayout>

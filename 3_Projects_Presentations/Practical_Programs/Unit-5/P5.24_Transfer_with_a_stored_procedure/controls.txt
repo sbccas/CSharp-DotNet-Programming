@@ -1,0 +1,6 @@
+(form)	Form	Stored procedure transfer	
+nudFrom	NumericUpDown	1	(form)
+nudTo	NumericUpDown	2	(form)
+txtAmount	TextBox		(form)
+btnTransfer	Button	Transfer	(form)
+lblStatus	Label		(form)

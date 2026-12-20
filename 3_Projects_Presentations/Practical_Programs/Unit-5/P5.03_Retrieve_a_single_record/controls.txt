@@ -1,0 +1,5 @@
+(form)	Form	Retrieve a single record	
+lblRoll	Label	Roll no:	(form)
+txtRoll	TextBox		(form)
+btnShow	Button	Show	(form)
+lblRecord	Label	Enter a roll number.	(form)

@@ -1,0 +1,32 @@
+---
+import { withBase } from '../../lib/base';
+export interface Crumb {
+  label: string;
+  href?: string;
+}
+const { items } = Astro.props as { items: Crumb[] };
+---
+
+<nav aria-label="Breadcrumb" class="text-sm text-muted">
+  <ol class="flex flex-wrap items-center gap-1.5">
+    <li>
+      <a href={withBase()} class="text-muted hover:text-primary">
+        Home
+      </a>
+    </li>
+    {items.map((c, i) => (
+      <li class="flex items-center gap-1.5">
+        <span aria-hidden="true">/</span>
+        {c.href && i < items.length - 1 ? (
+          <a href={withBase(c.href)} class="text-muted hover:text-primary">
+            {c.label}
+          </a>
+        ) : (
+          <span aria-current="page" class="text-ink">
+            {c.label}
+          </span>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>

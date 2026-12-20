@@ -1,0 +1,39 @@
+id: p3-30
+number: P3.30
+title: "Stationery bill with NumericUpDown"
+unit: 3
+topics:
+  - c403-u3-t04
+  - c403-u3-t14
+difficulty: intermediate
+projectType: winforms
+problem: "Add quantities of stationery items to a bill and show each line and the grand total."
+objectives:
+  - "Use NumericUpDown for bounded numbers."
+  - "Build a bill in a ListView."
+requirements:
+  - "Quantity is from 1 to 20."
+  - "Money is calculated with decimal."
+  - "New bill empties the list."
+approach:
+  - "Lay out the form: an item drop-down, a quantity spinner, Add and New bill buttons, a three column list and a total label."
+  - "btnAdd, Click: Add a line and update the total."
+  - "btnNew, Click: Start a new bill."
+explanation: "NumericUpDown keeps the value inside Minimum and Maximum, so no parsing is needed. decimal avoids the small rounding errors that double can show with money."
+commonMistakes:
+  - "Using double for prices."
+  - "Forgetting to reset the total when the list is cleared."
+variations:
+  - "Remove a selected line and subtract its amount."
+  - "Add tax as a separate line."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/StationeryBillWithNumericUpDown.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

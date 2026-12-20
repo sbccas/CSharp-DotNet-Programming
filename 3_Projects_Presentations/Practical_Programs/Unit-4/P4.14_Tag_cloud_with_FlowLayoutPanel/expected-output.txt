@@ -1,0 +1,4 @@
+Count: 3 words
+Words: forms, menus, dialogs
+After removing: forms, dialogs
+Count: 2 words

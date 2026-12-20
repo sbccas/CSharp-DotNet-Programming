@@ -1,0 +1,4 @@
+After Cancel: No files open.
+Status: 2 open, 0 skipped.
+Status: 2 open, 1 skipped.
+Tabs: a.txt=alpha, b.txt=beta

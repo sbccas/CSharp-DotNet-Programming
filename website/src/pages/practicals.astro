@@ -1,0 +1,158 @@
+---
+import { collectionApproved } from '../lib/approval';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/base';
+import { CAPSTONE_PATH, capstoneDocs } from '../lib/capstone';
+import { lessonLinksByTopic } from '../lib/lessons';
+import { DIFFICULTY_LABEL, getPracticals, isMiniProject, practicalPath } from '../lib/practicals';
+import { units } from '../lib/syllabus';
+
+const all = await getPracticals();
+const capstone = (await capstoneDocs()).length > 0;
+const practicals = all.filter((p) => !isMiniProject(p));
+const minis = all.filter(isMiniProject);
+const drafted = [...new Set(practicals.map((p) => p.data.unit))].sort();
+const draftedText = drafted.length > 1 ? `Units ${drafted.slice(0, -1).join(', ')} and ${drafted.at(-1)}` : `Unit ${drafted[0]}`;
+const links = await lessonLinksByTopic();
+// Grouped by the first (main) topic of each program, in syllabus order.
+const groups = units
+  .flatMap((u) => u.topics)
+  .map((topic) => ({ topic, list: practicals.filter((p) => p.data.topics[0] === topic.id) }))
+  .filter((g) => g.list.length > 0);
+const kinds = [
+  {
+    title: 'Console programs',
+    units: 'Units 1 and 2',
+    body: 'Small programs that exercise data types, arrays, collections, functions and control flow with the .NET SDK.',
+  },
+  {
+    title: 'Windows Forms applications',
+    units: 'Units 3 and 4',
+    body: 'Forms built in the Visual Studio designer using standard controls, dialog boxes, containers and menus.',
+  },
+  {
+    title: 'Database applications',
+    units: 'Unit 5',
+    body: 'ADO.NET programs that connect to a sample database and perform insert, update, delete and select operations.',
+  },
+];
+---
+
+<BaseLayout
+  title="Practical programs"
+  description="How practical programs for C#.NET Course 403 will be organised by unit, and what you need to run them."
+  breadcrumbs={[{ label: 'Practicals', href: 'practicals/' }]}
+>
+  <div class="container-wide pt-6">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Practical programs</h1>
+    <p class="mt-3 max-w-3xl text-lg text-muted">
+      {practicals.length
+        ? `Practicals turn each unit into working software. This build contains ${practicals.length} solved practice programs for ${draftedText}, each with the approach, the source code, a real sample run and variations to try.`
+        : 'Practicals turn each unit into working software. The official practical list is awaiting faculty confirmation, so no programs are published yet. This page explains how they will be organised.'}
+    </p>
+    {practicals.length > 0 && (
+      <p class="mt-4 max-w-3xl rounded-card border border-line bg-surface-2 p-3 text-sm text-ink" role="note" data-practicals-notice>
+        {!collectionApproved('practicals') && <strong>Draft practice collection for faculty review. </strong>}These programs were written
+        for this course site. They are not an official or university-approved practical list; the official list is still awaiting faculty
+        confirmation.
+      </p>
+    )}
+  </div>
+  {groups.length > 0 && (
+    <div class="container-wide mt-8 space-y-8" data-practicals-list>
+      {groups.map(({ topic, list }) => (
+        <section aria-labelledby={`group-${topic.id}`}>
+          <h2 id={`group-${topic.id}`} class="text-xl font-bold text-ink">
+            {links.has(topic.id) ? (
+              <a href={withBase(links.get(topic.id)!.href)}>
+                {topic.code} {topic.officialTitle}
+              </a>
+            ) : (
+              `${topic.code} ${topic.officialTitle}`
+            )}
+          </h2>
+          <ul class="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
+            {list.map((p) => (
+              <li class="rounded-card border border-line bg-surface p-4">
+                <p class="font-semibold text-ink">
+                  <span class="font-mono text-primary">{p.data.number}</span> <a href={withBase(practicalPath(p))}>{p.data.title}</a>
+                </p>
+                <p class="mt-1 text-xs text-muted">
+                  {DIFFICULTY_LABEL[p.data.difficulty]} · {p.data.projectType === 'winforms' ? 'Windows Forms' : 'Console'}
+                </p>
+                <p class="mt-1.5 text-sm text-muted">{p.data.problem}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  )}
+  {minis.length > 0 && (
+    <section class="container-wide mt-10" aria-labelledby="mini-title" data-practicals-list>
+      <h2 id="mini-title" class="text-xl font-bold text-ink">
+        Mini projects
+      </h2>
+      <p class="mt-2 max-w-3xl text-sm text-muted">
+        Larger {collectionApproved('practicals') ? '' : 'draft '}programs that combine several topics. None of them uses a database.
+      </p>
+      <ul class="mt-3 grid grid-cols-1 gap-3 md:grid-cols-3">
+        {minis.map((p) => (
+          <li class="rounded-card border border-line bg-surface p-4">
+            <p class="font-semibold text-ink">
+              <span class="font-mono text-primary">{p.data.number}</span> <a href={withBase(practicalPath(p))}>{p.data.title}</a>
+            </p>
+            <p class="mt-1.5 text-sm text-muted">{p.data.problem}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+  {capstone && (
+    <section class="container-wide mt-10" aria-labelledby="capstone-title" data-capstone-link>
+      <h2 id="capstone-title" class="text-xl font-bold text-ink">
+        Capstone project
+      </h2>
+      <p class="mt-2 max-w-3xl text-sm text-muted">
+        <a href={withBase(CAPSTONE_PATH)}>Student Management System</a>: a {collectionApproved('projects') ? '' : 'draft '}database
+        application that brings the five units together.
+      </p>
+    </section>
+  )}
+  <div class="container-wide mt-10">
+    <h2 class="text-xl font-bold text-ink">Kinds of programs in this course</h2>
+  </div>
+  <div class="container-wide mt-4 grid gap-4 md:grid-cols-3">
+    {kinds.map((k) => (
+      <article class="rounded-card border border-line bg-surface p-5">
+        <p class="text-xs font-semibold tracking-wider text-accent uppercase">{k.units}</p>
+        <h3 class="mt-1 text-lg font-semibold text-ink">{k.title}</h3>
+        <p class="mt-1.5 text-sm text-muted">{k.body}</p>
+        <p class="mt-3 text-xs text-muted">
+          {drafted.some((u) => k.units.includes(String(u))) ? 'Drafts available in this build' : 'Not yet published'}
+        </p>
+      </article>
+    ))}
+  </div>
+  <section class="container-wide prose-lab mt-12" aria-labelledby="env-title">
+    <h2 id="env-title">What you will need</h2>
+    <ul>
+      <li>The .NET 10 SDK (the current long-term support release) for console programs. The final lab setup is still being confirmed.</li>
+      <li>
+        Visual Studio with the .NET desktop development workload for Windows Forms. The exact version used in the college lab is still being
+        confirmed.
+      </li>
+      <li>SQL Server Express or LocalDB for Unit 5. Sample databases will be provided as SQL scripts.</li>
+    </ul>
+    <h2>By unit</h2>
+    <ul>
+      {units.map((u) => (
+        <li>
+          <a href={withBase(`unit-${u.number}/`)}>
+            Unit {u.number}: {u.officialTitle}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

@@ -1,0 +1,39 @@
+id: p4-04
+number: P4.04
+title: "Text file copier"
+unit: 4
+topics:
+  - c403-u4-t01
+  - c403-u4-t02
+difficulty: intermediate
+projectType: winforms
+problem: "Choose a source file and a destination with two dialogs and copy the text in capital letters."
+objectives:
+  - "Use two file dialogs in one workflow."
+  - "Enable the next step only when the earlier one is complete."
+requirements:
+  - "Convert is disabled until a source is chosen."
+  - "The source file is never changed."
+  - "Source and destination cannot be the same."
+approach:
+  - "Lay out the form: Choose source and Convert buttons with two labels."
+  - "btnSource, Click: Pick the source file."
+  - "btnConvert, Click: Pick the destination and write the converted text."
+explanation: "Comparing full paths stops the program from overwriting the file it is reading. The convert button stays disabled until there is something to convert."
+commonMistakes:
+  - "Writing over the source file."
+  - "Enabling every button from the start and testing for an empty path later."
+variations:
+  - "Offer lower case too."
+  - "Show a preview before saving."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TextFileCopier.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

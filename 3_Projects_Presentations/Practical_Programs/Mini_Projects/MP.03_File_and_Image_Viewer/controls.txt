@@ -1,0 +1,15 @@
+(form)	Form	File and image viewer	
+split	SplitContainer		(form)
+lvwFiles	ListView		
+txtPreview	TextBox		
+picPreview	PictureBox		
+lblInfo	Label	Open a folder or create the samples.	
+tools	ToolStrip		(form)
+tsbOpenFolder	ToolStripButton	Open folder	tools
+tsbSamples	ToolStripButton	Samples	tools
+menu	MenuStrip		(form)
+mnuOpenFolder	ToolStripMenuItem	Open folder...	menu
+mnuSamples	ToolStripMenuItem	Create samples	menu
+mnuExit	ToolStripMenuItem	Exit	menu
+status	StatusStrip		(form)
+lblStatus	ToolStripStatusLabel	Ready	status

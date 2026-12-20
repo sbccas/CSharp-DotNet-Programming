@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="d2-03-const-readonly-title d2-03-const-readonly-desc">
+<title id="d2-03-const-readonly-title">When const, static readonly and readonly values are fixed</title>
+<desc id="d2-03-const-readonly-desc">Timeline from left to right with three stages: compile time, class initialisation and object construction. A const value is fixed at compile time. A static readonly field is fixed when the class is initialised, once for the class. A readonly instance field is fixed when each object is constructed. After that point none of them can be assigned again.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="d2-03-const-readonly-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="300" fill="var(--surface,#ffffff)"/>
+<rect class="dg-box" x="40" y="20" width="200" height="56" rx="10"/>
+<text class="dg-t dg-b" x="140.0" y="44.0" text-anchor="middle">Compile time</text>
+<text class="dg-t dg-s" x="140.0" y="64.0" text-anchor="middle">the compiler runs</text>
+<rect class="dg-box" x="280" y="20" width="200" height="56" rx="10"/>
+<text class="dg-t dg-b" x="380.0" y="44.0" text-anchor="middle">Class initialisation</text>
+<text class="dg-t dg-s" x="380.0" y="64.0" text-anchor="middle">once, at run time</text>
+<rect class="dg-box" x="520" y="20" width="200" height="56" rx="10"/>
+<text class="dg-t dg-b" x="620.0" y="44.0" text-anchor="middle">Object construction</text>
+<text class="dg-t dg-s" x="620.0" y="64.0" text-anchor="middle">every new object</text>
+<path class="dg-line" d="M242 48 L276 48" marker-end="url(#d2-03-const-readonly-arrow)"/>
+<path class="dg-line" d="M482 48 L516 48" marker-end="url(#d2-03-const-readonly-arrow)"/>
+<rect class="dg-primary" x="40" y="100" width="200" height="56" rx="10"/>
+<text class="dg-t dg-b dg-m" x="140.0" y="124.0" text-anchor="middle">const</text>
+<text class="dg-t dg-s" x="140.0" y="144.0" text-anchor="middle">PassMark = 35</text>
+<rect class="dg-secondary" x="280" y="100" width="200" height="56" rx="10"/>
+<text class="dg-t dg-b dg-m" x="380.0" y="124.0" text-anchor="middle">static readonly</text>
+<text class="dg-t dg-s" x="380.0" y="144.0" text-anchor="middle">AcademicYear</text>
+<rect class="dg-accent" x="520" y="100" width="200" height="56" rx="10"/>
+<text class="dg-t dg-b dg-m" x="620.0" y="124.0" text-anchor="middle">readonly</text>
+<text class="dg-t dg-s" x="620.0" y="144.0" text-anchor="middle">RollNumber</text>
+<path class="dg-line" d="M140 78 L140 96" marker-end="url(#d2-03-const-readonly-arrow)"/>
+<path class="dg-line" d="M380 78 L380 96" marker-end="url(#d2-03-const-readonly-arrow)"/>
+<path class="dg-line" d="M620 78 L620 96" marker-end="url(#d2-03-const-readonly-arrow)"/>
+<text class="dg-t dg-s" x="140" y="184" text-anchor="middle">one value, built into</text>
+<text class="dg-t dg-s" x="140" y="202" text-anchor="middle">the compiled code</text>
+<text class="dg-t dg-s" x="380" y="184" text-anchor="middle">one value shared</text>
+<text class="dg-t dg-s" x="380" y="202" text-anchor="middle">by the whole class</text>
+<text class="dg-t dg-s" x="620" y="184" text-anchor="middle">one value</text>
+<text class="dg-t dg-s" x="620" y="202" text-anchor="middle">for each object</text>
+<rect class="dg-warn" x="40" y="228" width="680" height="48" rx="10"/>
+<text class="dg-t dg-b" x="380.0" y="257.0" text-anchor="middle">After the value is fixed, it cannot be assigned again</text>
+</svg>

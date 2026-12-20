@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Reads JSON configuration files. Not included in a console project by default. -->
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Copy appsettings.json next to the compiled app so it can be found at run time. -->
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

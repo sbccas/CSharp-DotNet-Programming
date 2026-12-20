@@ -1,0 +1,6 @@
+(form)	Form	TabControl demo	
+tabs	TabControl		(form)
+txtName	TextBox		
+numMarks	NumericUpDown	0	
+lblSummary	Label		
+lblMessage	Label		(form)

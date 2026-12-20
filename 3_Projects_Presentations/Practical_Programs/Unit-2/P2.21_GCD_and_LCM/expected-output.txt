@@ -1,0 +1,4 @@
+First number:  48
+Second number: 36
+GCD: 12
+LCM: 144

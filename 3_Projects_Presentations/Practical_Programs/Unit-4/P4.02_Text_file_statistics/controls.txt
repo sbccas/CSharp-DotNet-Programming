@@ -1,0 +1,4 @@
+(form)	Form	File statistics	
+btnOpen	Button	Open...	(form)
+lblFile	Label	No file opened.	(form)
+lblStats	Label		(form)

@@ -1,0 +1,9 @@
+(form)	Form	Access phone book	
+btnOpen	Button	Open book	(form)
+btnAdd	Button	Add	(form)
+btnUpdate	Button	Update	(form)
+btnDelete	Button	Delete	(form)
+txtName	TextBox		(form)
+txtPhone	TextBox		(form)
+dgvBook	DataGridView		(form)
+lblStatus	Label		(form)

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="College.Library/College.Library.csproj" />
+  <Project Path="CollegeApp.Console/CollegeApp.Console.csproj" />
+</Solution>

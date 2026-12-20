@@ -1,0 +1,37 @@
+id: p4-18
+number: P4.18
+title: "Contact list with split view"
+unit: 4
+topics:
+  - c403-u4-t11
+  - c403-u4-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Show fictional contacts in a list on the left and the details of the chosen one on the right of a SplitContainer."
+objectives:
+  - "Use SplitContainer panels with docked controls."
+  - "Keep data in objects and show it."
+requirements:
+  - "The list shows names; the details show name, roll number and city."
+  - "The splitter can be moved within limits."
+approach:
+  - "Lay out the form: a SplitContainer with a list in Panel1 and a details label in Panel2."
+  - "lstContacts, SelectedIndexChanged: Show the details of the selected contact."
+explanation: "The list holds Contact objects and calls ToString to get the text of each line, so the selected item is the whole record and no second lookup is needed."
+commonMistakes:
+  - "Keeping names and cities in two lists that can get out of step."
+  - "Adding the list to the SplitContainer and not to Panel1."
+variations:
+  - "Add and delete contacts."
+  - "Search the list."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ContactListWithSplitView.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

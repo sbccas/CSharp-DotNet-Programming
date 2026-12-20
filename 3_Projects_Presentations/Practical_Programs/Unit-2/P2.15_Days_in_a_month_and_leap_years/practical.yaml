@@ -1,0 +1,46 @@
+id: p2-15
+number: P2.15
+title: Days in a month and leap years
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: Read a month number and a year and display the number of days in that month. Take leap years into account.
+objectives:
+  - Group several case labels.
+  - Write the leap-year rule as a logical expression.
+  - Return a bool from a method.
+approach:
+  - Read and check month and year.
+  - Months 4, 6, 9 and 11 have 30 days.
+  - Month 2 has 29 days in a leap year, otherwise 28.
+  - All other months have 31 days.
+explanation: >-
+  A year is a leap year if it is divisible by 4 but not by 100, or if it is divisible by 400. That is why 2000 was a
+  leap year and 1900 was not. Several case labels may share the same statements when there is nothing between them.
+commonMistakes:
+  - Testing only year % 4 == 0. This is wrong for 1900 and 2100.
+  - Writing 31 case labels instead of using default.
+variations:
+  - Use DateTime.DaysInMonth to check your result.
+  - Read a full date and print the date of the next day.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      2
+      2024
+    expectedOutputFile: expected-output.txt
+  - input: |
+      2
+      1900
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      13
+      2024
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,21 @@
+---
+/** Numbered line-by-line or step-by-step explanation. */
+const { steps, title = 'Step by step' } = Astro.props as { steps: { label: string; detail: string }[]; title?: string };
+---
+
+<section class="not-prose my-8" aria-label={title}>
+  <h3 class="text-lg font-semibold text-ink">{title}</h3>
+  <ol class="mt-4 grid gap-3">
+    {steps.map((s, i) => (
+      <li class="grid grid-cols-[2rem_1fr] gap-3">
+        <span class="inline-flex size-8 items-center justify-center rounded-full bg-primary-soft text-sm font-semibold text-primary">
+          {i + 1}
+        </span>
+        <div>
+          <p class="font-medium text-ink">{s.label}</p>
+          <p class="text-muted">{s.detail}</p>
+        </div>
+      </li>
+    ))}
+  </ol>
+</section>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" role="img" aria-labelledby="d4-06-title d4-06-desc">
+<title id="d4-06-title">Menu hierarchy</title>
+<desc id="d4-06-desc">A MenuStrip contains top level menus, each with its own drop down items.</desc>
+<style>
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:15px}
+.dg-b{font-weight:700}
+.dg-s{font-size:12.5px;fill:var(--text-muted,#4f5472)}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="d4-06-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="210" fill="var(--surface,#ffffff)"/>
+<rect class="dg-secondary" x="250" y="16" width="260" height="68" rx="10"/>
+<text class="dg-t dg-b" x="380" y="45" text-anchor="middle">MenuStrip</text>
+<text class="dg-t dg-s" x="380" y="66" text-anchor="middle">menu bar</text>
+<rect class="dg-primary" x="20" y="116" width="217" height="68" rx="10"/>
+<text class="dg-t dg-b" x="129" y="145" text-anchor="middle">File</text>
+<text class="dg-t dg-s" x="129" y="166" text-anchor="middle">New, Exit</text>
+<rect class="dg-primary" x="271" y="116" width="217" height="68" rx="10"/>
+<text class="dg-t dg-b" x="380" y="145" text-anchor="middle">Edit</text>
+<text class="dg-t dg-s" x="380" y="166" text-anchor="middle">Clear</text>
+<rect class="dg-primary" x="523" y="116" width="217" height="68" rx="10"/>
+<text class="dg-t dg-b" x="631" y="145" text-anchor="middle">View</text>
+<text class="dg-t dg-s" x="631" y="166" text-anchor="middle">Word wrap</text>
+</svg>

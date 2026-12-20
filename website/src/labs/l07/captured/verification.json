@@ -1,0 +1,2646 @@
+{
+  "lab": "L07",
+  "capturedWith": {
+    "sdk": "8.0.100",
+    "targetFramework": "net8.0",
+    "mode": "compatibility",
+    "os": "Windows_NT 10.0.17763 (win32 x64)",
+    "date": "2026-12-12"
+  },
+  "runs": {
+    "if-else?marks=0": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=0",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=0"
+      ]
+    },
+    "if-else?marks=1": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=1",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=1"
+      ]
+    },
+    "if-else?marks=2": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=2",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=2"
+      ]
+    },
+    "if-else?marks=3": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=3",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=3"
+      ]
+    },
+    "if-else?marks=4": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=4",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=4"
+      ]
+    },
+    "if-else?marks=5": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=5",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=5"
+      ]
+    },
+    "if-else?marks=6": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=6",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=6"
+      ]
+    },
+    "if-else?marks=7": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=7",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=7"
+      ]
+    },
+    "if-else?marks=8": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=8",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=8"
+      ]
+    },
+    "if-else?marks=9": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=9",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=9"
+      ]
+    },
+    "if-else?marks=10": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=10",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=10"
+      ]
+    },
+    "if-else?marks=11": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=11",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=11"
+      ]
+    },
+    "if-else?marks=12": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=12",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=12"
+      ]
+    },
+    "if-else?marks=13": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=13",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=13"
+      ]
+    },
+    "if-else?marks=14": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=14",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=14"
+      ]
+    },
+    "if-else?marks=15": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=15",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=15"
+      ]
+    },
+    "if-else?marks=16": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=16",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=16"
+      ]
+    },
+    "if-else?marks=17": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=17",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=17"
+      ]
+    },
+    "if-else?marks=18": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=18",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=18"
+      ]
+    },
+    "if-else?marks=19": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=19",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=19"
+      ]
+    },
+    "if-else?marks=20": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=20",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=20"
+      ]
+    },
+    "if-else?marks=21": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=21",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=21"
+      ]
+    },
+    "if-else?marks=22": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=22",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=22"
+      ]
+    },
+    "if-else?marks=23": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=23",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=23"
+      ]
+    },
+    "if-else?marks=24": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=24",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=24"
+      ]
+    },
+    "if-else?marks=25": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=25",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=25"
+      ]
+    },
+    "if-else?marks=26": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=26",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=26"
+      ]
+    },
+    "if-else?marks=27": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=27",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=27"
+      ]
+    },
+    "if-else?marks=28": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=28",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=28"
+      ]
+    },
+    "if-else?marks=29": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=29",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=29"
+      ]
+    },
+    "if-else?marks=30": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=30",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=30"
+      ]
+    },
+    "if-else?marks=31": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=31",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=31"
+      ]
+    },
+    "if-else?marks=32": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=32",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=32"
+      ]
+    },
+    "if-else?marks=33": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=33",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=33"
+      ]
+    },
+    "if-else?marks=34": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=34",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=34"
+      ]
+    },
+    "if-else?marks=35": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=35",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=35"
+      ]
+    },
+    "if-else?marks=36": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=36",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=36"
+      ]
+    },
+    "if-else?marks=37": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=37",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=37"
+      ]
+    },
+    "if-else?marks=38": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=38",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=38"
+      ]
+    },
+    "if-else?marks=39": {
+      "output": "Fail\nResult declared\n",
+      "events": [
+        "SET Main.marks=39",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = False",
+        "OUT Fail\\n",
+        "OUT Result declared\\n",
+        "END marks=39"
+      ]
+    },
+    "if-else?marks=40": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=40",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=40"
+      ]
+    },
+    "if-else?marks=41": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=41",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=41"
+      ]
+    },
+    "if-else?marks=42": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=42",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=42"
+      ]
+    },
+    "if-else?marks=43": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=43",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=43"
+      ]
+    },
+    "if-else?marks=44": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=44",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=44"
+      ]
+    },
+    "if-else?marks=45": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=45",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=45"
+      ]
+    },
+    "if-else?marks=46": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=46",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=46"
+      ]
+    },
+    "if-else?marks=47": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=47",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=47"
+      ]
+    },
+    "if-else?marks=48": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=48",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=48"
+      ]
+    },
+    "if-else?marks=49": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=49",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=49"
+      ]
+    },
+    "if-else?marks=50": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=50",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=50"
+      ]
+    },
+    "if-else?marks=51": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=51",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=51"
+      ]
+    },
+    "if-else?marks=52": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=52",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=52"
+      ]
+    },
+    "if-else?marks=53": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=53",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=53"
+      ]
+    },
+    "if-else?marks=54": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=54",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=54"
+      ]
+    },
+    "if-else?marks=55": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=55",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=55"
+      ]
+    },
+    "if-else?marks=56": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=56",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=56"
+      ]
+    },
+    "if-else?marks=57": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=57",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=57"
+      ]
+    },
+    "if-else?marks=58": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=58",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=58"
+      ]
+    },
+    "if-else?marks=59": {
+      "output": "Pass\nResult declared\n",
+      "events": [
+        "SET Main.marks=59",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = False",
+        "COND marks >= 40 = True",
+        "OUT Pass\\n",
+        "OUT Result declared\\n",
+        "END marks=59"
+      ]
+    },
+    "if-else?marks=60": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=60",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=60"
+      ]
+    },
+    "if-else?marks=61": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=61",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=61"
+      ]
+    },
+    "if-else?marks=62": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=62",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=62"
+      ]
+    },
+    "if-else?marks=63": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=63",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=63"
+      ]
+    },
+    "if-else?marks=64": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=64",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=64"
+      ]
+    },
+    "if-else?marks=65": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=65",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=65"
+      ]
+    },
+    "if-else?marks=66": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=66",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=66"
+      ]
+    },
+    "if-else?marks=67": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=67",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=67"
+      ]
+    },
+    "if-else?marks=68": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=68",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=68"
+      ]
+    },
+    "if-else?marks=69": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=69",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=69"
+      ]
+    },
+    "if-else?marks=70": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=70",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=70"
+      ]
+    },
+    "if-else?marks=71": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=71",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=71"
+      ]
+    },
+    "if-else?marks=72": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=72",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=72"
+      ]
+    },
+    "if-else?marks=73": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=73",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=73"
+      ]
+    },
+    "if-else?marks=74": {
+      "output": "First class\nResult declared\n",
+      "events": [
+        "SET Main.marks=74",
+        "COND marks >= 75 = False",
+        "COND marks >= 60 = True",
+        "OUT First class\\n",
+        "OUT Result declared\\n",
+        "END marks=74"
+      ]
+    },
+    "if-else?marks=75": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=75",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=75"
+      ]
+    },
+    "if-else?marks=76": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=76",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=76"
+      ]
+    },
+    "if-else?marks=77": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=77",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=77"
+      ]
+    },
+    "if-else?marks=78": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=78",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=78"
+      ]
+    },
+    "if-else?marks=79": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=79",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=79"
+      ]
+    },
+    "if-else?marks=80": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=80",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=80"
+      ]
+    },
+    "if-else?marks=81": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=81",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=81"
+      ]
+    },
+    "if-else?marks=82": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=82",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=82"
+      ]
+    },
+    "if-else?marks=83": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=83",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=83"
+      ]
+    },
+    "if-else?marks=84": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=84",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=84"
+      ]
+    },
+    "if-else?marks=85": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=85",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=85"
+      ]
+    },
+    "if-else?marks=86": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=86",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=86"
+      ]
+    },
+    "if-else?marks=87": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=87",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=87"
+      ]
+    },
+    "if-else?marks=88": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=88",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=88"
+      ]
+    },
+    "if-else?marks=89": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=89",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=89"
+      ]
+    },
+    "if-else?marks=90": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=90",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=90"
+      ]
+    },
+    "if-else?marks=91": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=91",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=91"
+      ]
+    },
+    "if-else?marks=92": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=92",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=92"
+      ]
+    },
+    "if-else?marks=93": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=93",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=93"
+      ]
+    },
+    "if-else?marks=94": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=94",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=94"
+      ]
+    },
+    "if-else?marks=95": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=95",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=95"
+      ]
+    },
+    "if-else?marks=96": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=96",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=96"
+      ]
+    },
+    "if-else?marks=97": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=97",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=97"
+      ]
+    },
+    "if-else?marks=98": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=98",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=98"
+      ]
+    },
+    "if-else?marks=99": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=99",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=99"
+      ]
+    },
+    "if-else?marks=100": {
+      "output": "Distinction\nResult declared\n",
+      "events": [
+        "SET Main.marks=100",
+        "COND marks >= 75 = True",
+        "OUT Distinction\\n",
+        "OUT Result declared\\n",
+        "END marks=100"
+      ]
+    },
+    "switch?choice=0": {
+      "output": "Invalid choice\nOrder complete\n",
+      "events": [
+        "SET Main.choice=0",
+        "CASE default",
+        "OUT Invalid choice\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=0"
+      ]
+    },
+    "switch?choice=1": {
+      "output": "Tea\nOrder complete\n",
+      "events": [
+        "SET Main.choice=1",
+        "CASE 1",
+        "OUT Tea\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=1"
+      ]
+    },
+    "switch?choice=2": {
+      "output": "Coffee\nOrder complete\n",
+      "events": [
+        "SET Main.choice=2",
+        "CASE 2",
+        "OUT Coffee\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=2"
+      ]
+    },
+    "switch?choice=3": {
+      "output": "Cold drink\nOrder complete\n",
+      "events": [
+        "SET Main.choice=3",
+        "CASE 3",
+        "OUT Cold drink\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=3"
+      ]
+    },
+    "switch?choice=4": {
+      "output": "Cold drink\nOrder complete\n",
+      "events": [
+        "SET Main.choice=4",
+        "CASE 4",
+        "OUT Cold drink\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=4"
+      ]
+    },
+    "switch?choice=5": {
+      "output": "Invalid choice\nOrder complete\n",
+      "events": [
+        "SET Main.choice=5",
+        "CASE default",
+        "OUT Invalid choice\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=5"
+      ]
+    },
+    "switch?choice=6": {
+      "output": "Invalid choice\nOrder complete\n",
+      "events": [
+        "SET Main.choice=6",
+        "CASE default",
+        "OUT Invalid choice\\n",
+        "BREAK",
+        "OUT Order complete\\n",
+        "END choice=6"
+      ]
+    },
+    "for-loop?n=0": {
+      "output": "Final sum = 0\n",
+      "events": [
+        "SET Main.n=0",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = False",
+        "OUT Final sum = 0\\n",
+        "END n=0, sum=0"
+      ]
+    },
+    "for-loop?n=1": {
+      "output": "i = 1, sum = 1\nFinal sum = 1\n",
+      "events": [
+        "SET Main.n=1",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = False",
+        "OUT Final sum = 1\\n",
+        "END n=1, sum=1"
+      ]
+    },
+    "for-loop?n=2": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\nFinal sum = 3\n",
+      "events": [
+        "SET Main.n=2",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = False",
+        "OUT Final sum = 3\\n",
+        "END n=2, sum=3"
+      ]
+    },
+    "for-loop?n=3": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\nFinal sum = 6\n",
+      "events": [
+        "SET Main.n=3",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = False",
+        "OUT Final sum = 6\\n",
+        "END n=3, sum=6"
+      ]
+    },
+    "for-loop?n=4": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\nFinal sum = 10\n",
+      "events": [
+        "SET Main.n=4",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = False",
+        "OUT Final sum = 10\\n",
+        "END n=4, sum=10"
+      ]
+    },
+    "for-loop?n=5": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\ni = 5, sum = 15\nFinal sum = 15\n",
+      "events": [
+        "SET Main.n=5",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = True",
+        "SET Main.sum=15",
+        "OUT i = 5, sum = 15\\n",
+        "SET Main.i=6",
+        "COND i <= n = False",
+        "OUT Final sum = 15\\n",
+        "END n=5, sum=15"
+      ]
+    },
+    "for-loop?n=6": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\ni = 5, sum = 15\ni = 6, sum = 21\nFinal sum = 21\n",
+      "events": [
+        "SET Main.n=6",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = True",
+        "SET Main.sum=15",
+        "OUT i = 5, sum = 15\\n",
+        "SET Main.i=6",
+        "COND i <= n = True",
+        "SET Main.sum=21",
+        "OUT i = 6, sum = 21\\n",
+        "SET Main.i=7",
+        "COND i <= n = False",
+        "OUT Final sum = 21\\n",
+        "END n=6, sum=21"
+      ]
+    },
+    "for-loop?n=7": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\ni = 5, sum = 15\ni = 6, sum = 21\ni = 7, sum = 28\nFinal sum = 28\n",
+      "events": [
+        "SET Main.n=7",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = True",
+        "SET Main.sum=15",
+        "OUT i = 5, sum = 15\\n",
+        "SET Main.i=6",
+        "COND i <= n = True",
+        "SET Main.sum=21",
+        "OUT i = 6, sum = 21\\n",
+        "SET Main.i=7",
+        "COND i <= n = True",
+        "SET Main.sum=28",
+        "OUT i = 7, sum = 28\\n",
+        "SET Main.i=8",
+        "COND i <= n = False",
+        "OUT Final sum = 28\\n",
+        "END n=7, sum=28"
+      ]
+    },
+    "for-loop?n=8": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\ni = 5, sum = 15\ni = 6, sum = 21\ni = 7, sum = 28\ni = 8, sum = 36\nFinal sum = 36\n",
+      "events": [
+        "SET Main.n=8",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = True",
+        "SET Main.sum=15",
+        "OUT i = 5, sum = 15\\n",
+        "SET Main.i=6",
+        "COND i <= n = True",
+        "SET Main.sum=21",
+        "OUT i = 6, sum = 21\\n",
+        "SET Main.i=7",
+        "COND i <= n = True",
+        "SET Main.sum=28",
+        "OUT i = 7, sum = 28\\n",
+        "SET Main.i=8",
+        "COND i <= n = True",
+        "SET Main.sum=36",
+        "OUT i = 8, sum = 36\\n",
+        "SET Main.i=9",
+        "COND i <= n = False",
+        "OUT Final sum = 36\\n",
+        "END n=8, sum=36"
+      ]
+    },
+    "for-loop?n=9": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\ni = 5, sum = 15\ni = 6, sum = 21\ni = 7, sum = 28\ni = 8, sum = 36\ni = 9, sum = 45\nFinal sum = 45\n",
+      "events": [
+        "SET Main.n=9",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = True",
+        "SET Main.sum=15",
+        "OUT i = 5, sum = 15\\n",
+        "SET Main.i=6",
+        "COND i <= n = True",
+        "SET Main.sum=21",
+        "OUT i = 6, sum = 21\\n",
+        "SET Main.i=7",
+        "COND i <= n = True",
+        "SET Main.sum=28",
+        "OUT i = 7, sum = 28\\n",
+        "SET Main.i=8",
+        "COND i <= n = True",
+        "SET Main.sum=36",
+        "OUT i = 8, sum = 36\\n",
+        "SET Main.i=9",
+        "COND i <= n = True",
+        "SET Main.sum=45",
+        "OUT i = 9, sum = 45\\n",
+        "SET Main.i=10",
+        "COND i <= n = False",
+        "OUT Final sum = 45\\n",
+        "END n=9, sum=45"
+      ]
+    },
+    "for-loop?n=10": {
+      "output": "i = 1, sum = 1\ni = 2, sum = 3\ni = 3, sum = 6\ni = 4, sum = 10\ni = 5, sum = 15\ni = 6, sum = 21\ni = 7, sum = 28\ni = 8, sum = 36\ni = 9, sum = 45\ni = 10, sum = 55\nFinal sum = 55\n",
+      "events": [
+        "SET Main.n=10",
+        "SET Main.sum=0",
+        "SET Main.i=1",
+        "COND i <= n = True",
+        "SET Main.sum=1",
+        "OUT i = 1, sum = 1\\n",
+        "SET Main.i=2",
+        "COND i <= n = True",
+        "SET Main.sum=3",
+        "OUT i = 2, sum = 3\\n",
+        "SET Main.i=3",
+        "COND i <= n = True",
+        "SET Main.sum=6",
+        "OUT i = 3, sum = 6\\n",
+        "SET Main.i=4",
+        "COND i <= n = True",
+        "SET Main.sum=10",
+        "OUT i = 4, sum = 10\\n",
+        "SET Main.i=5",
+        "COND i <= n = True",
+        "SET Main.sum=15",
+        "OUT i = 5, sum = 15\\n",
+        "SET Main.i=6",
+        "COND i <= n = True",
+        "SET Main.sum=21",
+        "OUT i = 6, sum = 21\\n",
+        "SET Main.i=7",
+        "COND i <= n = True",
+        "SET Main.sum=28",
+        "OUT i = 7, sum = 28\\n",
+        "SET Main.i=8",
+        "COND i <= n = True",
+        "SET Main.sum=36",
+        "OUT i = 8, sum = 36\\n",
+        "SET Main.i=9",
+        "COND i <= n = True",
+        "SET Main.sum=45",
+        "OUT i = 9, sum = 45\\n",
+        "SET Main.i=10",
+        "COND i <= n = True",
+        "SET Main.sum=55",
+        "OUT i = 10, sum = 55\\n",
+        "SET Main.i=11",
+        "COND i <= n = False",
+        "OUT Final sum = 55\\n",
+        "END n=10, sum=55"
+      ]
+    },
+    "while-loop?number=4725": {
+      "output": "Sum of digits = 18\n",
+      "events": [
+        "SET Main.number=4725",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=5",
+        "SET Main.digitSum=5",
+        "SET Main.number=472",
+        "COND number > 0 = True",
+        "SET Main.digit=2",
+        "SET Main.digitSum=7",
+        "SET Main.number=47",
+        "COND number > 0 = True",
+        "SET Main.digit=7",
+        "SET Main.digitSum=14",
+        "SET Main.number=4",
+        "COND number > 0 = True",
+        "SET Main.digit=4",
+        "SET Main.digitSum=18",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 18\\n",
+        "END number=0, digitSum=18"
+      ]
+    },
+    "while-loop?number=0": {
+      "output": "Sum of digits = 0\n",
+      "events": [
+        "SET Main.number=0",
+        "SET Main.digitSum=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 0\\n",
+        "END number=0, digitSum=0"
+      ]
+    },
+    "while-loop?number=7": {
+      "output": "Sum of digits = 7\n",
+      "events": [
+        "SET Main.number=7",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=7",
+        "SET Main.digitSum=7",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 7\\n",
+        "END number=0, digitSum=7"
+      ]
+    },
+    "while-loop?number=10": {
+      "output": "Sum of digits = 1\n",
+      "events": [
+        "SET Main.number=10",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=1",
+        "COND number > 0 = True",
+        "SET Main.digit=1",
+        "SET Main.digitSum=1",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 1\\n",
+        "END number=0, digitSum=1"
+      ]
+    },
+    "while-loop?number=99": {
+      "output": "Sum of digits = 18\n",
+      "events": [
+        "SET Main.number=99",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=9",
+        "SET Main.number=9",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=18",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 18\\n",
+        "END number=0, digitSum=18"
+      ]
+    },
+    "while-loop?number=100": {
+      "output": "Sum of digits = 1\n",
+      "events": [
+        "SET Main.number=100",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=10",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=1",
+        "COND number > 0 = True",
+        "SET Main.digit=1",
+        "SET Main.digitSum=1",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 1\\n",
+        "END number=0, digitSum=1"
+      ]
+    },
+    "while-loop?number=505": {
+      "output": "Sum of digits = 10\n",
+      "events": [
+        "SET Main.number=505",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=5",
+        "SET Main.digitSum=5",
+        "SET Main.number=50",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=5",
+        "SET Main.number=5",
+        "COND number > 0 = True",
+        "SET Main.digit=5",
+        "SET Main.digitSum=10",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 10\\n",
+        "END number=0, digitSum=10"
+      ]
+    },
+    "while-loop?number=1009": {
+      "output": "Sum of digits = 10\n",
+      "events": [
+        "SET Main.number=1009",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=9",
+        "SET Main.number=100",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=9",
+        "SET Main.number=10",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=9",
+        "SET Main.number=1",
+        "COND number > 0 = True",
+        "SET Main.digit=1",
+        "SET Main.digitSum=10",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 10\\n",
+        "END number=0, digitSum=10"
+      ]
+    },
+    "while-loop?number=9999": {
+      "output": "Sum of digits = 36\n",
+      "events": [
+        "SET Main.number=9999",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=9",
+        "SET Main.number=999",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=18",
+        "SET Main.number=99",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=27",
+        "SET Main.number=9",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=36",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 36\\n",
+        "END number=0, digitSum=36"
+      ]
+    },
+    "while-loop?number=10000": {
+      "output": "Sum of digits = 1\n",
+      "events": [
+        "SET Main.number=10000",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=1000",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=100",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=10",
+        "COND number > 0 = True",
+        "SET Main.digit=0",
+        "SET Main.digitSum=0",
+        "SET Main.number=1",
+        "COND number > 0 = True",
+        "SET Main.digit=1",
+        "SET Main.digitSum=1",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 1\\n",
+        "END number=0, digitSum=1"
+      ]
+    },
+    "while-loop?number=12345": {
+      "output": "Sum of digits = 15\n",
+      "events": [
+        "SET Main.number=12345",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=5",
+        "SET Main.digitSum=5",
+        "SET Main.number=1234",
+        "COND number > 0 = True",
+        "SET Main.digit=4",
+        "SET Main.digitSum=9",
+        "SET Main.number=123",
+        "COND number > 0 = True",
+        "SET Main.digit=3",
+        "SET Main.digitSum=12",
+        "SET Main.number=12",
+        "COND number > 0 = True",
+        "SET Main.digit=2",
+        "SET Main.digitSum=14",
+        "SET Main.number=1",
+        "COND number > 0 = True",
+        "SET Main.digit=1",
+        "SET Main.digitSum=15",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 15\\n",
+        "END number=0, digitSum=15"
+      ]
+    },
+    "while-loop?number=99999": {
+      "output": "Sum of digits = 45\n",
+      "events": [
+        "SET Main.number=99999",
+        "SET Main.digitSum=0",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=9",
+        "SET Main.number=9999",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=18",
+        "SET Main.number=999",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=27",
+        "SET Main.number=99",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=36",
+        "SET Main.number=9",
+        "COND number > 0 = True",
+        "SET Main.digit=9",
+        "SET Main.digitSum=45",
+        "SET Main.number=0",
+        "COND number > 0 = False",
+        "OUT Sum of digits = 45\\n",
+        "END number=0, digitSum=45"
+      ]
+    },
+    "do-while?limit=0": {
+      "output": "Attempt 1\nAttempts made: 1\n",
+      "events": [
+        "SET Main.limit=0",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = False",
+        "OUT Attempts made: 1\\n",
+        "END limit=0, count=2"
+      ]
+    },
+    "do-while?limit=1": {
+      "output": "Attempt 1\nAttempts made: 1\n",
+      "events": [
+        "SET Main.limit=1",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = False",
+        "OUT Attempts made: 1\\n",
+        "END limit=1, count=2"
+      ]
+    },
+    "do-while?limit=2": {
+      "output": "Attempt 1\nAttempt 2\nAttempts made: 2\n",
+      "events": [
+        "SET Main.limit=2",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = True",
+        "OUT Attempt 2\\n",
+        "SET Main.count=3",
+        "COND count <= limit = False",
+        "OUT Attempts made: 2\\n",
+        "END limit=2, count=3"
+      ]
+    },
+    "do-while?limit=3": {
+      "output": "Attempt 1\nAttempt 2\nAttempt 3\nAttempts made: 3\n",
+      "events": [
+        "SET Main.limit=3",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = True",
+        "OUT Attempt 2\\n",
+        "SET Main.count=3",
+        "COND count <= limit = True",
+        "OUT Attempt 3\\n",
+        "SET Main.count=4",
+        "COND count <= limit = False",
+        "OUT Attempts made: 3\\n",
+        "END limit=3, count=4"
+      ]
+    },
+    "do-while?limit=4": {
+      "output": "Attempt 1\nAttempt 2\nAttempt 3\nAttempt 4\nAttempts made: 4\n",
+      "events": [
+        "SET Main.limit=4",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = True",
+        "OUT Attempt 2\\n",
+        "SET Main.count=3",
+        "COND count <= limit = True",
+        "OUT Attempt 3\\n",
+        "SET Main.count=4",
+        "COND count <= limit = True",
+        "OUT Attempt 4\\n",
+        "SET Main.count=5",
+        "COND count <= limit = False",
+        "OUT Attempts made: 4\\n",
+        "END limit=4, count=5"
+      ]
+    },
+    "do-while?limit=5": {
+      "output": "Attempt 1\nAttempt 2\nAttempt 3\nAttempt 4\nAttempt 5\nAttempts made: 5\n",
+      "events": [
+        "SET Main.limit=5",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = True",
+        "OUT Attempt 2\\n",
+        "SET Main.count=3",
+        "COND count <= limit = True",
+        "OUT Attempt 3\\n",
+        "SET Main.count=4",
+        "COND count <= limit = True",
+        "OUT Attempt 4\\n",
+        "SET Main.count=5",
+        "COND count <= limit = True",
+        "OUT Attempt 5\\n",
+        "SET Main.count=6",
+        "COND count <= limit = False",
+        "OUT Attempts made: 5\\n",
+        "END limit=5, count=6"
+      ]
+    },
+    "do-while?limit=6": {
+      "output": "Attempt 1\nAttempt 2\nAttempt 3\nAttempt 4\nAttempt 5\nAttempt 6\nAttempts made: 6\n",
+      "events": [
+        "SET Main.limit=6",
+        "SET Main.count=1",
+        "OUT Attempt 1\\n",
+        "SET Main.count=2",
+        "COND count <= limit = True",
+        "OUT Attempt 2\\n",
+        "SET Main.count=3",
+        "COND count <= limit = True",
+        "OUT Attempt 3\\n",
+        "SET Main.count=4",
+        "COND count <= limit = True",
+        "OUT Attempt 4\\n",
+        "SET Main.count=5",
+        "COND count <= limit = True",
+        "OUT Attempt 5\\n",
+        "SET Main.count=6",
+        "COND count <= limit = True",
+        "OUT Attempt 6\\n",
+        "SET Main.count=7",
+        "COND count <= limit = False",
+        "OUT Attempts made: 6\\n",
+        "END limit=6, count=7"
+      ]
+    },
+    "foreach-loop": {
+      "output": "Added 45, total = 45\nAdded 78, total = 123\nAdded 62, total = 185\nAdded 90, total = 275\nAverage = 68\n",
+      "events": [
+        "SET Main.marks={ 45, 78, 62, 90 }",
+        "SET Main.total=0",
+        "SET Main.m=45",
+        "SET Main.total=45",
+        "OUT Added 45, total = 45\\n",
+        "SET Main.m=78",
+        "SET Main.total=123",
+        "OUT Added 78, total = 123\\n",
+        "SET Main.m=62",
+        "SET Main.total=185",
+        "OUT Added 62, total = 185\\n",
+        "SET Main.m=90",
+        "SET Main.total=275",
+        "OUT Added 90, total = 275\\n",
+        "NEXT done",
+        "OUT Average = 68\\n",
+        "END marks={ 45, 78, 62, 90 }, total=275"
+      ]
+    },
+    "nested-loops?rows=1": {
+      "output": "* \n",
+      "events": [
+        "SET Main.rows=1",
+        "SET Main.i=1",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=2",
+        "COND i <= rows = False",
+        "END rows=1"
+      ]
+    },
+    "nested-loops?rows=2": {
+      "output": "* \n* * \n",
+      "events": [
+        "SET Main.rows=2",
+        "SET Main.i=1",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=2",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=3",
+        "COND i <= rows = False",
+        "END rows=2"
+      ]
+    },
+    "nested-loops?rows=3": {
+      "output": "* \n* * \n* * * \n",
+      "events": [
+        "SET Main.rows=3",
+        "SET Main.i=1",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=2",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=3",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=4",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=4",
+        "COND i <= rows = False",
+        "END rows=3"
+      ]
+    },
+    "nested-loops?rows=4": {
+      "output": "* \n* * \n* * * \n* * * * \n",
+      "events": [
+        "SET Main.rows=4",
+        "SET Main.i=1",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=2",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=3",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=4",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=4",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=4",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=5",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=5",
+        "COND i <= rows = False",
+        "END rows=4"
+      ]
+    },
+    "nested-loops?rows=5": {
+      "output": "* \n* * \n* * * \n* * * * \n* * * * * \n",
+      "events": [
+        "SET Main.rows=5",
+        "SET Main.i=1",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=2",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=3",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=4",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=4",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=4",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=5",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=5",
+        "COND i <= rows = True",
+        "SET Main.j=1",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=2",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=3",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=4",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=5",
+        "COND j <= i = True",
+        "OUT * ",
+        "SET Main.j=6",
+        "COND j <= i = False",
+        "OUT \\n",
+        "SET Main.i=6",
+        "COND i <= rows = False",
+        "END rows=5"
+      ]
+    },
+    "break-continue?stopAfter=0": {
+      "output": "\nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=0",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=0"
+      ]
+    },
+    "break-continue?stopAfter=1": {
+      "output": "1 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=1",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=1"
+      ]
+    },
+    "break-continue?stopAfter=2": {
+      "output": "1 2 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=2",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=2"
+      ]
+    },
+    "break-continue?stopAfter=3": {
+      "output": "1 2 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=3",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=3"
+      ]
+    },
+    "break-continue?stopAfter=4": {
+      "output": "1 2 4 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=4",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=4"
+      ]
+    },
+    "break-continue?stopAfter=5": {
+      "output": "1 2 4 5 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=5",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 5 ",
+        "SET Main.i=6",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=7",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=5"
+      ]
+    },
+    "break-continue?stopAfter=6": {
+      "output": "1 2 4 5 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=6",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 5 ",
+        "SET Main.i=6",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=7",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=6"
+      ]
+    },
+    "break-continue?stopAfter=7": {
+      "output": "1 2 4 5 7 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=7",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 5 ",
+        "SET Main.i=6",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=7",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 7 ",
+        "SET Main.i=8",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=7"
+      ]
+    },
+    "break-continue?stopAfter=8": {
+      "output": "1 2 4 5 7 8 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=8",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 5 ",
+        "SET Main.i=6",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=7",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 7 ",
+        "SET Main.i=8",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 8 ",
+        "SET Main.i=9",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=10",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=8"
+      ]
+    },
+    "break-continue?stopAfter=9": {
+      "output": "1 2 4 5 7 8 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=9",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 5 ",
+        "SET Main.i=6",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=7",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 7 ",
+        "SET Main.i=8",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 8 ",
+        "SET Main.i=9",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=10",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = True",
+        "BREAK",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=9"
+      ]
+    },
+    "break-continue?stopAfter=10": {
+      "output": "1 2 4 5 7 8 10 \nLoop finished\n",
+      "events": [
+        "SET Main.stopAfter=10",
+        "SET Main.i=1",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 1 ",
+        "SET Main.i=2",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 2 ",
+        "SET Main.i=3",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=4",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 4 ",
+        "SET Main.i=5",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 5 ",
+        "SET Main.i=6",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=7",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 7 ",
+        "SET Main.i=8",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 8 ",
+        "SET Main.i=9",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = True",
+        "CONTINUE",
+        "SET Main.i=10",
+        "COND i <= 10 = True",
+        "COND i % 3 == 0 = False",
+        "COND i > stopAfter = False",
+        "OUT 10 ",
+        "SET Main.i=11",
+        "COND i <= 10 = False",
+        "OUT \\n",
+        "OUT Loop finished\\n",
+        "END stopAfter=10"
+      ]
+    }
+  }
+}

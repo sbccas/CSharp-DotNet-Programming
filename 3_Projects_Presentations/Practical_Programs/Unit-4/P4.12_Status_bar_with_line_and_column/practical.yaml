@@ -1,0 +1,36 @@
+id: p4-12
+number: P4.12
+title: "Status bar with line and column"
+unit: 4
+topics:
+  - c403-u4-t08
+difficulty: intermediate
+projectType: winforms
+problem: "Show the line and column of the cursor in a multi-line text box on a status strip."
+objectives:
+  - "Use SelectionStart and GetLineFromCharIndex."
+  - "Update a status label from key and mouse events."
+requirements:
+  - "Lines and columns start at 1."
+  - "The position follows typing, arrow keys and clicks."
+approach:
+  - "Lay out the form: a multi-line box above a status strip with a position label."
+  - "txtText, KeyUp, MouseUp, TextChanged: Calculate and show the position."
+explanation: "SelectionStart counts characters from the beginning, including the two characters of each line break. Subtracting the index of the first character of the line gives the column."
+commonMistakes:
+  - "Forgetting that both values start at zero in code."
+  - "Updating only on TextChanged, so arrow keys do not move the status."
+variations:
+  - "Show the number of selected characters."
+  - "Add a Go to line command."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/StatusBarWithLineAndColumn.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

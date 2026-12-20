@@ -1,0 +1,43 @@
+id: p2-33
+number: P2.33
+title: Seat booking with a grid of buttons
+unit: 2
+topics:
+  - c403-u2-t05
+  - c403-u2-t04
+  - c403-u2-t08
+difficulty: advanced
+projectType: winforms
+problem: >-
+  Show the 12 seats of a seminar room as a grid of buttons. A click books a free seat or releases a booked one. A label
+  shows the number of booked seats and the amount at Rs. 50 per seat.
+objectives:
+  - Use a two-dimensional array of controls.
+  - Change the state of a control in a shared handler.
+  - Update a summary after every event.
+approach:
+  - Create a Button[3, 4] with nested loops and name the seats A1 to C4.
+  - Keep the state in a bool[3, 4] array.
+  - Store the position of the button in Tag.
+  - In the shared handler change the state, the text and the colour, and update the label.
+explanation: >-
+  The buttons only display the state; the bool array is the actual data. Keeping both apart makes it easy to count seats
+  or to save them later. Booked seats are marked with the word "booked" as well as a colour, because colour alone is not
+  visible to everyone.
+commonMistakes:
+  - Reading the state from the button colour instead of a variable.
+  - Exchanging row and column in the calculation of the position.
+variations:
+  - Limit a booking to four seats and show a message.
+  - Add a button that releases all seats.
+sourceFiles:
+  - App/SeatForm.cs
+  - App/Program.cs
+  - App/SeatBooking.csproj
+harness: Harness/Harness.csproj
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

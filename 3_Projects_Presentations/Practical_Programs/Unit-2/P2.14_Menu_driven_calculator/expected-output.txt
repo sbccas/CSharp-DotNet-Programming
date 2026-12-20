@@ -1,0 +1,16 @@
+1 Add  2 Subtract  3 Multiply  4 Divide  5 Exit
+Your choice: 1
+First number: 12
+Second number: 30
+Result: 42
+1 Add  2 Subtract  3 Multiply  4 Divide  5 Exit
+Your choice: 4
+First number: 9
+Second number: 0
+Cannot divide by zero.
+1 Add  2 Subtract  3 Multiply  4 Divide  5 Exit
+Your choice: 7
+Choose a number from 1 to 5.
+1 Add  2 Subtract  3 Multiply  4 Divide  5 Exit
+Your choice: 5
+Goodbye

@@ -1,0 +1,2 @@
+Enter two whole numbers with a space between them: 7
+Please enter exactly two whole numbers.

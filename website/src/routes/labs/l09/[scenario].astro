@@ -1,0 +1,19 @@
+---
+/** Lab L09 scenario pages. Injected by astro.config.mjs only when content-sources.json makes L09 visible. */
+import L09Simulator from '../../../components/labs/winforms/L09Simulator';
+import ScenarioPage from '../../../components/labs/winforms/ScenarioPage.astro';
+import { L09_TEXT, LAB_ID } from '../../../labs/l09/meta';
+import { L09 } from '../../../labs/winforms/l09';
+import { isLabBuilt } from '../../../lib/labs';
+
+export function getStaticPaths() {
+  if (!isLabBuilt(LAB_ID)) return [];
+  return L09_TEXT.map((s) => ({ params: { scenario: s.slug } }));
+}
+
+const { scenario } = Astro.params as { scenario: string };
+---
+
+<ScenarioPage labId={LAB_ID} texts={L09_TEXT} scenarios={L09} slug={scenario}>
+  <L09Simulator client:load slug={scenario} />
+</ScenarioPage>

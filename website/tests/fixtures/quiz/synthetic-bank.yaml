@@ -1,0 +1,423 @@
+# SYNTHETIC test fixture (not course content): 44 placeholder questions shaped like the Unit 1 bank.
+# Lets the quiz engine be tested from a fresh clone without any private or unapproved answer file.
+unit: 1
+containsAnswers: false
+questions:
+  - id: u1-q001
+    topic: c403-u1-t01
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 1: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q002
+    topic: c403-u1-t01
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 2: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q003
+    topic: c403-u1-t01
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 3: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q004
+    topic: c403-u1-t01
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 4 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q005
+    topic: c403-u1-t02
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 5: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q006
+    topic: c403-u1-t02
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 6: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q007
+    topic: c403-u1-t02
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 7: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q008
+    topic: c403-u1-t02
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 8 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q009
+    topic: c403-u1-t03
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 9: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q010
+    topic: c403-u1-t03
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 10: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q011
+    topic: c403-u1-t03
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 11: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q012
+    topic: c403-u1-t03
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 12 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q013
+    topic: c403-u1-t04
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 13: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q014
+    topic: c403-u1-t04
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 14: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q015
+    topic: c403-u1-t04
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 15: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q016
+    topic: c403-u1-t04
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 16 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q017
+    topic: c403-u1-t05
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 17: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q018
+    topic: c403-u1-t05
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 18: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q019
+    topic: c403-u1-t05
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 19: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q020
+    topic: c403-u1-t05
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 20 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q021
+    topic: c403-u1-t06
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 21: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q022
+    topic: c403-u1-t06
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 22: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q023
+    topic: c403-u1-t06
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 23: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q024
+    topic: c403-u1-t06
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 24 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q025
+    topic: c403-u1-t07
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 25: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q026
+    topic: c403-u1-t07
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 26: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q027
+    topic: c403-u1-t07
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 27: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q028
+    topic: c403-u1-t07
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 28 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q029
+    topic: c403-u1-t08
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 29: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q030
+    topic: c403-u1-t08
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 30: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q031
+    topic: c403-u1-t08
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 31: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q032
+    topic: c403-u1-t08
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 32 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q033
+    topic: c403-u1-t09
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 33: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q034
+    topic: c403-u1-t09
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 34: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q035
+    topic: c403-u1-t09
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 35: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q036
+    topic: c403-u1-t09
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 36 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q037
+    topic: c403-u1-t10
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 37: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q038
+    topic: c403-u1-t10
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 38: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q039
+    topic: c403-u1-t10
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 39: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q040
+    topic: c403-u1-t10
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 40 is true.
+    options:
+      - 'True'
+      - 'False'
+  - id: u1-q041
+    topic: c403-u1-t11
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 41: choose option B.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q042
+    topic: c403-u1-t11
+    type: single
+    difficulty: easy
+    question: 'Synthetic question 42: choose option C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q043
+    topic: c403-u1-t11
+    type: multiple
+    difficulty: moderate
+    question: 'Synthetic question 43: choose A and C.'
+    options:
+      - A
+      - B
+      - C
+      - D
+  - id: u1-q044
+    topic: c403-u1-t11
+    type: true-false
+    difficulty: easy
+    question: Synthetic statement 44 is true.
+    options:
+      - 'True'
+      - 'False'

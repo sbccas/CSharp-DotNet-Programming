@@ -1,0 +1,2 @@
+Still open: True
+Events: HandleCreated, Load, Shown, FormClosing cancelled

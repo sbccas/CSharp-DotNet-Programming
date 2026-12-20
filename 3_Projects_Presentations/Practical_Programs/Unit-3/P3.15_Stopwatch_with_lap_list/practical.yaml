@@ -1,0 +1,41 @@
+id: p3-15
+number: P3.15
+title: "Stopwatch with lap list"
+unit: 3
+topics:
+  - c403-u3-t12
+  - c403-u3-t05
+difficulty: advanced
+projectType: winforms
+problem: "Build a stopwatch with Start and Stop, Lap and Reset that lists the lap times."
+objectives:
+  - "Measure elapsed time with Stopwatch and display it with a Timer."
+  - "Record values in a ListBox."
+requirements:
+  - "The display shows minutes, seconds and tenths."
+  - "Lap works only while running."
+  - "Reset clears the laps."
+approach:
+  - "Lay out the form: a time label, a list of laps and three buttons."
+  - "btnStartStop, Click: Start or stop measuring and change the caption."
+  - "btnLap, Click: Add the elapsed time to the list."
+  - "btnReset, Click: Stop, set zero and clear the list."
+  - "timer, Tick: Refresh the display."
+explanation: "A Stopwatch measures elapsed time accurately, while the Timer only refreshes the screen. Ticks of a Windows Forms timer can be late, so counting them would give a wrong time."
+commonMistakes:
+  - "Adding 100 milliseconds in every Tick."
+  - "Forgetting to update the button caption after Reset."
+variations:
+  - "Show the difference between laps."
+  - "Add keyboard shortcuts."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/StopwatchWithLapList.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

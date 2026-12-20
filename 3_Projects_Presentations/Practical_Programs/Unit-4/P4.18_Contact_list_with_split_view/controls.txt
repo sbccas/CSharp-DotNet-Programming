@@ -1,0 +1,4 @@
+(form)	Form	Contacts	
+split	SplitContainer		(form)
+lstContacts	ListBox		
+lblDetails	Label	Select a contact.	

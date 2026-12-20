@@ -1,0 +1,4 @@
+Name grew by: 100
+Comment grew by: 100, 50
+Send moved by: 100, 50
+Status: Fill in both boxes.

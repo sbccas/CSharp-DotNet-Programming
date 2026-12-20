@@ -1,0 +1,5 @@
+Library, open since 1998
+Free days: 3, fee per day: 2.50
+Student  2 days late:  0.00   10 days late: 17.50
+Staff    2 days late:  0.00   10 days late:  0.00
+Guest    2 days late:  0.00   10 days late: 35.00

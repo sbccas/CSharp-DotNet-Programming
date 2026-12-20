@@ -1,0 +1,7 @@
+(form)	Form	Toolbar demo	
+txtNote	TextBox		(form)
+lblLast	Label	Last command: none	(form)
+tlsMain	ToolStrip		(form)
+tsbNew	ToolStripButton	New	tlsMain
+tsbBold	ToolStripButton	Bold	tlsMain
+tsbClear	ToolStripButton	Clear	tlsMain

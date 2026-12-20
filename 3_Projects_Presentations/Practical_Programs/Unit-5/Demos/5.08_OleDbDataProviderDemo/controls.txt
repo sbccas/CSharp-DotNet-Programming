@@ -1,0 +1,6 @@
+(form)	Form	OLE DB data provider demo	
+btnCreate	Button	Create database	(form)
+txtTitle	TextBox	Programming in C#	(form)
+btnAdd	Button	Add book	(form)
+lstBooks	ListBox		(form)
+lblStatus	Label	Create the sample database first.	(form)

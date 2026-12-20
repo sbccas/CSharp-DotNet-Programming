@@ -1,0 +1,4 @@
+(form)	Form	List width: 130	
+split	SplitContainer		(form)
+lstSubjects	ListBox		
+lblDetail	Label	Choose a subject.	

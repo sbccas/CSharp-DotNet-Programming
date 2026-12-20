@@ -1,0 +1,38 @@
+id: p3-26
+number: P3.26
+title: "Login check with ErrorProvider"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Validate a user name and password, marking wrong fields with an ErrorProvider. This practises validation only and is not a secure login system."
+objectives:
+  - "Show field errors with ErrorProvider."
+  - "Limit failed attempts."
+requirements:
+  - "Sample values only: user demo, password pass123."
+  - "After three failures the button is disabled."
+  - "No real passwords are stored or sent."
+approach:
+  - "Lay out the form: two boxes, a Sign in button and a result label, with error icons beside the boxes."
+  - "btnSignIn, Click: Check empty fields, then the sample values, and count failures."
+explanation: "ErrorProvider shows an icon beside a control; an empty message removes it. Real systems never keep a password in the program text; they compare a salted hash on a server, which is outside this unit."
+commonMistakes:
+  - "Treating this practice form as real security."
+  - "Leaving an old error icon after the field has been filled."
+variations:
+  - "Validate in the Validating event."
+  - "Add a show password check box."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/LoginCheckWithErrorProvider.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,7 @@
+Result 1: 2 columns (DepartmentId, DepartmentName)
+  1 - Information Technology
+  2 - Computer Applications
+  3 - Commerce
+Result 2: 2 columns (AccountId, Holder)
+  1 - Student wallet: Asha
+  2 - Library account

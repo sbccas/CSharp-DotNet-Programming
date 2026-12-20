@@ -1,0 +1,21 @@
+---
+import { withBase } from '../../lib/base';
+import { unitSlug, type Unit } from '../../lib/syllabus';
+import { unitSummary } from '../../lib/syllabus';
+import { describeProgress } from '../../lib/status';
+const { unit } = Astro.props as { unit: Unit };
+const s = unitSummary(unit);
+---
+
+<article class="group relative flex flex-col rounded-card border border-line bg-surface p-5 shadow-sm transition hover:border-primary/50 hover:shadow-md">
+  <p class="text-xs font-semibold tracking-wider text-primary uppercase">Unit {unit.number}</p>
+  <h3 class="mt-1.5 text-lg leading-snug font-semibold text-ink">
+    <a href={withBase(`${unitSlug(unit.number)}/`)} class="text-ink no-underline after:absolute after:inset-0 after:content-['']">
+      {unit.officialTitle}
+    </a>
+  </h3>
+  <p class="mt-3 text-sm text-muted">
+    <strong class="font-semibold text-ink">{unit.topics.length}</strong> official topics
+  </p>
+  <p class="mt-auto pt-4 text-xs text-muted">{describeProgress(s)}</p>
+</article>

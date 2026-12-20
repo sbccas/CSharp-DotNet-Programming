@@ -1,0 +1,6 @@
+(form)	Form	Student information	
+txtRoll	TextBox		(form)
+txtName	TextBox		(form)
+txtCity	TextBox		(form)
+btnShow	Button	Show	(form)
+lblResult	Label		(form)

@@ -1,0 +1,4 @@
+Units used: 0
+Energy charge: Rs. 0.00
+Fixed charge:  Rs. 60.00
+Total bill:    Rs. 60.00

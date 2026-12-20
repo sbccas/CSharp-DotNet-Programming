@@ -1,0 +1,10 @@
+Loaded sample: True
+File label: notes.txt
+Status: Loaded 15 characters.
+Loaded a .exe name: False
+Status: Only .txt and .csv files are read by this program.
+Loaded a missing file: False
+Status: The file was not found.
+Dialog title: Open a text file
+Status after Cancel: Open cancelled. Nothing changed.
+Content kept: Unit 4: dialogs

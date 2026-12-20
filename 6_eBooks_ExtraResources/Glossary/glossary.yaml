@@ -1,0 +1,377 @@
+# Canonical course glossary (draft). One definition per term; every resource links here.
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"
+terms:
+  - term: ".NET"
+    topic: c403-u1-t01
+    definition: "A free, cross-platform development platform from Microsoft for building applications."
+  - term: ".NET Core"
+    topic: c403-u1-t01
+    definition: "The cross-platform generation of .NET that later versions, named simply .NET, continue."
+  - term: "Framework class library"
+    topic: c403-u1-t01
+    definition: "The .NET Framework term for the whole class library supplied with it. Its core part is the Base Class Library (BCL)."
+  - term: "SDK"
+    topic: c403-u1-t01
+    definition: "Software development kit: the compiler and tools needed to build programs."
+  - term: "Runtime"
+    topic: c403-u1-t01
+    definition: "The software needed to run a built program."
+  - term: "Cross-platform"
+    topic: c403-u1-t02
+    definition: "Able to run on more than one operating system."
+  - term: "NuGet"
+    topic: c403-u1-t02
+    definition: "The package system through which .NET libraries are shared."
+  - term: "CLR"
+    topic: c403-u1-t03
+    definition: "Common Language Runtime: the engine that runs managed code and provides its services."
+  - term: "Managed code"
+    topic: c403-u1-t03
+    definition: "Code that runs under the control of the CLR."
+  - term: "Garbage collector"
+    topic: c403-u1-t03
+    definition: "The CLR service that frees memory of objects that can no longer be reached."
+  - term: "JIT compiler"
+    topic: c403-u1-t03
+    definition: "Compiles intermediate code into machine code while the program runs."
+  - term: "CTS"
+    topic: c403-u1-t04
+    definition: "Common Type System: the rules for types shared by all .NET languages."
+  - term: "Value type"
+    topic: c403-u1-t04
+    definition: "A type whose variable holds the data itself, such as int or a struct."
+  - term: "Reference type"
+    topic: c403-u1-t04
+    definition: "A type whose variable holds a reference to an object, such as a class or an array."
+  - term: "Boxing"
+    topic: c403-u1-t04
+    definition: "Copying a value type into an object on the managed heap."
+  - term: "CLS"
+    topic: c403-u1-t05
+    definition: "Common Language Specification: rules that public members follow to be usable from any .NET language."
+  - term: "CIL"
+    topic: c403-u1-t06
+    definition: "Common Intermediate Language (also called MSIL): the processor independent instructions produced by .NET compilers."
+  - term: "Metadata"
+    topic: c403-u1-t06
+    definition: "Descriptions of types and members stored inside an assembly."
+  - term: "Assembly"
+    topic: c403-u1-t07
+    definition: "The unit of deployment: a DLL or EXE holding code, metadata and a manifest."
+  - term: "Manifest"
+    topic: c403-u1-t07
+    definition: "The part of an assembly that lists its name, version and references."
+  - term: "Namespace"
+    topic: c403-u1-t08
+    definition: "A named group of related types that prevents name clashes."
+  - term: "using directive"
+    topic: c403-u1-t08
+    definition: "A line that lets a file use names of a namespace without writing it in full."
+  - term: "Class library"
+    topic: c403-u1-t09
+    definition: "A project that produces reusable types for other programs."
+  - term: "IDE"
+    topic: c403-u1-t10
+    definition: "Integrated development environment: editor, compiler and debugger in one program."
+  - term: "Solution"
+    topic: c403-u1-t10
+    definition: "A Visual Studio file that groups related projects."
+  - term: "Breakpoint"
+    topic: c403-u1-t10
+    definition: "A marked line at which the debugger pauses a program."
+  - term: "appsettings.json"
+    topic: c403-u1-t11
+    definition: "A text file that holds application settings in JSON form."
+  - term: "JSON"
+    topic: c403-u1-t11
+    definition: "A simple text format of names and values used for data and settings."
+  - term: "Data type"
+    topic: c403-u2-t01
+    definition: "The kind of value a variable can hold and the operations allowed on it."
+  - term: "Type conversion"
+    topic: c403-u2-t01
+    definition: "Changing a value from one type to another, implicitly or explicitly."
+  - term: "Cast"
+    topic: c403-u2-t01
+    definition: "An explicit conversion written with the target type in brackets."
+  - term: "Variable"
+    topic: c403-u2-t02
+    definition: "A named storage location whose value can change."
+  - term: "Scope"
+    topic: c403-u2-t02
+    definition: "The part of a program where a name can be used."
+  - term: "Constant"
+    topic: c403-u2-t03
+    definition: "A named value fixed at compile time with const."
+  - term: "readonly"
+    topic: c403-u2-t03
+    definition: "A field that can be assigned only at declaration or in a constructor."
+  - term: "Array"
+    topic: c403-u2-t04
+    definition: "A fixed-size set of elements of one type accessed by index."
+  - term: "Index"
+    topic: c403-u2-t04
+    definition: "The position of an element, counted from zero."
+  - term: "Jagged array"
+    topic: c403-u2-t04
+    definition: "An array of arrays whose rows may differ in length."
+  - term: "Control array"
+    topic: c403-u2-t05
+    definition: "A group of similar controls handled together through an array or collection."
+  - term: "Collection"
+    topic: c403-u2-t06
+    definition: "An object that holds many items and can grow or shrink."
+  - term: "Generic"
+    topic: c403-u2-t06
+    definition: "A type or method that works with a type chosen by the caller, such as List of int."
+  - term: "Method"
+    topic: c403-u2-t07
+    definition: "A named block of code that can be called; also called a function."
+  - term: "Parameter"
+    topic: c403-u2-t07
+    definition: "A variable listed by a method to receive a value."
+  - term: "Argument"
+    topic: c403-u2-t07
+    definition: "The value given to a parameter in a call."
+  - term: "Recursion"
+    topic: c403-u2-t07
+    definition: "A method calling itself to solve a smaller part of a problem."
+  - term: "Overloading"
+    topic: c403-u2-t07
+    definition: "Several methods of one name with different parameter lists."
+  - term: "Loop"
+    topic: c403-u2-t08
+    definition: "A statement that repeats a block while a condition holds or for each item."
+  - term: "switch"
+    topic: c403-u2-t08
+    definition: "A statement or expression that chooses among cases."
+  - term: "Exception"
+    topic: c403-u2-t08
+    definition: "An object that reports an error and can be caught with try and catch."
+  - term: "Class"
+    topic: c403-u2-t07
+    definition: "A description from which objects are made, holding data and behaviour."
+  - term: "Object"
+    topic: c403-u2-t07
+    definition: "One instance of a class."
+  - term: "Encapsulation"
+    topic: c403-u2-t07
+    definition: "Keeping data private and offering controlled access to it."
+  - term: "Inheritance"
+    topic: c403-u2-t07
+    definition: "Building a class from an existing class."
+  - term: "Polymorphism"
+    topic: c403-u2-t07
+    definition: "One call giving different behaviour according to the object."
+  - term: "Interface"
+    topic: c403-u2-t07
+    definition: "A list of members that a class promises to provide."
+  - term: "Form"
+    topic: c403-u3-t01
+    definition: "A window of a Windows Forms application."
+  - term: "Control"
+    topic: c403-u3-t01
+    definition: "A visual or non-visual component placed on a form."
+  - term: "Property"
+    topic: c403-u3-t01
+    definition: "A named setting of an object that can be read or changed."
+  - term: "Event"
+    topic: c403-u3-t01
+    definition: "A notice that something happened, to which code can respond."
+  - term: "Event handler"
+    topic: c403-u3-t01
+    definition: "The method that runs when an event is raised."
+  - term: "Modal dialog"
+    topic: c403-u3-t01
+    definition: "A window that must be closed before the program's other windows can be used."
+  - term: "Designer"
+    topic: c403-u3-t01
+    definition: "The visual editor of forms in Visual Studio."
+  - term: "TextBox"
+    topic: c403-u3-t02
+    definition: "A control for entering and editing text."
+  - term: "Label"
+    topic: c403-u3-t03
+    definition: "A control that shows text the user does not edit."
+  - term: "Button"
+    topic: c403-u3-t04
+    definition: "A control that performs an action when clicked."
+  - term: "ListBox"
+    topic: c403-u3-t05
+    definition: "A control showing a list from which items can be selected."
+  - term: "ComboBox"
+    topic: c403-u3-t06
+    definition: "A control combining a text box with a drop-down list."
+  - term: "CheckBox"
+    topic: c403-u3-t07
+    definition: "A control for an independent yes or no choice."
+  - term: "PictureBox"
+    topic: c403-u3-t08
+    definition: "A control that displays an image."
+  - term: "RadioButton"
+    topic: c403-u3-t09
+    definition: "A control for one choice out of a group."
+  - term: "LinkLabel"
+    topic: c403-u3-t10
+    definition: "A label that behaves as a hyperlink."
+  - term: "ScrollBar"
+    topic: c403-u3-t11
+    definition: "A control for choosing a position or value by scrolling."
+  - term: "Timer"
+    topic: c403-u3-t12
+    definition: "A component that raises an event at regular intervals."
+  - term: "Panel"
+    topic: c403-u3-t13
+    definition: "A container that groups controls and can scroll."
+  - term: "ListView"
+    topic: c403-u3-t14
+    definition: "A control showing items with several views, including columns."
+  - term: "TreeView"
+    topic: c403-u3-t15
+    definition: "A control showing items as an expandable hierarchy."
+  - term: "User control"
+    topic: c403-u3-t18
+    definition: "A reusable control composed of other controls."
+  - term: "MessageBox"
+    topic: c403-u3-t19
+    definition: "A small standard window that shows a message and returns the button pressed."
+  - term: "OpenFileDialog"
+    topic: c403-u4-t01
+    definition: "A standard window for choosing a file to open."
+  - term: "SaveFileDialog"
+    topic: c403-u4-t02
+    definition: "A standard window for choosing where to save a file."
+  - term: "FontDialog"
+    topic: c403-u4-t03
+    definition: "A standard window for choosing a font."
+  - term: "ColorDialog"
+    topic: c403-u4-t04
+    definition: "A standard window for choosing a colour."
+  - term: "PrintDocument"
+    topic: c403-u4-t05
+    definition: "The object that draws the pages to be printed."
+  - term: "MenuStrip"
+    topic: c403-u4-t06
+    definition: "The menu bar control of a form."
+  - term: "Context menu"
+    topic: c403-u4-t06
+    definition: "A menu that appears on right click for a particular control."
+  - term: "Shortcut key"
+    topic: c403-u4-t06
+    definition: "A key combination that runs a command directly."
+  - term: "ToolStrip"
+    topic: c403-u4-t07
+    definition: "A toolbar holding buttons and other items."
+  - term: "StatusStrip"
+    topic: c403-u4-t08
+    definition: "A bar, usually at the bottom, that shows the state of the application."
+  - term: "FlowLayoutPanel"
+    topic: c403-u4-t09
+    definition: "A container that places controls one after another."
+  - term: "SplitContainer"
+    topic: c403-u4-t11
+    definition: "A container with two panels and a movable divider."
+  - term: "TabControl"
+    topic: c403-u4-t12
+    definition: "A control showing one of several pages chosen by tabs."
+  - term: "TableLayoutPanel"
+    topic: c403-u4-t13
+    definition: "A container that arranges controls in rows and columns."
+  - term: "Docking"
+    topic: c403-u4-t13
+    definition: "Fixing a control to an edge of its container or filling it."
+  - term: "Anchoring"
+    topic: c403-u4-t13
+    definition: "Keeping a control at a fixed distance from chosen edges while resizing."
+  - term: "ADO.NET"
+    topic: c403-u5-t01
+    definition: "The .NET classes for connecting to data sources and working with their data."
+  - term: "Connected architecture"
+    topic: c403-u5-t01
+    definition: "Data access that keeps the connection open while rows are read."
+  - term: "Disconnected architecture"
+    topic: c403-u5-t01
+    definition: "Data access that works on a copy in memory after the connection is closed."
+  - term: "Data provider"
+    topic: c403-u5-t02
+    definition: "The set of classes that talk to one kind of data source."
+  - term: "Connection string"
+    topic: c403-u5-t03
+    definition: "The text that tells where the data source is and how to sign in."
+  - term: "Connection pooling"
+    topic: c403-u5-t03
+    definition: "Reusing closed connections instead of creating new ones."
+  - term: "Windows authentication"
+    topic: c403-u5-t03
+    definition: "Signing in to SQL Server with the current Windows account."
+  - term: "Command"
+    topic: c403-u5-t04
+    definition: "An object holding an SQL statement or procedure name to run."
+  - term: "Parameter (SQL)"
+    topic: c403-u5-t04
+    definition: "A typed value sent separately from the SQL text."
+  - term: "SQL injection"
+    topic: c403-u5-t04
+    definition: "An attack in which typed text changes the meaning of an SQL statement."
+  - term: "CRUD"
+    topic: c403-u5-t04
+    definition: "Create, read, update and delete: the four basic data operations."
+  - term: "Transaction"
+    topic: c403-u5-t04
+    definition: "A group of changes that all succeed or all fail."
+  - term: "Commit"
+    topic: c403-u5-t04
+    definition: "Make the changes of a transaction permanent."
+  - term: "Rollback"
+    topic: c403-u5-t04
+    definition: "Undo the changes of a transaction."
+  - term: "DataReader"
+    topic: c403-u5-t05
+    definition: "A fast, forward-only, read-only view of query results."
+  - term: "DataAdapter"
+    topic: c403-u5-t06
+    definition: "The bridge that fills a DataSet and saves its changes."
+  - term: "SQL Server"
+    topic: c403-u5-t07
+    definition: "Microsoft's relational database server."
+  - term: "LocalDB"
+    topic: c403-u5-t07
+    definition: "A small on-demand edition of SQL Server for development."
+  - term: "Primary key"
+    topic: c403-u5-t07
+    definition: "The column or columns that identify each row uniquely."
+  - term: "Foreign key"
+    topic: c403-u5-t07
+    definition: "A column whose values must exist as keys in another table."
+  - term: "Constraint"
+    topic: c403-u5-t07
+    definition: "A rule the database enforces on data."
+  - term: "OLE DB"
+    topic: c403-u5-t08
+    definition: "A Windows interface for reaching many kinds of data source."
+  - term: "DataSet"
+    topic: c403-u5-t09
+    definition: "An in-memory set of tables and relations."
+  - term: "DataTable"
+    topic: c403-u5-t09
+    definition: "One in-memory table of columns and rows."
+  - term: "RowState"
+    topic: c403-u5-t09
+    definition: "Whether a row has been added, modified, deleted or left unchanged."
+  - term: "DataGridView"
+    topic: c403-u5-t10
+    definition: "The grid control that shows data in rows and columns."
+  - term: "Data binding"
+    topic: c403-u5-t11
+    definition: "A connection between data and controls that keeps them in step."
+  - term: "BindingSource"
+    topic: c403-u5-t11
+    definition: "A component between data and controls that keeps the current position."
+  - term: "Stored procedure"
+    topic: c403-u5-t13
+    definition: "A named group of SQL statements saved in the database."
+  - term: "Output parameter"
+    topic: c403-u5-t13
+    definition: "A parameter whose value the procedure sets for the caller."

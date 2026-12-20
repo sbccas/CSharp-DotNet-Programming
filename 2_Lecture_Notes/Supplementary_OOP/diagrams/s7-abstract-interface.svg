@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-labelledby="s7-abstract-interface-title s7-abstract-interface-desc">
+<title id="s7-abstract-interface-title">An abstract class and an interface</title>
+<desc id="s7-abstract-interface-desc">The interface IPrintable requires Print. The abstract class Shape implements it and declares the abstract method Area. Rectangle and Circle derive from Shape and supply Area. The class Notice is not a shape and implements IPrintable directly.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="s7-abstract-interface-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="320" fill="var(--surface,#ffffff)"/>
+<rect class="dg-accent" x="270" y="16" width="220" height="62" rx="10"/>
+<text class="dg-t dg-b" x="380" y="43.5" text-anchor="middle">interface IPrintable</text>
+<text class="dg-t dg-s dg-m" x="380" y="61.5" text-anchor="middle">Print()</text>
+<rect class="dg-primary" x="60" y="130" width="300" height="70" rx="10"/>
+<text class="dg-t dg-b" x="210" y="161.5" text-anchor="middle">abstract class Shape</text>
+<text class="dg-t dg-s dg-m" x="210" y="179.5" text-anchor="middle">Print(), abstract Area()</text>
+<rect class="dg-box" x="520" y="130" width="200" height="70" rx="10"/>
+<text class="dg-t dg-b" x="620" y="161.5" text-anchor="middle">class Notice</text>
+<text class="dg-t dg-s dg-m" x="620" y="179.5" text-anchor="middle">Print()</text>
+<rect class="dg-secondary" x="20" y="248" width="180" height="56" rx="10"/>
+<text class="dg-t dg-b" x="110" y="272.5" text-anchor="middle">Rectangle</text>
+<text class="dg-t dg-s dg-m" x="110" y="290.5" text-anchor="middle">override Area()</text>
+<rect class="dg-secondary" x="230" y="248" width="180" height="56" rx="10"/>
+<text class="dg-t dg-b" x="320" y="272.5" text-anchor="middle">Circle</text>
+<text class="dg-t dg-s dg-m" x="320" y="290.5" text-anchor="middle">override Area()</text>
+<path class="dg-line" d="M110 246 L160 204" marker-end="url(#s7-abstract-interface-arrow)"/>
+<path class="dg-line" d="M320 246 L270 204" marker-end="url(#s7-abstract-interface-arrow)"/>
+<path class="dg-line" d="M240 128 L320 82" marker-end="url(#s7-abstract-interface-arrow)"/>
+<path class="dg-line" d="M600 128 L450 82" marker-end="url(#s7-abstract-interface-arrow)"/>
+<text class="dg-t dg-s" x="215" y="108" text-anchor="middle">implements</text>
+<text class="dg-t dg-s" x="590" y="102" text-anchor="middle">implements</text>
+<text class="dg-t dg-s" x="215" y="230" text-anchor="middle">is a</text>
+</svg>

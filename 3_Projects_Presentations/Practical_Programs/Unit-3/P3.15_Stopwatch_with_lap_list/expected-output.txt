@@ -1,0 +1,4 @@
+Lap enabled before start: False
+Stopped time holds: True
+Laps: 2
+After reset: 00:00.0, laps 0

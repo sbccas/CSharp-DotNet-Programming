@@ -1,0 +1,3 @@
+Commerce (id 3): Kiran Modi, Meena Joshi
+Computer Applications (id 2): Imran Khan, Neha Desai
+Information Technology (id 1): Asha Patel, Ravi Shah

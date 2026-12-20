@@ -1,0 +1,4 @@
+Invalid: Enter 1 to 3600 seconds
+Started: Remaining: 3, progress 0 of 3
+Finished: Time is up, progress 3 of 3
+No ticks after Stop: True

@@ -1,0 +1,5 @@
+(form)	Form	Sign in (practice)	
+txtUser	TextBox		(form)
+txtPass	TextBox		(form)
+btnSignIn	Button	Sign in	(form)
+lblResult	Label		(form)

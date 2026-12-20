@@ -1,0 +1,6 @@
+(form)	Form	Grade calculator	
+txtMarks0	TextBox		(form)
+txtMarks1	TextBox		(form)
+txtMarks2	TextBox		(form)
+btnCalculate	Button	Calculate	(form)
+lblResult	Label		(form)

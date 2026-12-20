@@ -1,0 +1,23 @@
+(form)	Form	Untitled - Editor	
+txtText	TextBox		(form)
+tools	ToolStrip		(form)
+tsbNew	ToolStripButton	New	tools
+tsbOpen	ToolStripButton	Open	tools
+tsbSave	ToolStripButton	Save	tools
+tsbCut	ToolStripButton	Cut	tools
+tsbCopy	ToolStripButton	Copy	tools
+tsbPaste	ToolStripButton	Paste	tools
+menu	MenuStrip		(form)
+mnuNew	ToolStripMenuItem	New	menu
+mnuOpen	ToolStripMenuItem	Open...	menu
+mnuSave	ToolStripMenuItem	Save	menu
+mnuSaveAs	ToolStripMenuItem	Save As...	menu
+mnuExit	ToolStripMenuItem	Exit	menu
+mnuCut	ToolStripMenuItem	Cut	menu
+mnuCopy	ToolStripMenuItem	Copy	menu
+mnuPaste	ToolStripMenuItem	Paste	menu
+mnuFont	ToolStripMenuItem	Font...	menu
+mnuColour	ToolStripMenuItem	Text colour...	menu
+status	StatusStrip		(form)
+lblMessage	ToolStripStatusLabel	Ready	status
+lblCount	ToolStripStatusLabel	0 characters, 1 line	status

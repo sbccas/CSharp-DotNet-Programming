@@ -1,0 +1,38 @@
+id: p4-07
+number: P4.07
+title: "Marks list printer"
+unit: 4
+topics:
+  - c403-u4-t05
+difficulty: advanced
+projectType: winforms
+problem: "Print a list of names and marks over as many pages as needed, with PrintDialog and PrintDocument."
+objectives:
+  - "Draw text in the PrintPage event."
+  - "Use HasMorePages for long lists."
+requirements:
+  - "Each page holds 25 lines."
+  - "Cancel prints nothing."
+  - "The automated check draws the pages in memory without a printer."
+approach:
+  - "Lay out the form: a list of marks, a Print button and a status label."
+  - "btnPrint, Click: Show PrintDialog and print after OK."
+  - "document, PrintPage: Draw the next lines and say whether more pages follow."
+explanation: "PrintPage is raised once for every page. The field next remembers where the following page starts, and BeginPrint resets it so that printing a second time starts from the first line."
+commonMistakes:
+  - "Not resetting the position before a second print."
+  - "Forgetting HasMorePages, so only the first page appears."
+variations:
+  - "Add a title and page number on each page."
+  - "Show a PrintPreviewDialog."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MarksListPrinter.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

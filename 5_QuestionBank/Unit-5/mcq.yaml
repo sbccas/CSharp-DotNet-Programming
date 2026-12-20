@@ -1,0 +1,1204 @@
+# Unit 5 practice MCQs (draft) - Course 403 C#.NET
+# Original practice questions written for this course. They are NOT previous-year university questions.
+# Answers are deliberately absent: the answer key is kept in _private/ (git-ignored, never published).
+# In code samples, connectionString points to the CS403_ practice database made by Unit-5/_database/school-setup.sql.
+# Schema: docs/CONTENT_GUIDELINES.md section 7. Validated by website/scripts/validate-notes.mjs.
+unit: 5
+status: draft
+containsAnswers: false
+questions:
+  - id: u5-q001
+    topic: c403-u5-t01
+    type: single
+    difficulty: easy
+    question: "What does ADO.NET provide to a .NET program?"
+    options:
+      - "A language for designing forms"
+      - "A replacement for SQL Server"
+      - "Classes for connecting to data sources and working with their data"
+      - "A compiler for stored procedures"
+  - id: u5-q002
+    topic: c403-u5-t01
+    type: single
+    difficulty: easy
+    question: "Which statement describes disconnected access?"
+    options:
+      - "The program reads one row at a time while connected"
+      - "The database is stored inside the form"
+      - "Commands run without any connection ever"
+      - "Data is copied into memory and used after the connection is closed"
+  - id: u5-q003
+    topic: c403-u5-t01
+    type: single
+    difficulty: moderate
+    question: "A report must show 50,000 rows once, from first to last, and never edit them. Which approach suits it best?"
+    options:
+      - "A DataSet filled by a DataAdapter"
+      - "A DataReader over an open connection"
+      - "A separate connection for every row"
+      - "A BindingSource with no data source"
+  - id: u5-q004
+    topic: c403-u5-t01
+    type: single
+    difficulty: moderate
+    question: "A clerk edits many rows on screen for several minutes and then saves them together. Which design suits this?"
+    options:
+      - "Fill a DataTable, close the connection, edit, then call Update"
+      - "Keep a DataReader open while the clerk edits"
+      - "Open one connection per key press"
+      - "Hold a transaction open while the clerk types"
+  - id: u5-q005
+    topic: c403-u5-t01
+    type: true-false
+    difficulty: easy
+    question: "In connected access the connection must remain open while a DataReader is being read."
+    options:
+      - "True"
+      - "False"
+  - id: u5-q006
+    topic: c403-u5-t01
+    type: single
+    difficulty: moderate
+    question: "Which of these is part of a data provider rather than of the disconnected model?"
+    options:
+      - "DataSet"
+      - "DataRelation"
+      - "DataTable"
+      - "Command"
+  - id: u5-q007
+    topic: c403-u5-t01
+    type: single
+    difficulty: moderate
+    question: "Why can the same DataSet code work with data from SQL Server or from Access?"
+    options:
+      - "Both use the same connection string"
+      - "A DataSet converts Access files to SQL Server"
+      - "A DataSet does not depend on any particular provider"
+      - "All providers use the SqlCommand class"
+  - id: u5-q008
+    topic: c403-u5-t01
+    type: multiple
+    difficulty: challenging
+    question: "Which TWO are advantages of the disconnected model?"
+    options:
+      - "Server connections are held only briefly"
+      - "Data is always the newest on the server"
+      - "Data can be viewed and edited while offline"
+      - "No memory is needed on the client"
+  - id: u5-q009
+    topic: c403-u5-t02
+    type: single
+    difficulty: easy
+    question: "Which object sends an SQL statement to the database?"
+    options:
+      - "DataSet"
+      - "Command"
+      - "DataView"
+      - "BindingSource"
+  - id: u5-q010
+    topic: c403-u5-t02
+    type: single
+    difficulty: easy
+    question: "Which object is the bridge between a DataSet and the database?"
+    options:
+      - "DataAdapter"
+      - "DataReader"
+      - "DataColumn"
+      - "DataRelation"
+  - id: u5-q011
+    topic: c403-u5-t02
+    type: single
+    difficulty: moderate
+    question: "Which list names the four core objects of a data provider?"
+    options:
+      - "Connection, DataSet, DataTable, DataRow"
+      - "Command, DataView, DataGrid, BindingSource"
+      - "Connection, Command, DataReader, DataAdapter"
+      - "DataSet, DataReader, Form, Control"
+  - id: u5-q012
+    topic: c403-u5-t02
+    type: single
+    difficulty: moderate
+    question: "A program needs only the number of students. Which objects are enough?"
+    options:
+      - "DataAdapter and DataSet"
+      - "DataTable and DataView"
+      - "BindingSource and DataGridView"
+      - "Connection and Command"
+  - id: u5-q013
+    topic: c403-u5-t02
+    type: single
+    difficulty: easy
+    question: "Which namespace holds DataSet and DataTable?"
+    options:
+      - "System.Data"
+      - "System.Windows.Forms"
+      - "System.IO"
+      - "System.Text"
+  - id: u5-q014
+    topic: c403-u5-t02
+    type: single
+    difficulty: moderate
+    question: "Which class is the base of SqlConnection and OleDbConnection?"
+    options:
+      - "DataSet"
+      - "DbConnection"
+      - "Component only, with no common data class"
+      - "SqlCommand"
+  - id: u5-q015
+    topic: c403-u5-t02
+    type: true-false
+    difficulty: moderate
+    question: "A DataSet keeps its own connection to the database."
+    options:
+      - "True"
+      - "False"
+  - id: u5-q016
+    topic: c403-u5-t02
+    type: single
+    difficulty: challenging
+    question: "A method must close the connection and release the command even if an exception occurs. What is the usual C# way?"
+    options:
+      - "Set them to null at the end"
+      - "Call GC.Collect after the query"
+      - "Put the query in a finally block"
+      - "Declare both with using"
+  - id: u5-q017
+    topic: c403-u5-t03
+    type: single
+    difficulty: easy
+    question: "Which property tells whether a connection is open?"
+    options:
+      - "Status"
+      - "State"
+      - "IsConnected"
+      - "Mode"
+  - id: u5-q018
+    topic: c403-u5-t03
+    type: single
+    difficulty: easy
+    question: "What is stored in a connection string?"
+    options:
+      - "Where the server is, which database to use and how to sign in"
+      - "The SQL statements of the program"
+      - "The rows of a table"
+      - "The design of the form"
+  - id: u5-q019
+    topic: c403-u5-t03
+    type: single
+    difficulty: moderate
+    question: "Which connection string setting signs in with the current Windows account?"
+    options:
+      - "Persist Security Info=True"
+      - "Pooling=False"
+      - "Integrated Security=True"
+      - "User ID=windows"
+  - id: u5-q020
+    topic: c403-u5-t03
+    type: single
+    difficulty: moderate
+    question: "A team finds a database password written in the source code. What is the best change?"
+    options:
+      - "Write the password backwards in the code"
+      - "Use Windows authentication, or read the setting from a protected place outside the source"
+      - "Put the password in a label on the form"
+      - "Commit the file only on Fridays"
+  - id: u5-q021
+    topic: c403-u5-t03
+    type: single
+    difficulty: moderate
+    question: "What does Close do for a pooled SqlConnection?"
+    options:
+      - "Deletes the database"
+      - "Stops the SQL Server service"
+      - "Returns the connection to the pool"
+      - "Discards the connection string"
+  - id: u5-q022
+    topic: c403-u5-t03
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      Console.Write(connection.State + " ");
+      connection.Open();
+      Console.Write(connection.State + " ");
+      connection.Close();
+      Console.WriteLine(connection.State);
+    options:
+      - "Open Open Closed"
+      - "Closed Open Open"
+      - "Closed Closed Closed"
+      - "Closed Open Closed"
+  - id: u5-q023
+    topic: c403-u5-t03
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      var builder = new SqlConnectionStringBuilder("Server=DemoServer;Database=Stats;Integrated Security=True");
+      Console.WriteLine(builder.InitialCatalog);
+    options:
+      - "Stats"
+      - "Data Source=Stats"
+      - "127"
+      - "Initial Catalog"
+  - id: u5-q024
+    topic: c403-u5-t03
+    type: single
+    difficulty: challenging
+    question: "Login succeeds on a developer's PC but a student PC reports that the server was not found. What should be checked first?"
+    options:
+      - "The names of the columns in the SELECT"
+      - "The font of the DataGridView"
+      - "The server name in the connection string and that the server is running and reachable"
+      - "The Semester check constraint"
+  - id: u5-q025
+    topic: c403-u5-t04
+    type: single
+    difficulty: easy
+    question: "Which method is used for INSERT, UPDATE and DELETE?"
+    options:
+      - "ExecuteScalar"
+      - "ExecuteReader"
+      - "Fill"
+      - "ExecuteNonQuery"
+  - id: u5-q026
+    topic: c403-u5-t04
+    type: single
+    difficulty: easy
+    question: "Which method returns a single value such as a count?"
+    options:
+      - "ExecuteNonQuery"
+      - "ExecuteScalar"
+      - "Read"
+      - "AcceptChanges"
+  - id: u5-q027
+    topic: c403-u5-t04
+    type: single
+    difficulty: moderate
+    question: "Why are parameters preferred to joining text into SQL?"
+    options:
+      - "The value is sent as data and cannot change the meaning of the statement"
+      - "They make the table smaller"
+      - "They remove the need for a connection"
+      - "They let SQL run in the browser"
+  - id: u5-q028
+    topic: c403-u5-t04
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("UPDATE dbo.Student SET Marks = Marks WHERE Semester = @s", connection);
+      command.Parameters.AddWithValue("@s", 4);
+      connection.Open();
+      Console.WriteLine(command.ExecuteNonQuery());
+    options:
+      - "2"
+      - "3"
+      - "6"
+      - "1"
+  - id: u5-q029
+    topic: c403-u5-t04
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("SELECT Marks FROM dbo.Student WHERE RollNo = 104", connection);
+      connection.Open();
+      object? value = command.ExecuteScalar();
+      Console.WriteLine(value is null ? "null" : value is DBNull ? "DBNull" : value.ToString());
+    options:
+      - "null"
+      - "0"
+      - "DBNull"
+      - "NULL"
+  - id: u5-q030
+    topic: c403-u5-t04
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("SELECT Marks FROM dbo.Student WHERE RollNo = 999", connection);
+      connection.Open();
+      object? value = command.ExecuteScalar();
+      Console.WriteLine(value is null ? "null" : value is DBNull ? "DBNull" : value.ToString());
+    options:
+      - "null"
+      - "DBNull"
+      - "0"
+      - "An empty line"
+  - id: u5-q031
+    topic: c403-u5-t04
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("SELECT * FROM dbo.Student", connection);
+      connection.Open();
+      Console.WriteLine(command.ExecuteNonQuery());
+    options:
+      - "6"
+      - "0"
+      - "1"
+      - "-1"
+  - id: u5-q032
+    topic: c403-u5-t04
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("SELECT COUNT(Marks) FROM dbo.Student", connection);
+      connection.Open();
+      Console.WriteLine(command.ExecuteScalar());
+    options:
+      - "5"
+      - "6"
+      - "4"
+      - "0"
+  - id: u5-q033
+    topic: c403-u5-t05
+    type: single
+    difficulty: easy
+    question: "Which method moves a DataReader to the next row?"
+    options:
+      - "Next"
+      - "MoveNext"
+      - "Fill"
+      - "Read"
+  - id: u5-q034
+    topic: c403-u5-t05
+    type: single
+    difficulty: easy
+    question: "Which description of a DataReader is correct?"
+    options:
+      - "Editable and disconnected"
+      - "Forward only and read only"
+      - "Random access in memory"
+      - "Saved to disk automatically"
+  - id: u5-q035
+    topic: c403-u5-t05
+    type: single
+    difficulty: moderate
+    question: "A loop calls reader[\"FullName\"] before calling Read. What happens?"
+    options:
+      - "The first name is returned"
+      - "An empty string is returned"
+      - "An InvalidOperationException, because the reader is before the first row"
+      - "The last name is returned"
+  - id: u5-q036
+    topic: c403-u5-t05
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("SELECT FullName FROM dbo.Student WHERE City = N'Valsad'", connection);
+      connection.Open();
+      using SqlDataReader reader = command.ExecuteReader();
+      Console.WriteLine(reader.HasRows);
+    options:
+      - "True"
+      - "False"
+      - "0"
+      - "Null"
+  - id: u5-q037
+    topic: c403-u5-t05
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      connection.Open();
+      using var first = new SqlCommand("SELECT FullName FROM dbo.Student", connection);
+      using SqlDataReader reader = first.ExecuteReader();
+      reader.Read();
+      using var second = new SqlCommand("SELECT COUNT(*) FROM dbo.Department", connection);
+      try { Console.WriteLine(second.ExecuteScalar()); }
+      catch (Exception ex) { Console.WriteLine(ex.GetType().Name); }
+    options:
+      - "3"
+      - "SqlException"
+      - "6"
+      - "InvalidOperationException"
+  - id: u5-q038
+    topic: c403-u5-t05
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("SELECT Marks FROM dbo.Student WHERE RollNo = 104", connection);
+      connection.Open();
+      using SqlDataReader reader = command.ExecuteReader();
+      reader.Read();
+      try { Console.WriteLine(reader.GetDecimal(0)); }
+      catch (Exception ex) { Console.WriteLine(ex.GetType().Name); }
+    options:
+      - "SqlNullValueException"
+      - "0"
+      - "NULL"
+      - "InvalidCastException"
+  - id: u5-q039
+    topic: c403-u5-t05
+    type: single
+    difficulty: moderate
+    question: "Which method checks a column for NULL before reading it?"
+    options:
+      - "IsEmpty"
+      - "HasValue"
+      - "IsDBNull"
+      - "IsClosed"
+  - id: u5-q040
+    topic: c403-u5-t05
+    type: single
+    difficulty: challenging
+    question: "A method returns an open SqlDataReader and the caller closes it. Which option makes closing the reader also close the connection?"
+    options:
+      - "CommandBehavior.SingleRow"
+      - "CommandBehavior.CloseConnection"
+      - "CommandType.Text"
+      - "MultipleActiveResultSets=True"
+  - id: u5-q041
+    topic: c403-u5-t06
+    type: single
+    difficulty: easy
+    question: "Which DataAdapter method copies rows into a DataTable?"
+    options:
+      - "Update"
+      - "Read"
+      - "Open"
+      - "Fill"
+  - id: u5-q042
+    topic: c403-u5-t06
+    type: single
+    difficulty: easy
+    question: "Which DataAdapter method sends changed rows to the database?"
+    options:
+      - "Fill"
+      - "AcceptChanges"
+      - "Update"
+      - "Refresh"
+  - id: u5-q043
+    topic: c403-u5-t06
+    type: single
+    difficulty: moderate
+    question: "Which object can generate the insert, update and delete commands of an adapter for a single table?"
+    options:
+      - "SqlCommandBuilder"
+      - "SqlConnectionStringBuilder"
+      - "BindingNavigator"
+      - "DataViewManager"
+  - id: u5-q044
+    topic: c403-u5-t06
+    type: single
+    difficulty: moderate
+    question: "Update fails because the adapter has no UpdateCommand. The SELECT reads one table with a primary key. What is the simplest fix?"
+    options:
+      - "Call AcceptChanges first"
+      - "Create a SqlCommandBuilder for the adapter"
+      - "Open the connection twice"
+      - "Change the DataTable name"
+  - id: u5-q045
+    topic: c403-u5-t06
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var adapter = new SqlDataAdapter("SELECT * FROM dbo.Student", connection);
+      var table = new DataTable();
+      int rows = adapter.Fill(table);
+      Console.WriteLine($"{rows} {connection.State}");
+    options:
+      - "6 Closed"
+      - "6 Open"
+      - "0 Closed"
+      - "5 Closed"
+  - id: u5-q046
+    topic: c403-u5-t06
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var adapter = new SqlDataAdapter("SELECT * FROM dbo.Student", connection);
+      connection.Open();
+      adapter.Fill(new DataTable());
+      Console.WriteLine(connection.State);
+    options:
+      - "Closed"
+      - "Broken"
+      - "Connecting"
+      - "Open"
+  - id: u5-q047
+    topic: c403-u5-t06
+    type: single
+    difficulty: challenging
+    question: "AcceptChanges is called on a modified table just before adapter.Update. What happens?"
+    options:
+      - "All rows are saved twice"
+      - "The database is rolled back"
+      - "Nothing is saved, because every row is now Unchanged"
+      - "The connection stays open"
+  - id: u5-q048
+    topic: c403-u5-t06
+    type: single
+    difficulty: challenging
+    question: "Two users loaded the same row. One saves first. The other then calls Update with commands made by a command builder. What happens?"
+    options:
+      - "A DBConcurrencyException, because the original values no longer match"
+      - "The second save silently wins"
+      - "Both changes are merged column by column"
+      - "The table is deleted"
+  - id: u5-q049
+    topic: c403-u5-t07
+    type: single
+    difficulty: easy
+    question: "Which namespace holds the modern SQL Server provider?"
+    options:
+      - "System.Data.OleDb"
+      - "System.Data.Odbc"
+      - "Microsoft.Data.SqlClient"
+      - "System.Xml"
+  - id: u5-q050
+    topic: c403-u5-t07
+    type: single
+    difficulty: easy
+    question: "Which class of the SQL Server provider represents a connection?"
+    options:
+      - "OleDbConnection"
+      - "SqlConnection"
+      - "SqlDataRow"
+      - "SqlServer"
+  - id: u5-q051
+    topic: c403-u5-t07
+    type: single
+    difficulty: moderate
+    question: "System.Data.SqlClient is best described as"
+    options:
+      - "the only provider for Access"
+      - "a tool that designs tables"
+      - "the newest provider"
+      - "the older SQL Server provider, kept for existing programs"
+  - id: u5-q052
+    topic: c403-u5-t07
+    type: single
+    difficulty: moderate
+    question: "A new program fails to open a local practice server with a certificate error. Which statement is correct?"
+    options:
+      - "The provider cannot connect to local servers"
+      - "The table has no primary key"
+      - "The DataSet is too large"
+      - "The newer provider encrypts by default, so the certificate must be trusted or the setting chosen knowingly"
+  - id: u5-q053
+    topic: c403-u5-t07
+    type: true-false
+    difficulty: moderate
+    question: "The SQL Server provider can use named parameters such as @Roll."
+    options:
+      - "True"
+      - "False"
+  - id: u5-q054
+    topic: c403-u5-t07
+    type: single
+    difficulty: challenging
+    question: "Which is the best reason to give a parameter an explicit SqlDbType and size?"
+    options:
+      - "It makes the program run without a server"
+      - "It turns off SQL injection protection"
+      - "The server receives the intended type and does not depend on guessing from the value"
+      - "It is needed only for SELECT"
+  - id: u5-q055
+    topic: c403-u5-t07
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      using var command = new SqlCommand();
+      SqlParameter city = command.Parameters.Add("@City", SqlDbType.NVarChar, 40);
+      Console.WriteLine($"{city.SqlDbType} {city.Size}");
+    options:
+      - "NVarChar 40"
+      - "VarChar 0"
+      - "NVarChar 4000"
+      - "NText 40"
+  - id: u5-q056
+    topic: c403-u5-t07
+    type: single
+    difficulty: challenging
+    question: "Which server error number reports a broken CHECK or foreign key constraint?"
+    options:
+      - "208"
+      - "547"
+      - "18456"
+      - "4060"
+  - id: u5-q057
+    topic: c403-u5-t08
+    type: single
+    difficulty: easy
+    question: "Which namespace holds the OLE DB provider?"
+    options:
+      - "System.Data.SqlClient"
+      - "System.Data.Common.Oracle"
+      - "System.Data.OleDb"
+      - "Microsoft.Win32"
+  - id: u5-q058
+    topic: c403-u5-t08
+    type: single
+    difficulty: easy
+    question: "Which data source is often reached through OLE DB in this course?"
+    options:
+      - "A web page"
+      - "A Microsoft Access database file"
+      - "A bitmap"
+      - "A form resource"
+  - id: u5-q059
+    topic: c403-u5-t08
+    type: single
+    difficulty: moderate
+    question: "How are parameters marked in an OleDbCommand text?"
+    options:
+      - "With question marks, matched by position"
+      - "With @ names, matched by name"
+      - "With $ signs"
+      - "They are not supported"
+  - id: u5-q060
+    topic: c403-u5-t08
+    type: single
+    difficulty: challenging
+    question: "The statement is UPDATE Student SET Marks = ? WHERE RollNo = ?. The program adds the roll number first and the marks second. What is wrong?"
+    options:
+      - "The names of the parameters are too short"
+      - "OLE DB cannot update"
+      - "The connection opens twice"
+      - "The values are used in the wrong places"
+  - id: u5-q061
+    topic: c403-u5-t08
+    type: true-false
+    difficulty: moderate
+    question: "The System.Data.OleDb classes work only on Windows."
+    options:
+      - "True"
+      - "False"
+  - id: u5-q062
+    topic: c403-u5-t08
+    type: single
+    difficulty: moderate
+    question: "What does the Provider part of an OLE DB connection string choose?"
+    options:
+      - "The name of the table"
+      - "The colour of the grid"
+      - "The OLE DB driver that will read the data source"
+      - "The user's role"
+  - id: u5-q063
+    topic: c403-u5-t08
+    type: single
+    difficulty: challenging
+    question: "The program reports that the ACE provider is not registered on the local machine. What is the likely cause?"
+    options:
+      - "A provider of the same bitness (32 or 64 bit) as the program is not installed"
+      - "The SELECT has no WHERE clause"
+      - "The table has too many rows"
+      - "The DataAdapter was not disposed"
+  - id: u5-q064
+    topic: c403-u5-t08
+    type: single
+    difficulty: challenging
+    question: "A new application must use SQL Server. Which choice is preferable?"
+    options:
+      - "The OLE DB provider with the old SQLOLEDB driver"
+      - "Reading the database files directly"
+      - "A StreamReader"
+      - "Microsoft.Data.SqlClient"
+  - id: u5-q065
+    topic: c403-u5-t09
+    type: single
+    difficulty: easy
+    question: "What can a DataSet contain?"
+    options:
+      - "Only one row"
+      - "Several DataTables and the relations between them"
+      - "Only SQL text"
+      - "Only a connection"
+  - id: u5-q066
+    topic: c403-u5-t09
+    type: single
+    difficulty: easy
+    question: "Which class represents one row of a DataTable?"
+    options:
+      - "DataRow"
+      - "DataColumn"
+      - "DataReader"
+      - "DataRecordSet"
+  - id: u5-q067
+    topic: c403-u5-t09
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Name");
+      table.Rows.Add("Asha");
+      table.AcceptChanges();
+      table.Rows.Add("Ravi");
+      table.Rows[0]["Name"] = "Asha P";
+      Console.WriteLine($"{table.Rows[1].RowState} {table.Rows[0].RowState}");
+    options:
+      - "Added Added"
+      - "Unchanged Modified"
+      - "Detached Added"
+      - "Added Modified"
+  - id: u5-q068
+    topic: c403-u5-t09
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Name");
+      table.Rows.Add("Asha");
+      table.AcceptChanges();
+      table.Rows.Add("Ravi");
+      table.Rows[1].Delete();
+      Console.WriteLine($"{table.Rows.Count} {table.GetChanges()?.Rows.Count ?? 0}");
+    options:
+      - "2 0"
+      - "2 1"
+      - "1 0"
+      - "1 1"
+  - id: u5-q069
+    topic: c403-u5-t09
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Name");
+      table.Rows.Add("Asha");
+      table.Rows.Add("Ravi");
+      table.AcceptChanges();
+      table.Rows[0].Delete();
+      Console.WriteLine($"{table.Rows.Count} {table.Rows[0].RowState}");
+    options:
+      - "1 Deleted"
+      - "2 Deleted"
+      - "1 Unchanged"
+      - "2 Unchanged"
+  - id: u5-q070
+    topic: c403-u5-t09
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Name");
+      table.Rows.Add("Asha");
+      table.AcceptChanges();
+      table.Rows[0]["Name"] = "Asha P";
+      Console.WriteLine($"{table.Rows[0]["Name", DataRowVersion.Original]} {table.Rows[0]["Name"]}");
+    options:
+      - "Asha P Asha P"
+      - "Asha Asha"
+      - "An error"
+      - "Asha Asha P"
+  - id: u5-q071
+    topic: c403-u5-t09
+    type: output
+    difficulty: moderate
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Semester", typeof(int));
+      foreach (int s in new[] { 4, 2, 4 }) table.Rows.Add(s);
+      var view = new DataView(table) { RowFilter = "Semester = 4" };
+      Console.WriteLine(view.Count);
+    options:
+      - "3"
+      - "2"
+      - "1"
+      - "0"
+  - id: u5-q072
+    topic: c403-u5-t09
+    type: single
+    difficulty: challenging
+    question: "Which object links a Department table to its Student rows inside a DataSet?"
+    options:
+      - "DataRelation"
+      - "DataView"
+      - "DataAdapter"
+      - "ForeignKeyConnection"
+  - id: u5-q073
+    topic: c403-u5-t10
+    type: single
+    difficulty: easy
+    question: "What does a data grid control show?"
+    options:
+      - "Only one value"
+      - "A menu"
+      - "Data as rows and columns"
+      - "A file tree"
+  - id: u5-q074
+    topic: c403-u5-t10
+    type: single
+    difficulty: moderate
+    question: "Which control replaces the old DataGrid in current .NET Windows Forms?"
+    options:
+      - "DataGridView"
+      - "DataList"
+      - "ListView only"
+      - "GridPanel"
+  - id: u5-q075
+    topic: c403-u5-t10
+    type: single
+    difficulty: easy
+    question: "Which property connects a DataGridView to its data?"
+    options:
+      - "Text"
+      - "Items"
+      - "DataMember is always required and DataSource is not"
+      - "DataSource"
+  - id: u5-q076
+    topic: c403-u5-t10
+    type: single
+    difficulty: moderate
+    question: "Which property makes a DataGridView create its columns from the data?"
+    options:
+      - "AutoSize"
+      - "AutoScroll"
+      - "AutoGenerateColumns"
+      - "AutoSizeColumnsMode"
+  - id: u5-q077
+    topic: c403-u5-t10
+    type: single
+    difficulty: moderate
+    question: "Users must look at results but never edit them in the grid. What should be set?"
+    options:
+      - "Visible = false"
+      - "ReadOnly = true, and AllowUserToAddRows = false"
+      - "Enabled = false on the form"
+      - "MultiSelect = true"
+  - id: u5-q078
+    topic: c403-u5-t10
+    type: single
+    difficulty: challenging
+    question: "A grid is bound to a DataTable. A user changes a cell and leaves the row. What has changed?"
+    options:
+      - "The DataTable, but not yet the database"
+      - "The database immediately"
+      - "Neither the table nor the database"
+      - "Only the connection string"
+  - id: u5-q079
+    topic: c403-u5-t10
+    type: single
+    difficulty: challenging
+    question: "Which event is suited to validating a cell before its new value is accepted?"
+    options:
+      - "Load"
+      - "Paint"
+      - "FormClosed"
+      - "CellValidating"
+  - id: u5-q080
+    topic: c403-u5-t10
+    type: single
+    difficulty: moderate
+    question: "The marks column must show two decimals. What is the cleanest way?"
+    options:
+      - "Change the database type to text"
+      - "Set the column's DefaultCellStyle.Format to \"0.00\""
+      - "Retype each cell after binding"
+      - "Round the values in the database every time"
+  - id: u5-q081
+    topic: c403-u5-t11
+    type: single
+    difficulty: easy
+    question: "When is design-time data binding set up?"
+    options:
+      - "Only after the program has started"
+      - "After the database is deleted"
+      - "While designing the form, using the designer and the Properties window"
+      - "By the end user in the grid"
+  - id: u5-q082
+    topic: c403-u5-t11
+    type: single
+    difficulty: easy
+    question: "Which component is usually placed between the data and the bound controls?"
+    options:
+      - "BindingSource"
+      - "Timer"
+      - "ErrorProvider"
+      - "ImageList"
+  - id: u5-q083
+    topic: c403-u5-t11
+    type: single
+    difficulty: moderate
+    question: "Which component gives first, previous, next and last buttons for bound data?"
+    options:
+      - "MenuStrip only"
+      - "TreeView"
+      - "BindingNavigator"
+      - "ProgressBar"
+  - id: u5-q084
+    topic: c403-u5-t11
+    type: single
+    difficulty: moderate
+    question: "A form bound at design time shows no rows when it runs. Which is a likely cause?"
+    options:
+      - "The form has a title"
+      - "No code fills the data source, for example in the Load event"
+      - "The grid has columns"
+      - "The project has a Program class"
+  - id: u5-q085
+    topic: c403-u5-t11
+    type: single
+    difficulty: moderate
+    question: "Which file holds the code written by the Windows Forms designer for a form named MainForm?"
+    options:
+      - "App.config only"
+      - "MainForm.txt"
+      - "Program.json"
+      - "MainForm.Designer.cs"
+  - id: u5-q086
+    topic: c403-u5-t11
+    type: true-false
+    difficulty: moderate
+    question: "Design-time binding saves changes to the database without any code being run."
+    options:
+      - "True"
+      - "False"
+  - id: u5-q087
+    topic: c403-u5-t11
+    type: single
+    difficulty: challenging
+    question: "What is one drawback of relying only on design-time binding?"
+    options:
+      - "Much of the data access is generated and can be harder to follow and test"
+      - "It cannot show a grid"
+      - "It needs no connection"
+      - "It works only with text files"
+  - id: u5-q088
+    topic: c403-u5-t11
+    type: single
+    difficulty: challenging
+    question: "A connection string created by the designer contains a developer's server name. What should be done before sharing the project?"
+    options:
+      - "Delete the form"
+      - "Move it to a setting each user can change"
+      - "Rename the table"
+      - "Disable the BindingSource"
+  - id: u5-q089
+    topic: c403-u5-t12
+    type: single
+    difficulty: easy
+    question: "What is run-time data binding?"
+    options:
+      - "Drawing controls at design time"
+      - "Compiling SQL into C#"
+      - "Connecting controls to data by code while the program runs"
+      - "Printing a report"
+  - id: u5-q090
+    topic: c403-u5-t12
+    type: single
+    difficulty: easy
+    question: "Which call binds a TextBox to the FullName field of a source?"
+    options:
+      - "textBox1.Text = \"FullName\""
+      - "source.Add(textBox1)"
+      - "textBox1.Bind(\"FullName\")"
+      - "textBox1.DataBindings.Add(\"Text\", source, \"FullName\")"
+  - id: u5-q091
+    topic: c403-u5-t12
+    type: single
+    difficulty: moderate
+    question: "Which pair of properties fills a ComboBox from a table?"
+    options:
+      - "Text and Name"
+      - "DisplayMember and ValueMember with DataSource"
+      - "Items and Tag only"
+      - "SelectedIndex and Size"
+  - id: u5-q092
+    topic: c403-u5-t12
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Name");
+      table.Rows.Add("Asha");
+      table.Rows.Add("Ravi");
+      table.Rows.Add("Neha");
+      var source = new BindingSource { DataSource = table };
+      source.MoveNext();
+      Console.WriteLine(((DataRowView)source.Current!)["Name"]);
+    options:
+      - "Asha"
+      - "Neha"
+      - "Ravi"
+      - "An error"
+  - id: u5-q093
+    topic: c403-u5-t12
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      var table = new DataTable();
+      table.Columns.Add("Semester", typeof(int));
+      foreach (int s in new[] { 4, 2, 4 }) table.Rows.Add(s);
+      var source = new BindingSource { DataSource = table };
+      source.Filter = "Semester = 4";
+      Console.WriteLine($"{source.Position + 1} of {source.Count}");
+    options:
+      - "1 of 2"
+      - "1 of 3"
+      - "2 of 3"
+      - "3 of 2"
+  - id: u5-q094
+    topic: c403-u5-t12
+    type: single
+    difficulty: moderate
+    question: "A form is bound at run time and the same grid must later show another query. What is enough?"
+    options:
+      - "Restart the computer"
+      - "Create a second form every time"
+      - "Edit the designer file at run time"
+      - "Assign the new table to the BindingSource.DataSource"
+  - id: u5-q095
+    topic: c403-u5-t12
+    type: single
+    difficulty: challenging
+    question: "Text typed in a bound TextBox has not reached the DataRow when Save is clicked from a ToolStrip. What should the code call first?"
+    options:
+      - "source.Clear()"
+      - "table.Reset()"
+      - "connection.Close()"
+      - "source.EndEdit()"
+  - id: u5-q096
+    topic: c403-u5-t12
+    type: single
+    difficulty: challenging
+    question: "A combo box of departments must store the DepartmentId of the chosen name. Which value should be read?"
+    options:
+      - "Text"
+      - "SelectedValue"
+      - "SelectedIndex"
+      - "Items.Count"
+  - id: u5-q097
+    topic: c403-u5-t13
+    type: single
+    difficulty: easy
+    question: "What is a stored procedure?"
+    options:
+      - "A named set of SQL statements saved in the database"
+      - "A C# method in the form"
+      - "A backup file"
+      - "A kind of data grid"
+  - id: u5-q098
+    topic: c403-u5-t13
+    type: single
+    difficulty: easy
+    question: "Which CommandType is used to call a stored procedure?"
+    options:
+      - "Text"
+      - "TableDirect"
+      - "StoredProcedure"
+      - "Procedure"
+  - id: u5-q099
+    topic: c403-u5-t13
+    type: single
+    difficulty: moderate
+    question: "Which parameter direction receives a value set by the procedure?"
+    options:
+      - "Input"
+      - "Default"
+      - "Output"
+      - "Optional"
+  - id: u5-q100
+    topic: c403-u5-t13
+    type: single
+    difficulty: moderate
+    question: "How does a program receive the value of a RETURN statement?"
+    options:
+      - "As the result of Open"
+      - "Through a parameter whose direction is ReturnValue"
+      - "From the connection string"
+      - "From DataTable.Columns"
+  - id: u5-q101
+    topic: c403-u5-t13
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("dbo.usp_AddStudent", connection) { CommandType = CommandType.StoredProcedure };
+      command.Parameters.AddWithValue("@RollNo", 120);
+      command.Parameters.AddWithValue("@FullName", "Test Student");
+      command.Parameters.AddWithValue("@City", "Surat");
+      command.Parameters.AddWithValue("@Semester", 4);
+      command.Parameters.AddWithValue("@Marks", 50);
+      command.Parameters.AddWithValue("@DepartmentId", 1);
+      command.Parameters.Add("@NewId", SqlDbType.Int).Direction = ParameterDirection.Output;
+      connection.Open();
+      Console.WriteLine(command.ExecuteNonQuery());
+    options:
+      - "-1"
+      - "1"
+      - "0"
+      - "7"
+  - id: u5-q102
+    topic: c403-u5-t13
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      using var command = new SqlCommand("dbo.usp_DepartmentCount", connection) { CommandType = CommandType.StoredProcedure };
+      command.Parameters.AddWithValue("@DepartmentId", 2);
+      SqlParameter total = command.Parameters.Add("@Total", SqlDbType.Int);
+      total.Direction = ParameterDirection.Output;
+      SqlParameter result = command.Parameters.Add("@Return", SqlDbType.Int);
+      result.Direction = ParameterDirection.ReturnValue;
+      connection.Open();
+      command.ExecuteNonQuery();
+      Console.WriteLine($"{total.Value} {result.Value}");
+    options:
+      - "0 0"
+      - "2 1"
+      - "6 0"
+      - "2 0"
+  - id: u5-q103
+    topic: c403-u5-t13
+    type: output
+    difficulty: challenging
+    question: "What does this program print?"
+    code: |
+      using var connection = new SqlConnection(connectionString);
+      connection.Open();
+      using var transfer = new SqlCommand("dbo.usp_TransferFee", connection) { CommandType = CommandType.StoredProcedure };
+      transfer.Parameters.AddWithValue("@FromAccount", 1);
+      transfer.Parameters.AddWithValue("@ToAccount", 2);
+      transfer.Parameters.AddWithValue("@Amount", 600m);
+      int number = 0;
+      try { transfer.ExecuteNonQuery(); }
+      catch (SqlException ex) { number = ex.Number; }
+      using var check = new SqlCommand("SELECT Balance FROM dbo.Account WHERE AccountId = 1", connection);
+      Console.WriteLine(FormattableString.Invariant($"{number} {check.ExecuteScalar()}"));
+    options:
+      - "547 500.00"
+      - "50002 -100.00"
+      - "0 -100.00"
+      - "547 -100.00"
+  - id: u5-q104
+    topic: c403-u5-t13
+    type: single
+    difficulty: challenging
+    question: "A procedure moves money with two updates. What keeps the data correct if the second update fails?"
+    options:
+      - "A larger command timeout"
+      - "A DataGridView"
+      - "A second connection string"
+      - "A transaction that is rolled back"

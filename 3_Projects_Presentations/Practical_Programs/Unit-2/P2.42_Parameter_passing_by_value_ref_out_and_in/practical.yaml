@@ -1,0 +1,37 @@
+id: p2-42
+number: P2.42
+title: Parameter passing by value, ref, out and in
+unit: 2
+topics:
+  - c403-u2-t07
+  - c403-u2-t02
+difficulty: intermediate
+projectType: console
+problem: Show the difference between value, ref, out and in parameters with four small methods.
+objectives:
+  - Predict whether a method changes the variable of the caller.
+  - Return several results with out.
+  - Know when ref or a return value is the better choice.
+approach:
+  - AddBonusByValue changes only its own copy.
+  - AddBonusByRef changes the variable of the caller.
+  - Analyse returns minimum and maximum through out parameters.
+  - Area receives two values with in and cannot change them.
+explanation: >-
+  A value parameter is a new variable with a copy of the argument. A ref parameter is another name for the variable of
+  the caller, which must be initialised before the call. An out parameter must be assigned by the method before it
+  returns. An in parameter is passed by reference but is read-only inside the method. ref and out must also be written
+  at the call, so the reader can see that the variable may change.
+commonMistakes:
+  - Expecting a value parameter to change the caller's variable.
+  - Reading an out parameter inside the method before assigning it. This does not compile.
+variations:
+  - Return a tuple (int Min, int Max) instead of two out parameters.
+  - Write a Swap method with ref parameters.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

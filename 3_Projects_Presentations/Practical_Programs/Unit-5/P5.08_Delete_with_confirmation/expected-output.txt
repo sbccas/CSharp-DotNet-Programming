@@ -1,0 +1,4 @@
+Asked: Delete Kiran Modi (roll 106)?
+Answer No: Nothing was deleted. Rows: 6
+Answer Yes: 1 row deleted. Rows: 5
+Again: No student has that roll number.

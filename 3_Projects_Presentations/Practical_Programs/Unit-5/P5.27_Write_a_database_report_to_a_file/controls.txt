@@ -1,0 +1,5 @@
+(form)	Form	Database report	
+btnBuild	Button	Build	(form)
+btnSave	Button	Save...	(form)
+txtReport	TextBox		(form)
+lblStatus	Label		(form)

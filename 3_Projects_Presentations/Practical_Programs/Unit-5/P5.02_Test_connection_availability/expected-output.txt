@@ -1,0 +1,3 @@
+Result: The server is available.
+Result: The server is not available. Check the name and that the server is running.
+Result: Enter a server name.

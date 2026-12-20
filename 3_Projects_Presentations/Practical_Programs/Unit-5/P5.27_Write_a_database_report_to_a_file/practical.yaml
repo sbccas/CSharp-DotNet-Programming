@@ -1,0 +1,37 @@
+id: p5-27
+number: P5.27
+unit: 5
+projectType: winforms
+title: "Database report written to a file"
+topics: [c403-u5-t06, c403-u5-t04]
+difficulty: intermediate
+problem: "Build a report of marks grouped by department and save it as a text file."
+objectives:
+  - "Join two tables and group rows while reading them."
+  - "Write the result with a SaveFileDialog."
+requirements:
+  - "A heading appears once for each department."
+  - "Absent students are marked."
+approach:
+  - "Query the joined rows in department order."
+  - "Start a new heading when the department changes, then save the text."
+explanation: "Ordering by department puts the rows of one group together, so a single pass is enough to write the headings."
+commonMistakes:
+  - "Forgetting ORDER BY, which repeats headings."
+  - "Ignoring errors when writing the file."
+variations:
+  - "Print the report with PrintDocument."
+  - "Write a CSV file instead."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DatabaseReport.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

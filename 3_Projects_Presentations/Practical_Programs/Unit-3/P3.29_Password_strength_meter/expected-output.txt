@@ -1,0 +1,6 @@
+Start: Type a password.
+abc: Weak (0/4)
+Abcdefgh: Fair (2/4)
+Abc1!: Fair (3/4)
+Abcdefg1!: Strong (4/4)
+Hidden: False

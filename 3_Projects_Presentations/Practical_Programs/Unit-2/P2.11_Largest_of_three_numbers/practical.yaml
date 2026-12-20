@@ -1,0 +1,46 @@
+id: p2-11
+number: P2.11
+title: Largest of three numbers
+unit: 2
+topics:
+  - c403-u2-t08
+difficulty: beginner
+projectType: console
+problem: >-
+  Read three whole numbers and display the largest, first with nested if statements and then with one comparison at a
+  time.
+objectives:
+  - Write nested if-else statements.
+  - Develop a simpler solution for the same problem.
+  - Test a program with equal values.
+approach:
+  - Read a, b and c.
+  - 'Method 1: compare a with b, then the larger one with c, using nested if.'
+  - 'Method 2: start with largest = a and replace it if b or c is larger.'
+  - Print both results.
+explanation: >-
+  Both methods give the same answer, but the second one needs only one new if for every additional number. That idea
+  becomes the standard way to find the largest element of an array. Using >= or > makes no difference to the printed
+  value when two numbers are equal.
+commonMistakes:
+  - Testing only a > b && a > c and so on, and printing nothing when two numbers are equal.
+  - Starting with largest = 0. The result is wrong when all numbers are negative.
+variations:
+  - Print the smallest and the middle number as well.
+  - Use Math.Max twice and compare the results.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      12
+      45
+      30
+    expectedOutputFile: expected-output.txt
+  - input: |
+      -7
+      -3
+      -3
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

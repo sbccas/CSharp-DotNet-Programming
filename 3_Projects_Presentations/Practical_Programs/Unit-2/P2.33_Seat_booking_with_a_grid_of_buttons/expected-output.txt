@@ -1,0 +1,6 @@
+Seats: 12
+Booked: 0, amount: Rs. 0
+Booked: 3, amount: Rs. 150
+B3 shows: B3 booked
+B3 shows: B3
+Booked: 2, amount: Rs. 100

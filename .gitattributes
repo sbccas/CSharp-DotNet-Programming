@@ -1,0 +1,52 @@
+# Normalise line endings in the repository; check out with native endings where needed.
+* text=auto
+
+*.md        text eol=lf
+*.mdx       text eol=lf
+*.json      text eol=lf
+*.yaml      text eol=lf
+*.yml       text eol=lf
+*.ts        text eol=lf
+*.tsx       text eol=lf
+*.astro     text eol=lf
+*.css       text eol=lf
+*.html      text eol=lf
+*.sh        text eol=lf
+*.js        text eol=lf
+*.mjs       text eol=lf
+*.cjs       text eol=lf
+*.mts       text eol=lf
+*.svg       text eol=lf
+*.txt       text eol=lf
+.nvmrc      text eol=lf
+.npmrc      text eol=lf
+.prettierrc.json text eol=lf
+.prettierignore  text eol=lf
+
+# Visual Studio files keep Windows line endings
+*.cs        text eol=crlf diff=csharp
+*.csproj    text eol=crlf
+*.sln       text eol=crlf
+*.slnx      text eol=crlf
+*.resx      text eol=crlf
+*.sql       text eol=crlf
+*.bat       text eol=crlf
+*.ps1       text eol=crlf
+
+# Binary
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.svg   text eol=lf
+*.docx  binary
+*.pptx  binary
+*.xlsx  binary
+*.zip   binary
+*.woff2 binary
+
+# Lab L06/L07 reference programs are imported verbatim (?raw) by the simulations: keep LF everywhere.
+website/lab-sources/** text eol=lf

@@ -1,0 +1,6 @@
+(form)	Form	Retrieve multiple records	
+lblSemester	Label	Semester:	(form)
+nudSemester	NumericUpDown	4	(form)
+btnList	Button	List	(form)
+lstStudents	ListBox		(form)
+lblCount	Label		(form)

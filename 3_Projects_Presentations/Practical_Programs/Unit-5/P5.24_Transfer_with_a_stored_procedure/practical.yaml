@@ -1,0 +1,37 @@
+id: p5-24
+number: P5.24
+unit: 5
+projectType: winforms
+title: "Transfer with a stored procedure"
+topics: [c403-u5-t13]
+difficulty: advanced
+problem: "Call a procedure that performs a transfer inside its own transaction and report its errors."
+objectives:
+  - "Call a procedure that uses a transaction."
+  - "Tell the procedure's own errors apart from other database errors."
+requirements:
+  - "A failed transfer changes neither balance."
+  - "Error numbers from 50000 carry messages meant for the user."
+approach:
+  - "Lay out two account numbers, an amount and a Transfer button."
+  - "Execute the procedure and handle the error numbers."
+explanation: "The transaction is in the procedure, so every program that calls it gets the same all-or-nothing behaviour. XACT_ABORT makes the server roll back when an error occurs."
+commonMistakes:
+  - "Showing raw server messages for every error."
+  - "Starting a second transaction in the program without need."
+variations:
+  - "Return the new balances as output parameters."
+  - "Record the transfer in a history table."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ProcedureTransfer.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

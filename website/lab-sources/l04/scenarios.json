@@ -1,0 +1,249 @@
+{
+  "$comment": "Lab L04 scenarios: program file, bounded inputs and the input values verified against real runs (all = every allowed value). Read by src/labs/l04 and scripts/verify-lab-programs.mjs.",
+  "lab": "L04",
+  "scenarios": [
+    {
+      "slug": "declare-initialise",
+      "file": "declare-initialise.cs",
+      "inputs": [
+        {
+          "name": "size",
+          "label": "Value of size",
+          "min": 1,
+          "max": 6,
+          "default": 4
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "read-modify",
+      "file": "read-modify.cs",
+      "inputs": [
+        {
+          "name": "index",
+          "label": "Value of index",
+          "min": 0,
+          "max": 4,
+          "default": 2
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "traversal",
+      "file": "traversal.cs",
+      "inputs": [
+        {
+          "name": "bonus",
+          "label": "Value of bonus",
+          "min": 0,
+          "max": 10,
+          "default": 5
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "linear-search",
+      "file": "linear-search.cs",
+      "inputs": [
+        {
+          "name": "target",
+          "label": "Value of target",
+          "min": 0,
+          "max": 99,
+          "default": 42
+        }
+      ],
+      "verify": [
+        {
+          "target": 42
+        },
+        {
+          "target": 17
+        },
+        {
+          "target": 8
+        },
+        {
+          "target": 23
+        },
+        {
+          "target": 4
+        },
+        {
+          "target": 0
+        },
+        {
+          "target": 99
+        },
+        {
+          "target": 5
+        }
+      ]
+    },
+    {
+      "slug": "sort-reverse",
+      "file": "sort-reverse.cs",
+      "inputs": [
+        {
+          "name": "first",
+          "label": "Value of first",
+          "min": 0,
+          "max": 99,
+          "default": 34
+        }
+      ],
+      "verify": [
+        {
+          "first": 34
+        },
+        {
+          "first": 0
+        },
+        {
+          "first": 7
+        },
+        {
+          "first": 12
+        },
+        {
+          "first": 25
+        },
+        {
+          "first": 56
+        },
+        {
+          "first": 99
+        },
+        {
+          "first": 11
+        },
+        {
+          "first": 13
+        },
+        {
+          "first": 57
+        }
+      ]
+    },
+    {
+      "slug": "selection-sort",
+      "file": "selection-sort.cs",
+      "inputs": [
+        {
+          "name": "first",
+          "label": "Value of first",
+          "min": 0,
+          "max": 99,
+          "default": 34
+        }
+      ],
+      "verify": [
+        {
+          "first": 34
+        },
+        {
+          "first": 0
+        },
+        {
+          "first": 7
+        },
+        {
+          "first": 12
+        },
+        {
+          "first": 56
+        },
+        {
+          "first": 99
+        },
+        {
+          "first": 5
+        },
+        {
+          "first": 10
+        },
+        {
+          "first": 60
+        }
+      ]
+    },
+    {
+      "slug": "matrix",
+      "file": "matrix.cs",
+      "inputs": [
+        {
+          "name": "corner",
+          "label": "Value of corner",
+          "min": 0,
+          "max": 99,
+          "default": 6
+        }
+      ],
+      "verify": [
+        {
+          "corner": 6
+        },
+        {
+          "corner": 0
+        },
+        {
+          "corner": 1
+        },
+        {
+          "corner": 10
+        },
+        {
+          "corner": 50
+        },
+        {
+          "corner": 99
+        }
+      ]
+    },
+    {
+      "slug": "jagged",
+      "file": "jagged.cs",
+      "inputs": [
+        {
+          "name": "students",
+          "label": "Value of students",
+          "min": 1,
+          "max": 5,
+          "default": 3
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "bounds",
+      "file": "bounds.cs",
+      "inputs": [
+        {
+          "name": "count",
+          "label": "Value of count",
+          "min": 0,
+          "max": 6,
+          "default": 4
+        }
+      ],
+      "verify": "all"
+    },
+    {
+      "slug": "resize",
+      "file": "resize.cs",
+      "inputs": [
+        {
+          "name": "newSize",
+          "label": "Value of newSize",
+          "min": 2,
+          "max": 7,
+          "default": 5
+        }
+      ],
+      "verify": "all"
+    }
+  ]
+}

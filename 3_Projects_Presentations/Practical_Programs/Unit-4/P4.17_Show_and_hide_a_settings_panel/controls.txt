@@ -1,0 +1,6 @@
+(form)	Form	Study timer	
+btnSettings	Button	Settings >>	(form)
+pnlSettings	Panel		(form)
+chkReminder	CheckBox	Remind me	pnlSettings
+grpReminder	GroupBox	Reminder	pnlSettings
+numMinutes	NumericUpDown	25	grpReminder

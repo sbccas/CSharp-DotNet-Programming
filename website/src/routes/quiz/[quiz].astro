@@ -1,0 +1,61 @@
+---
+import { assessmentApproved } from '../../lib/approval';
+import schoolSetup from '../../../../3_Projects_Presentations/Practical_Programs/Unit-5/_database/school-setup.sql?raw';
+import QuizApp from '../../components/quiz/QuizApp';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { builtAssessments, loadAssessment } from '../../lib/assessments';
+import { lessonLinksByTopic } from '../../lib/lessons';
+import { withBase } from '../../lib/base';
+import { getUnit } from '../../lib/syllabus';
+
+// Built only where a practice assessment is visible: the local review build until the
+// owner approves publication (content-sources.json "assessments", P-18).
+export function getStaticPaths() {
+  return builtAssessments().map((a) => ({ params: { quiz: a.slug }, props: a }));
+}
+
+const { id, unit: number, slug } = Astro.props as ReturnType<typeof builtAssessments>[number];
+const assessment = loadAssessment(id);
+const unit = getUnit(number)!;
+const links = await lessonLinksByTopic();
+const topics = unit.topics
+  .filter((t) => assessment.questions.some((q) => q.topic === t.id))
+  .map((t) => ({
+    id: t.id,
+    code: t.code,
+    title: t.officialTitle,
+    lessonHref: links.has(t.id) ? withBase(links.get(t.id)!.href) : null,
+  }));
+---
+
+<BaseLayout
+  title={`Unit ${number} practice quiz`}
+  description={`Self-assessment practice questions for Unit ${number} of Course 403 C#.NET: topic practice, quick, standard and complete unit tests.`}
+  noindex
+  breadcrumbs={[{ label: 'Syllabus', href: 'syllabus/' }, { label: `Unit ${number}`, href: `unit-${number}/` }, { label: 'Practice quiz' }]}
+>
+  <div class="container-wide space-y-4 pt-6 pb-10" data-quiz-page={slug}>
+    <p class="text-sm font-semibold tracking-wider text-primary uppercase">
+      Unit {number} · {unit.officialTitle}
+    </p>
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Unit {number} practice quiz</h1>
+    <div class="rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-quiz-classification>
+      <strong>Self-assessment practice{assessmentApproved(id) ? '' : ', draft'}.</strong> These are original practice questions for checking
+      your own understanding. They are not university examination questions, and a score is not an academic mark.{' '}
+      {assessmentApproved(id) ? '' : 'The answers and explanations are drafts that the subject faculty has not yet reviewed. '}Like
+      everything on a static website, the answers are part of this page and can be seen with the browser's developer tools; that is why
+      practice questions are kept separate from any confidential examination material.
+    </div>
+    {number === 5 && (
+      <details class="rounded-card border border-line bg-surface p-3 text-sm text-ink" data-quiz-database>
+        <summary class="cursor-pointer font-medium">The practice database used by the program questions</summary>
+        <p class="mt-2 text-muted">
+          Several questions ask what a program prints. <code>connectionString</code> points to the database created by this script, so read
+          its tables and procedures before you answer. All the data is fictional.
+        </p>
+        <pre tabindex="0" class="mt-2 max-h-96 overflow-auto"><code>{schoolSetup}</code></pre>
+      </details>
+    )}
+    <QuizApp client:load quizId={slug} questions={assessment.questions} answers={assessment.answers} topics={topics} />
+  </div>
+</BaseLayout>

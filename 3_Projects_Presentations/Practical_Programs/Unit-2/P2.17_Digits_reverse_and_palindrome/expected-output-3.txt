@@ -1,0 +1,2 @@
+Enter a positive whole number: -5
+The number must be a whole number above 0.

@@ -1,0 +1,45 @@
+id: p2-08
+number: P2.08
+title: Arithmetic on two numbers
+unit: 2
+topics:
+  - c403-u2-t01
+  - c403-u2-t08
+difficulty: beginner
+projectType: console
+problem: >-
+  Read two whole numbers and display their sum, difference, product, quotient, remainder and exact division result.
+  Handle division by zero.
+objectives:
+  - Use the five arithmetic operators.
+  - Distinguish integer division from floating-point division.
+  - Prevent a DivideByZeroException with a condition.
+approach:
+  - Read both numbers and check them.
+  - Print the sum, difference and product.
+  - If the second number is 0, print a message.
+  - Otherwise print quotient, remainder and the result of (double)a / b.
+explanation: >-
+  When both operands are int, / drops the fraction and % gives the remainder. Casting one operand to double gives the
+  exact quotient as far as a double can hold it. Dividing an int by zero throws a DivideByZeroException, so the program
+  tests the divisor first. The input is limited so that the product always fits in an int.
+commonMistakes:
+  - Writing (double)(a / b). The integer division happens first, so the fraction is already lost.
+  - Using % and expecting a percentage.
+variations:
+  - Print the quotient and remainder as a sentence, for example 17 = 5 x 3 + 2.
+  - Repeat the calculation until the user enters 0 and 0.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      17
+      5
+    expectedOutputFile: expected-output.txt
+  - input: |
+      8
+      0
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

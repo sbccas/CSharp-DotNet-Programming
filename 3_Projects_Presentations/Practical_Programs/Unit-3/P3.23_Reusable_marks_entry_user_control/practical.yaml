@@ -1,0 +1,37 @@
+id: p3-23
+number: P3.23
+title: "Reusable marks entry user control"
+unit: 3
+topics:
+  - c403-u3-t18
+  - c403-u3-t02
+difficulty: advanced
+projectType: winforms
+problem: "Make a user control with a caption and a marks box, use it three times and show the total."
+objectives:
+  - "Create a UserControl with its own properties and event."
+  - "Reuse it on a form."
+requirements:
+  - "Each control reports whether its value is valid."
+  - "The total changes as marks are typed."
+approach:
+  - "Lay out the form: three copies of the user control stacked above a total label."
+  - "MarkBox, MarksChanged: The user control raises this when its text changes; the form recalculates the total."
+explanation: "The user control keeps its own label and text box private and offers a property, a value and an event to the form. The form does not need to know how the control is built, and a fourth subject needs only one more name in the array."
+commonMistakes:
+  - "Reading the inner text box directly from the form."
+  - "Forgetting to raise the event, so the total never changes."
+variations:
+  - "Colour the box when the value is invalid."
+  - "Add a maximum marks property."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ReusableMarksEntryUserControl.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

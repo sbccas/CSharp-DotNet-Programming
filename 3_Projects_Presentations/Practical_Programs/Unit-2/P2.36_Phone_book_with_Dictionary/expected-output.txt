@@ -1,0 +1,6 @@
+library: 114
+Canteen: not in the phone book
+Second entry for Office added: False
+Computer Lab removed: True
+Library 115
+Office 101

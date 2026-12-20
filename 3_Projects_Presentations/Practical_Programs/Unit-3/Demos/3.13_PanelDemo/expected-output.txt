@@ -1,0 +1,6 @@
+Visible at start: personal True, academic False
+After Academic: personal False, academic True
+Controls in the academic panel: 6
+Vertical scroll bar needed: True
+Name kept: Meera
+Name box enabled when panel is disabled: False

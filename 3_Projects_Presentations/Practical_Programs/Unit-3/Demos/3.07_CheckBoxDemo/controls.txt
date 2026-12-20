@@ -1,0 +1,7 @@
+(form)	Form	CheckBox demo	
+chkTea	CheckBox	Tea (15)	(form)
+chkSamosa	CheckBox	Samosa (20)	(form)
+chkSandwich	CheckBox	Sandwich (45)	(form)
+lblTotal	Label	Total: 0	(form)
+chkAgree	CheckBox	I will collect the order	(form)
+btnOrder	Button	Order	(form)

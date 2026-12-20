@@ -1,0 +1,39 @@
+id: p3-19
+number: P3.19
+title: "Marks register with ListView"
+unit: 3
+topics:
+  - c403-u3-t14
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Add students and marks to a ListView in details view and show the average."
+objectives:
+  - "Use columns, items and subitems of a ListView."
+  - "Calculate a summary from the items."
+requirements:
+  - "Marks are whole numbers from 0 to 100."
+  - "The selected row can be removed."
+  - "The average is recalculated after every change."
+approach:
+  - "Lay out the form: a name box, a marks box, Add and Remove buttons, a two column list and an average label."
+  - "btnAdd, Click: Validate and add a row."
+  - "btnRemove, Click: Remove the selected row."
+explanation: "The first column of a row is the item text and the other columns are subitems. The average is computed from the rows that are present, so removing a row cannot leave an old total behind."
+commonMistakes:
+  - "Forgetting to set View to Details, so columns do not appear."
+  - "Using SelectedItems[0] without checking the count."
+variations:
+  - "Sort by marks when a column header is clicked."
+  - "Show the result class in a third column."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MarksRegisterWithListView.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

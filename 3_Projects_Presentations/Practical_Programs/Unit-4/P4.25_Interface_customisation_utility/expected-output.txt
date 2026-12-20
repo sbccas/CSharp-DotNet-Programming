@@ -1,0 +1,5 @@
+Saved: Arial | 14
+Status: Settings loaded.
+Font: Arial 14
+Colour restored: True
+Damaged: The settings file is not valid.

@@ -1,0 +1,37 @@
+---
+import { collectionApproved } from '../../../lib/approval';
+import { render } from 'astro:content';
+import { REVIEW_MODE } from '../../../config/build-mode.mjs';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { CAPSTONE_PATH, capstoneDocs, type CapstoneDoc } from '../../../lib/capstone';
+
+export async function getStaticPaths() {
+  return (await capstoneDocs()).map((doc) => ({ params: { doc: doc.slug }, props: { doc } }));
+}
+
+const { doc } = Astro.props as { doc: CapstoneDoc };
+const { Content } = await render(doc.entry);
+---
+
+<BaseLayout
+  title={`${doc.title}: Student Management System`}
+  description={`${doc.title} of the Student Management System, the capstone project of Course 403 C#.NET.`}
+  noindex={REVIEW_MODE}
+  breadcrumbs={[
+    { label: 'Practicals', href: 'practicals/' },
+    { label: 'Student Management System', href: CAPSTONE_PATH },
+    { label: doc.title },
+  ]}
+>
+  <article class="container-wide pt-6 pb-6" data-capstone>
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{doc.title}</h1>
+    {REVIEW_MODE && !collectionApproved('projects') && (
+      <p class="mt-4 max-w-[72ch] rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-draft-notice>
+        <strong>Draft for faculty review.</strong> Part of the Student Management System learning project.
+      </p>
+    )}
+    <div class="prose-lab mt-8">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

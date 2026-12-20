@@ -1,0 +1,39 @@
+id: p3-13
+number: P3.13
+title: "Download progress simulation"
+unit: 3
+topics:
+  - c403-u3-t12
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Simulate a long task with a Timer that fills a ProgressBar, with Start, Pause and Reset."
+objectives:
+  - "Use Timer.Tick to change the form over time."
+  - "Keep the form consistent with the task state."
+requirements:
+  - "Each tick adds 10 percent."
+  - "The task stops at 100."
+  - "Nothing is really downloaded."
+approach:
+  - "Lay out the form: a progress bar, a percentage label and Start, Pause and Reset buttons."
+  - "timer, Tick: Advance the bar and stop at the maximum."
+  - "btnStart, btnPause, btnReset, Click: Start or stop the timer and update the form."
+explanation: "The timer raises Tick on the user interface thread, so the handler may change controls directly and the form stays responsive between ticks. A loop with Thread.Sleep would freeze the window."
+commonMistakes:
+  - "Letting Value go above Maximum, which throws."
+  - "Using a loop with Sleep instead of a Timer."
+variations:
+  - "Choose the speed with a ScrollBar."
+  - "Disable Start while running."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DownloadProgressSimulation.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

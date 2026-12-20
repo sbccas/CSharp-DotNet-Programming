@@ -1,0 +1,5 @@
+(a + b) * c[1]   balanced
+{ x = (y]; }     not balanced
+((a + b)         not balanced
+)(               not balanced
+no brackets      balanced

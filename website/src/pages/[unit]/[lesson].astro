@@ -1,0 +1,64 @@
+---
+import { labApproved } from '../../lib/approval';
+import { render } from 'astro:content';
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import { getLessons, lessonLinksByTopic, lessonPath, type Lesson } from '../../lib/lessons';
+import { lessonSlug } from '../../lib/slug';
+import { isLabBuilt, labPath } from '../../lib/labs';
+import { getPracticals, practicalPath } from '../../lib/practicals';
+import { getUnit } from '../../lib/syllabus';
+import { LAB_DEFINITIONS } from '../../labs/registry';
+
+export async function getStaticPaths() {
+  const lessons = await getLessons();
+  return lessons.map((lesson) => ({
+    params: { unit: `unit-${lesson.data.unit}`, lesson: lessonSlug(lesson.data.code, lesson.data.title) },
+    props: { lesson },
+  }));
+}
+
+const { lesson } = Astro.props as { lesson: Lesson };
+const { Content, headings } = await render(lesson);
+const unit = getUnit(lesson.data.unit)!;
+const links = await lessonLinksByTopic();
+const unitLessons = (await getLessons()).filter((l) => l.data.unit === lesson.data.unit);
+const i = unitLessons.findIndex((l) => l.id === lesson.id);
+// Links into labs only where the lab is built (review build until it is approved).
+const labLinks = LAB_DEFINITIONS.filter((d) => isLabBuilt(d.id) && lesson.data.labs.includes(d.id)).map((d) => ({
+  id: d.id,
+  title: d.title,
+  href: labPath(d.id),
+  note:
+    (labApproved(d.id) ? 'Lab: ' : 'Draft lab in the local review build: ') +
+    (d.kind === 'captured'
+      ? 'a simulation based on real compiler and runtime captures.'
+      : 'an educational model of program execution, checked against real runs.'),
+  modules: d.modules.filter((m) => m.topics.includes(lesson.data.id)).map((m) => ({ title: m.title, href: labPath(d.id, m.slug) })),
+}));
+const practicals = (await getPracticals())
+  .filter((p) => p.data.topics.includes(lesson.data.id))
+  .map((p) => ({ title: `${p.data.number} ${p.data.title}`, href: practicalPath(p) }));
+const nav = (l?: Lesson) => (l ? { title: `${l.data.code} ${l.data.title}`, href: lessonPath(l) } : undefined);
+---
+
+<LessonLayout
+  frontmatter={{
+    title: lesson.data.title,
+    description: lesson.data.description,
+    unit: lesson.data.unit,
+    topicCode: lesson.data.code,
+    status: lesson.data.status,
+    readingMinutes: lesson.data.estimatedMinutes,
+    experiences: lesson.data.experiences,
+    codeVerification: lesson.data.codeVerification,
+  }}
+  headings={headings}
+  labLinks={labLinks}
+  practicals={practicals}
+  topicId={lesson.data.id}
+  sidebar={{ unit, links, currentId: lesson.data.id }}
+  prev={nav(unitLessons[i - 1]) ?? { title: `Unit ${unit.number} overview`, href: `unit-${unit.number}/` }}
+  next={nav(unitLessons[i + 1]) ?? { title: `Unit ${unit.number} overview`, href: `unit-${unit.number}/` }}
+>
+  <Content />
+</LessonLayout>

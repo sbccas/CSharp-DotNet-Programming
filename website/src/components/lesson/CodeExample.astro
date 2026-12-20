@@ -1,0 +1,34 @@
+---
+/** Wraps a fenced code block (Shiki) with a file title and a copy button. */
+const { title, lang = 'C#' } = Astro.props as { title: string; lang?: string };
+---
+
+<figure class="code-example not-prose" data-code-example>
+  <figcaption class="code-example__bar">
+    <span class="font-mono text-xs">{title}</span>
+    <span class="flex items-center gap-2">
+      <span class="text-xs text-muted">{lang}</span>
+      <button type="button" class="code-example__copy" data-copy>
+        Copy
+      </button>
+    </span>
+  </figcaption>
+  <slot />
+</figure>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-code-example]').forEach((fig) => {
+    const btn = fig.querySelector<HTMLButtonElement>('[data-copy]');
+    const code = fig.querySelector('pre code') ?? fig.querySelector('pre');
+    if (!btn || !code) return;
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent ?? '');
+        btn.textContent = 'Copied';
+      } catch {
+        btn.textContent = 'Copy failed';
+      }
+      setTimeout(() => (btn.textContent = 'Copy'), 1800);
+    });
+  });
+</script>

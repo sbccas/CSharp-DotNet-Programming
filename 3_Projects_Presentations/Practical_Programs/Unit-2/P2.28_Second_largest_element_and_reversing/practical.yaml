@@ -1,0 +1,35 @@
+id: p2-28
+number: P2.28
+title: Second largest element and reversing
+unit: 2
+topics:
+  - c403-u2-t04
+difficulty: intermediate
+projectType: console
+problem: Find the second largest different value of an array without sorting it, and reverse the array in place.
+objectives:
+  - Keep two values up to date in one pass.
+  - Handle equal values and missing results.
+  - Exchange elements from both ends.
+approach:
+  - Use two int? variables that start with null.
+  - If an element is larger than largest, the old largest becomes second.
+  - If it lies between both values, it replaces second.
+  - Reverse by exchanging the elements at left and right and moving both indexes inwards.
+explanation: >-
+  The second largest value exists only if the array has at least two different values. Starting with null instead of 0
+  makes this visible and also works for negative numbers. When reversing, the loop stops in the middle; otherwise every
+  pair would be exchanged twice and the array would be unchanged.
+commonMistakes:
+  - Taking the second element after sorting. It may be equal to the largest.
+  - Running the reversing loop over the whole array.
+variations:
+  - Find the third largest value.
+  - Rotate the array by one position to the right.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

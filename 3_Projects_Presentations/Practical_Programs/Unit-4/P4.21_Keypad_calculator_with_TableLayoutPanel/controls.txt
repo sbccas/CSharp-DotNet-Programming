@@ -1,0 +1,18 @@
+(form)	Form	Keypad	
+table	TableLayoutPanel		(form)
+k7	Button	7	table
+k8	Button	8	table
+k9	Button	9	table
+kTimes	Button	*	table
+k4	Button	4	table
+k5	Button	5	table
+k6	Button	6	table
+kMinus	Button	-	table
+k1	Button	1	table
+k2	Button	2	table
+k3	Button	3	table
+kPlus	Button	+	table
+kClear	Button	C	table
+k0	Button	0	table
+kEquals	Button	=	table
+lblDisplay	Label	0	(form)

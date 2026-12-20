@@ -1,0 +1,5 @@
+Enter a price: 2.5
+Cast to int:        2
+Back to double:     2.0
+Convert.ToInt32:    2
+Round half away:    3

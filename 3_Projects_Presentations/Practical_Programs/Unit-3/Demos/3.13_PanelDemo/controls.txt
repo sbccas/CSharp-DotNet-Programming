@@ -1,0 +1,13 @@
+(form)	Form	Panel demo	
+btnPersonal	Button	Personal	(form)
+btnAcademic	Button	Academic	(form)
+pnlPersonal	Panel		(form)
+txtName	TextBox		pnlPersonal
+txtCity	TextBox		pnlPersonal
+pnlAcademic	Panel		(form)
+chkSubject1	CheckBox	Subject 1	pnlAcademic
+chkSubject2	CheckBox	Subject 2	pnlAcademic
+chkSubject3	CheckBox	Subject 3	pnlAcademic
+chkSubject4	CheckBox	Subject 4	pnlAcademic
+chkSubject5	CheckBox	Subject 5	pnlAcademic
+chkSubject6	CheckBox	Subject 6	pnlAcademic

@@ -1,0 +1,4 @@
+After New: New note
+Bold on: True
+Bold off again: False
+Characters after Clear: 0

@@ -1,0 +1,4 @@
+(form)	Form	Event log	
+lstEvents	ListBox		(form)
+chkUnsaved	CheckBox	Unsaved work	(form)
+btnClose	Button	Close	(form)

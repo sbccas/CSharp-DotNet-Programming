@@ -1,0 +1,6 @@
+(form)	Form	Text style	
+txtText	TextBox		(form)
+strip	ToolStrip		(form)
+tsbBold	ToolStripButton	Bold	strip
+tsbItalic	ToolStripButton	Italic	strip
+tsbClear	ToolStripButton	Clear	strip

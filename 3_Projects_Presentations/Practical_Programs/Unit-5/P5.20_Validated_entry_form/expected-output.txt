@@ -1,0 +1,5 @@
+[||]: Roll number must be above zero. Name is required. Marks must be 0 to 100.
+[301|Tara Vyas|101]: Marks must be 0 to 100.
+[301|Tara Vyas|88.5]: Saved.
+[301|Tara Vyas|88.5]: That roll number is already used.
+Stored: 301 | Tara Vyas | 88.50

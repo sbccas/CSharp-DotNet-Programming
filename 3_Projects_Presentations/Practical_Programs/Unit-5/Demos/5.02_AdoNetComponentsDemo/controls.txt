@@ -1,0 +1,3 @@
+(form)	Form	ADO.NET components demo	
+btnShow	Button	Use every part	(form)
+lstParts	ListBox		(form)

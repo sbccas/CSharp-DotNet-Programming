@@ -1,0 +1,38 @@
+id: p3-02
+number: P3.02
+title: "Student information form"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t04
+difficulty: beginner
+projectType: winforms
+problem: "Collect a student's roll number, name and city, check that they are filled in and show them as one summary."
+objectives:
+  - "Read several text boxes."
+  - "Report the first invalid field and move the focus to it."
+requirements:
+  - "Roll number must be a whole number above 0."
+  - "Name and city must not be empty."
+  - "Only fictional sample data is used."
+approach:
+  - "Lay out the form: three labelled text boxes, a Show button and a multi-line result label."
+  - "btnShow, Click: Validate the fields in order and show the summary or the first problem."
+explanation: "TryParse checks the number without raising an exception. Validation stops at the first problem and returns the focus to that box, so the user knows exactly what to correct."
+commonMistakes:
+  - "Using int.Parse and letting letters crash the program."
+  - "Showing one message for every problem."
+variations:
+  - "Add a course ComboBox."
+  - "Show the summary in a ListBox and keep earlier entries."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/StudentInformationForm.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

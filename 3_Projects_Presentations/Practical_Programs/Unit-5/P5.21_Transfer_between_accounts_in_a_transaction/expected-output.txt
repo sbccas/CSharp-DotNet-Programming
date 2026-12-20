@@ -1,0 +1,4 @@
+100: Committed: both balances changed. Balances: 400.00; 100.00
+50 with failure: Rolled back: neither balance changed. Balances: 400.00; 100.00
+1000: Rolled back: neither balance changed. Balances: 400.00; 100.00
+-5: Enter an amount above zero. Balances: 400.00; 100.00

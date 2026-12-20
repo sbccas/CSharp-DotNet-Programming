@@ -1,0 +1,5 @@
+(form)	Form	StatusBar demo	
+txtNote	TextBox		(form)
+stsMain	StatusStrip		(form)
+tslMessage	ToolStripStatusLabel	Ready	stsMain
+tslCount	ToolStripStatusLabel	0 characters	stsMain

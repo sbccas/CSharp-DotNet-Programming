@@ -1,0 +1,39 @@
+id: p3-18
+number: P3.18
+title: "Admission form in steps with panels"
+unit: 3
+topics:
+  - c403-u3-t13
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Split a short admission form into two steps using two panels with Next and Back buttons."
+objectives:
+  - "Use panels as pages."
+  - "Validate before moving forward."
+requirements:
+  - "Next needs a name."
+  - "The second page shows what was entered on the first."
+  - "Back keeps the typed text."
+approach:
+  - "Lay out the form: two panels in the same place, each with its own controls; only one is visible."
+  - "btnNext, Click: Check the name, then show the second panel."
+  - "btnBack, Click: Show the first panel again."
+explanation: "Both panels fill the form and only their Visible property changes, so the controls and the text in them stay in memory while the other page is shown."
+commonMistakes:
+  - "Creating new controls every time a page is shown."
+  - "Moving forward without checking the input."
+variations:
+  - "Add a third step for the course."
+  - "Replace the panels with a TabControl and compare."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/AdmissionFormInStepsWithPanels.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,4 @@
+Roll numbers: 112 105 131 118 102 127
+Search for: 118
+Found at index 3
+Comparisons: 4

@@ -1,0 +1,3 @@
+Radius in metres: -2
+Fencing cost per metre: 45.50
+Enter a radius above 0 and up to 1000, and a cost that is not negative.

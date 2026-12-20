@@ -1,0 +1,65 @@
+---
+import { labsApproved } from '../lib/approval';
+import ExperienceBadge from '../components/ui/ExperienceBadge.astro';
+import StatusPill from '../components/ui/StatusPill.astro';
+import { EXPERIENCE_LABEL, labs, type Experience } from '../data/labs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/base';
+import { isLabBuilt, labPath } from '../lib/labs';
+import { getUnit } from '../lib/syllabus';
+---
+
+<BaseLayout
+  title="Interactive labs"
+  description="The ten browser-based labs for C#.NET Course 403, the units they belong to and the official topics each one supports."
+  breadcrumbs={[{ label: 'Labs', href: 'labs/' }]}
+>
+  <div class="container-wide pt-6">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Interactive labs</h1>
+    <p class="mt-3 max-w-3xl text-lg text-muted">
+      Labs are visual, in-browser simulations that make runtime behaviour visible. They do not compile C# in the browser; you run real code
+      locally with the .NET SDK or Visual Studio.{' '}
+      {labsApproved ? '' : 'All ten labs are drafts awaiting faculty review. A lab opens here only after faculty approve it.'}
+    </p>
+    <dl class="mt-6 grid max-w-3xl gap-2 text-sm sm:grid-cols-2" aria-label="Experience badges">
+      {(Object.keys(EXPERIENCE_LABEL) as Experience[]).map((k) => (
+        <div class="flex items-center gap-2">
+          <dt>
+            <ExperienceBadge kind={k} />
+          </dt>
+          <dd class="text-muted">{EXPERIENCE_LABEL[k]}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+  <div class="container-wide mt-10 grid gap-4 md:grid-cols-2">
+    {labs.map((l) => (
+      <article id={l.id.toLowerCase()} class="scroll-mt-24 rounded-card border border-line bg-surface p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <p class="font-mono text-sm font-semibold text-primary">{l.id}</p>
+          <StatusPill status={l.status} />
+        </div>
+        <h2 class="mt-1 text-lg font-semibold text-ink">{l.title}</h2>
+        <p class="mt-1.5 text-sm text-muted">{l.summary}</p>
+        {isLabBuilt(l.id) && (
+          <p class="mt-3">
+            <a class="font-semibold" href={withBase(labPath(l.id))} data-lab-link={l.id}>
+              Open {l.id} (local review build)
+            </a>
+          </p>
+        )}
+        <p class="mt-3 text-sm">
+          <a href={withBase(`unit-${l.unit}/`)}>
+            Unit {l.unit}: {getUnit(l.unit)?.officialTitle}
+          </a>
+        </p>
+        <p class="mt-1 text-xs text-muted">Supports topics {l.topics.join(', ')}</p>
+        <p class="mt-3 flex gap-1">
+          {l.experiences.map((e) => (
+            <ExperienceBadge kind={e} />
+          ))}
+        </p>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

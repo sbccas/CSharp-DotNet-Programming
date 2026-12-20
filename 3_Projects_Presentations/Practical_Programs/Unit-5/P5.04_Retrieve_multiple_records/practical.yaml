@@ -1,0 +1,37 @@
+id: p5-04
+number: P5.04
+unit: 5
+projectType: winforms
+title: "Retrieve multiple records"
+topics: [c403-u5-t05, c403-u5-t04]
+difficulty: beginner
+problem: "List the students of a chosen semester."
+objectives:
+  - "Loop over a DataReader with Read."
+  - "Report an empty result clearly."
+requirements:
+  - "The semester is limited to 1 to 6 by the control."
+  - "The list is cleared before each search."
+approach:
+  - "Use a NumericUpDown for the semester and a ListBox for the result."
+  - "Add one line for each row read."
+explanation: "A NumericUpDown cannot hold text or a number outside its limits, which removes a whole class of input errors. The query still uses a parameter."
+commonMistakes:
+  - "Not clearing the list, so results pile up."
+  - "Forgetting ORDER BY and relying on the order of rows."
+variations:
+  - "Add the city to each line."
+  - "Show the students in a ListView with columns."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MultipleRecords.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

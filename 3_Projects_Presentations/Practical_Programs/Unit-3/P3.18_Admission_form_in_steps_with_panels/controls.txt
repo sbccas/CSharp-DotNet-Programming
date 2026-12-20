@@ -1,0 +1,8 @@
+(form)	Form	Admission	
+pnlStep1	Panel		(form)
+txtName	TextBox		pnlStep1
+btnNext	Button	Next	pnlStep1
+lblMessage	Label		pnlStep1
+pnlStep2	Panel		(form)
+lblConfirm	Label		pnlStep2
+btnBack	Button	Back	pnlStep2

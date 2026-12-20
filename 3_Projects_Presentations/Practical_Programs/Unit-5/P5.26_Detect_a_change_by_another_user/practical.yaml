@@ -1,0 +1,37 @@
+id: p5-26
+number: P5.26
+unit: 5
+projectType: winforms
+title: "Detect a change made by another user"
+topics: [c403-u5-t06, c403-u5-t09]
+difficulty: advanced
+problem: "Edit a disconnected copy of the students and refuse to overwrite a row that someone else changed."
+objectives:
+  - "Understand how a command builder checks original values."
+  - "Handle DBConcurrencyException."
+requirements:
+  - "The other person's change is not overwritten."
+  - "After a conflict the current data is loaded."
+approach:
+  - "Fill a table, let the user edit it and call Update."
+  - "Catch the concurrency exception and reload."
+explanation: "The generated UPDATE includes the original values in its WHERE clause. If another user changed the row, no row matches and ADO.NET raises the exception."
+commonMistakes:
+  - "Assuming the data is unchanged since it was loaded."
+  - "Silently overwriting with a hand-written UPDATE that checks only the key."
+variations:
+  - "Show both the old and the new value before reloading."
+  - "Add a rowversion column and compare it."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ConcurrencyCheck.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

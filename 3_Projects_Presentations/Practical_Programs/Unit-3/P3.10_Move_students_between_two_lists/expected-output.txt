@@ -1,0 +1,4 @@
+Nothing selected: Present 4, absent 0
+Absent: Asha, Ravi
+Present: Farhan, Meera, Ravi
+Counts: Present 3, absent 1

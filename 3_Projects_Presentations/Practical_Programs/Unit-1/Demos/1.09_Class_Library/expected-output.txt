@@ -1,0 +1,4 @@
+Student: Asha
+Average: 76.00
+Grade: Distinction
+Student class is in assembly: College.Library

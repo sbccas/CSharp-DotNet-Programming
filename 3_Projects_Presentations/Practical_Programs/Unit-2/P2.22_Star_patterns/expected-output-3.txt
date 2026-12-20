@@ -1,0 +1,2 @@
+Rows (1 to 20): 40
+Please enter a whole number from 1 to 20.

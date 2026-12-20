@@ -1,0 +1,38 @@
+id: p4-24
+number: P4.24
+title: "Marks file viewer"
+unit: 4
+topics:
+  - c403-u4-t01
+  - c403-u4-t13
+difficulty: advanced
+projectType: winforms
+problem: "Read a comma separated marks file and show it in a ListView with the class average."
+objectives:
+  - "Parse lines of text safely."
+  - "Show columns of data."
+requirements:
+  - "Each line holds a name and marks."
+  - "Bad lines are counted and skipped."
+  - "Only fictional data is used."
+approach:
+  - "Lay out the form: an Open button, a two column list that fills the window and a summary label."
+  - "btnOpen, Click: Choose a file and load it."
+explanation: "Each line is checked before it is used: the number of parts, the name and the range of the marks. A simple Split is enough here because the sample names contain no commas; real CSV files can be more complex."
+commonMistakes:
+  - "Assuming every line is correct and crashing on the first bad one."
+  - "Dividing by zero when the file is empty."
+variations:
+  - "Sort by marks."
+  - "Export the list after editing."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MarksFileViewer.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,6 @@
+(form)	Form	Progress	
+prgTask	ProgressBar		(form)
+lblPercent	Label	0%	(form)
+btnStart	Button	Start	(form)
+btnPause	Button	Pause	(form)
+btnReset	Button	Reset	(form)

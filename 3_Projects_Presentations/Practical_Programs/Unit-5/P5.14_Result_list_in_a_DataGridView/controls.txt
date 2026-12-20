@@ -1,0 +1,3 @@
+(form)	Form	Results	
+dgvResults	DataGridView		(form)
+lblStatus	Label	4 of 6 passed (practice rule: 40 or more).	(form)

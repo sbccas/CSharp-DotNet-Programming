@@ -1,0 +1,37 @@
+id: p5-11
+number: P5.11
+unit: 5
+projectType: winforms
+title: "Edit departments with a DataAdapter"
+topics: [c403-u5-t06, c403-u5-t10]
+difficulty: advanced
+problem: "Show the departments in a grid, let the user add, change and delete rows, and save all changes together."
+objectives:
+  - "Save grid changes with DataAdapter.Update and a command builder."
+  - "Recover when the database refuses a change."
+requirements:
+  - "A department with students cannot be deleted."
+  - "After an error the grid shows the stored data again."
+approach:
+  - "Lay out a Save button, a grid and a status label."
+  - "End the grid edit, call Update and handle SqlException 547."
+explanation: "The foreign key in the database protects the students. When the delete is refused, RejectChanges brings the deleted row back so that the screen agrees with the database."
+commonMistakes:
+  - "Forgetting to end the edit of the current cell before saving."
+  - "Leaving rejected changes on the screen after an error."
+variations:
+  - "Show the number of students beside each department."
+  - "Ask for confirmation when rows are marked for deletion."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/AdapterEditing.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,38 @@
+id: p3-04
+number: P3.04
+title: "Temperature converter with radio buttons"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t09
+difficulty: beginner
+projectType: winforms
+problem: "Convert a temperature between Celsius and Fahrenheit in the direction chosen with radio buttons."
+objectives:
+  - "Use radio buttons to choose one of two directions."
+  - "Recalculate when the choice changes."
+requirements:
+  - "Show the result with one decimal place."
+  - "Invalid input shows a message."
+approach:
+  - "Lay out the form: a number box, two radio buttons, a Convert button and a result label."
+  - "btnConvert, Click: Convert in the chosen direction."
+  - "radToF, CheckedChanged: Convert again if a number is present."
+explanation: "Radio buttons in one container exclude each other, so checking radToC unchecks radToF and raises CheckedChanged on both. Handling one of them is enough to react to either change."
+commonMistakes:
+  - "Handling CheckedChanged of both buttons and converting twice."
+  - "Writing 9 / 5 with integers only, which gives 1."
+variations:
+  - "Add Kelvin as a third choice."
+  - "Convert while the user types."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TemperatureConverterWithRadioButtons.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

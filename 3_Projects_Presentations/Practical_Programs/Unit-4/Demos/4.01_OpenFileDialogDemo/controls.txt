@@ -1,0 +1,6 @@
+(form)	Form	OpenFileDialog demo	
+btnOpen	Button	Open...	(form)
+btnFolder	Button	Folder...	(form)
+txtContent	TextBox		(form)
+lblFile	Label	No file open	(form)
+lblStatus	Label	Ready	(form)

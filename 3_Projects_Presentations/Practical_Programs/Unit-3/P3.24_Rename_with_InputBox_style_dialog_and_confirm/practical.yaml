@@ -1,0 +1,36 @@
+id: p3-24
+number: P3.24
+title: "Rename with InputBox style dialog and confirm"
+unit: 3
+topics:
+  - c403-u3-t19
+difficulty: advanced
+projectType: winforms
+problem: "Ask for a new nickname in a small modal input form and confirm the change with a MessageBox. C# has no built in InputBox, so the form is written here."
+objectives:
+  - "Show a custom modal form and read its DialogResult."
+  - "Confirm an action with MessageBox."
+requirements:
+  - "Cancel in either step leaves the name unchanged."
+  - "An empty name is not accepted."
+approach:
+  - "Lay out the form: a label with the present name and a Rename button; the input form has a box with OK and Cancel."
+  - "btnRename, Click: Ask for the name, confirm it and apply it."
+explanation: "A button whose DialogResult is set closes a modal form and returns that value from ShowDialog. The using statement disposes the dialog after it closes."
+commonMistakes:
+  - "Reading the text box after the dialog has been disposed."
+  - "Treating Cancel as an empty name and overwriting the old one."
+variations:
+  - "Limit the name to 12 characters."
+  - "Remember the old names in a list."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/RenameWithInputBoxStyleDialogAndConfirm.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

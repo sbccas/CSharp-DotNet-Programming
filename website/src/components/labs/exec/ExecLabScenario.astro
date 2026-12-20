@@ -1,0 +1,122 @@
+---
+/**
+ * One scenario page of an execution-model lab (L02 to L07). The simulator island is passed in the
+ * default slot by the route file, so each lab's page loads only that lab's simulation code.
+ */
+import LabLayout from '../../../layouts/LabLayout.astro';
+import { withBase } from '../../../lib/base';
+import { labPath } from '../../../lib/labs';
+import { lessonLinksByTopic } from '../../../lib/lessons';
+import { EXEC_LABS } from './content';
+
+interface Props {
+  labId: string;
+  slug: string;
+}
+const { labId, slug } = Astro.props;
+const lab = EXEC_LABS[labId];
+const i = lab.scenarios.findIndex((s) => s.slug === slug);
+const s = lab.scenarios[i];
+const prev = lab.scenarios[i - 1];
+const next = lab.scenarios[i + 1];
+const links = await lessonLinksByTopic();
+const related = lab.topics.map((t) => links.get(t)).filter((l) => l !== undefined);
+---
+
+<LabLayout
+  title={`Lab ${labId}: ${s.title}`}
+  description={`${s.summary} Lab ${labId} scenario ${i + 1}: an interactive step-by-step model.`}
+  labId={labId}
+  module={slug}
+>
+  <div class="container-wide mt-6 pb-12" data-exec-scenario-page={slug}>
+    <h1 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+      <span class="text-primary">{`${i + 1}. `}</span>
+      {s.title}
+    </h1>
+    <p class="mt-2 max-w-3xl text-muted">{s.summary}</p>
+
+    <div class="mt-4 grid gap-4 md:grid-cols-2">
+      <section aria-labelledby="sc-objectives" class="rounded-card border border-line bg-surface p-4" data-scenario-objectives>
+        <h2 id="sc-objectives" class="text-base font-semibold text-ink">
+          Learning objectives
+        </h2>
+        <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">
+          {s.objectives.map((o) => (
+            <li>{o}</li>
+          ))}
+        </ul>
+      </section>
+      <section aria-labelledby="sc-explore" class="rounded-card border border-line bg-surface p-4" data-scenario-explore>
+        <h2 id="sc-explore" class="text-base font-semibold text-ink">
+          Try this
+        </h2>
+        <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-ink">
+          {s.explore.map((o) => (
+            <li>{o}</li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <div class="mt-6" data-lab-island={slug}>
+      <slot />
+    </div>
+    <noscript>
+      <p class="mt-4 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm">This interactive scenario needs JavaScript.</p>
+    </noscript>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <section aria-labelledby="sc-mistakes" data-common-mistakes>
+        <h2 id="sc-mistakes" class="text-lg font-semibold text-ink">
+          Common mistakes
+        </h2>
+        <dl class="mt-2 space-y-2 text-sm">
+          {s.mistakes.map((m) => (
+            <div>
+              <dt class="font-semibold text-ink">{m.title}</dt>
+              <dd class="text-muted">{m.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+      <div class="space-y-6">
+        {related.length > 0 && (
+          <section aria-labelledby="sc-related" data-related-lessons>
+            <h2 id="sc-related" class="text-lg font-semibold text-ink">
+              Related lesson
+            </h2>
+            <ul class="mt-2 space-y-1 text-sm">
+              {related.map((l) => (
+                <li>
+                  <a href={withBase(l!.href)}>
+                    {l!.code} {l!.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        <section aria-labelledby="sc-refs">
+          <h2 id="sc-refs" class="text-lg font-semibold text-ink">
+            References
+          </h2>
+          <ul class="mt-2 space-y-1 text-sm">
+            {lab.references.map((r) => (
+              <li>
+                <a href={r.url} rel="noopener" target="_blank">
+                  {r.title}
+                </a>{' '}
+                <span class="text-muted">({r.publisher})</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </div>
+    <nav class="mt-10 flex flex-wrap justify-between gap-3 border-t border-line pt-4 text-sm" aria-label={`Lab ${labId} scenarios`}>
+      {prev ? <a href={withBase(labPath(labId, prev.slug))}>← {prev.title}</a> : <a href={withBase(labPath(labId))}>← Lab overview</a>}
+      {next ? <a href={withBase(labPath(labId, next.slug))}>{next.title} →</a> : <a href={withBase(labPath(labId))}>Lab overview →</a>}
+    </nav>
+  </div>
+</LabLayout>

@@ -1,0 +1,109 @@
+---
+title: 'Lesson framework sample'
+description: 'A development-only page that shows every lesson component with neutral placeholder content.'
+status: draft
+devSample: true
+readingMinutes: 5
+---
+
+import {
+  Analogy,
+  CodeExample,
+  CommonMistakes,
+  Concept,
+  Diagram,
+  ExamTip,
+  ExpectedOutput,
+  ModernNote,
+  Objectives,
+  PracticeQuestions,
+  PrevNext,
+  QuickRevision,
+  StepWalkthrough,
+} from '../components/lesson';
+
+{/* DEVELOPMENT SAMPLE. Not approved Unit 1 material. Do not copy into 2_Lecture_Notes. */}
+
+<Objectives
+  items={[
+    'See how each lesson component looks in light and dark themes.',
+    'Check that long-form text stays readable at every screen width.',
+    'Confirm that code blocks, output and questions are keyboard accessible.',
+  ]}
+/>
+
+<Concept title="Concept explanation" id="concept">
+  This block holds the main explanation in short paragraphs. Real lessons are written and reviewed by faculty; the text here is placeholder
+  copy that only exists to exercise typography, spacing and inline `code` styling.
+
+  A second paragraph shows paragraph spacing. Lists also work:
+
+  - First point in a list
+  - Second point in a list
+</Concept>
+
+<Analogy>A component library is like a set of labelled boxes: every lesson uses the same boxes, so students always know where to look.</Analogy>
+
+<Diagram caption="Figure 1. Placeholder diagram: a three-step pipeline." description="Three boxes in a row labelled Write, Build and Run, joined by arrows.">
+  <svg viewBox="0 0 520 90" width="100%" style="max-width:520px" aria-hidden="true">
+    <g font-family="Inter Variable, sans-serif" font-size="15" text-anchor="middle">
+      <rect x="4" y="20" width="130" height="50" rx="10" fill="var(--primary-soft)" stroke="var(--primary)" />
+      <text x="69" y="50" fill="var(--text)">Write</text>
+      <rect x="194" y="20" width="130" height="50" rx="10" fill="var(--secondary-soft)" stroke="var(--secondary)" />
+      <text x="259" y="50" fill="var(--text)">Build</text>
+      <rect x="384" y="20" width="130" height="50" rx="10" fill="var(--accent-soft)" stroke="var(--accent)" />
+      <text x="449" y="50" fill="var(--text)">Run</text>
+      <path d="M138 45h50" stroke="var(--text-muted)" stroke-width="2" marker-end="url(#arrow)" />
+      <path d="M328 45h50" stroke="var(--text-muted)" stroke-width="2" marker-end="url(#arrow)" />
+    </g>
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0 0L10 5L0 10z" fill="var(--text-muted)" />
+      </marker>
+    </defs>
+  </svg>
+</Diagram>
+
+<CodeExample title="Program.cs">
+
+```csharp
+// Placeholder example used only to test code styling.
+string[] items = ["alpha", "beta", "gamma"];
+
+for (int i = 0; i < items.Length; i++)
+{
+    Console.WriteLine($"{i + 1}. {items[i]}");
+}
+```
+
+</CodeExample>
+
+<ExpectedOutput output={'1. alpha\n2. beta\n3. gamma'} />
+
+<StepWalkthrough
+  steps={[
+    { label: 'Line 2', detail: 'Creates an array of three strings using a collection expression.' },
+    { label: 'Line 4', detail: 'A for loop runs once for each index, from 0 to Length - 1.' },
+    { label: 'Line 6', detail: 'An interpolated string prints the position and the value.' },
+  ]}
+/>
+
+<CommonMistakes>
+  - Placeholder mistake one, shown to test list styling inside a callout.
+  - Placeholder mistake two.
+</CommonMistakes>
+
+<ModernNote>This callout explains where current .NET differs from older textbooks. Placeholder text.</ModernNote>
+
+<ExamTip>This callout gives advice on answering examination questions. Placeholder text.</ExamTip>
+
+<PracticeQuestions
+  questions={[
+    { q: 'Placeholder short-answer question to test layout.', marks: 2 },
+    { q: 'Placeholder question with a hint.', hint: 'Hints are revealed on demand and are never examination answer keys.', marks: 5 },
+  ]}
+/>
+
+<QuickRevision points={['Placeholder revision point one.', 'Placeholder revision point two.', 'Placeholder revision point three.']} />
+
+<PrevNext prev={{ title: 'Syllabus overview', href: 'syllabus/' }} next={{ title: 'Unit 1 overview', href: 'unit-1/' }} />

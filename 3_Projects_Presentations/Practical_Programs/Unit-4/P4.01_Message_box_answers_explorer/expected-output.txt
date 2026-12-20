@@ -1,0 +1,4 @@
+Delete / Delete the draft?: You chose Yes.
+Delete / Delete the draft?: You chose No.
+Submit / Submit the form now?: You chose OK.
+Submit / Submit the form now?: You chose Cancel.

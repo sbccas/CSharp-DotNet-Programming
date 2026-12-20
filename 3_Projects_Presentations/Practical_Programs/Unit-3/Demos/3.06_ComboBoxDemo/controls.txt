@@ -1,0 +1,4 @@
+(form)	Form	ComboBox demo	
+cboCourse	ComboBox		(form)
+cboSemester	ComboBox		(form)
+lblChoice	Label	Choose a course	(form)

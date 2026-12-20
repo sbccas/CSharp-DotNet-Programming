@@ -1,0 +1,62 @@
+{
+  "$comment": "Lab L07 scenarios: program file, bounded inputs and the input values verified against real runs (all = every allowed value). Read by src/labs/l07 and scripts/verify-lab-programs.mjs.",
+  "lab": "L07",
+  "scenarios": [
+    {
+      "slug": "if-else",
+      "file": "if-else.cs",
+      "inputs": [{ "name": "marks", "label": "Value of marks", "min": 0, "max": 100, "default": 72 }],
+      "verify": "all"
+    },
+    {
+      "slug": "switch",
+      "file": "switch.cs",
+      "inputs": [{ "name": "choice", "label": "Value of choice", "min": 0, "max": 6, "default": 2 }],
+      "verify": "all"
+    },
+    {
+      "slug": "for-loop",
+      "file": "for-loop.cs",
+      "inputs": [{ "name": "n", "label": "Value of n", "min": 0, "max": 10, "default": 4 }],
+      "verify": "all"
+    },
+    {
+      "slug": "while-loop",
+      "file": "while-loop.cs",
+      "inputs": [{ "name": "number", "label": "Value of number", "min": 0, "max": 99999, "default": 4725 }],
+      "verify": [
+        { "number": 4725 },
+        { "number": 0 },
+        { "number": 7 },
+        { "number": 10 },
+        { "number": 99 },
+        { "number": 100 },
+        { "number": 505 },
+        { "number": 1009 },
+        { "number": 9999 },
+        { "number": 10000 },
+        { "number": 12345 },
+        { "number": 99999 }
+      ]
+    },
+    {
+      "slug": "do-while",
+      "file": "do-while.cs",
+      "inputs": [{ "name": "limit", "label": "Value of limit", "min": 0, "max": 6, "default": 3 }],
+      "verify": "all"
+    },
+    { "slug": "foreach-loop", "file": "foreach-loop.cs", "inputs": [], "verify": "all" },
+    {
+      "slug": "nested-loops",
+      "file": "nested-loops.cs",
+      "inputs": [{ "name": "rows", "label": "Value of rows", "min": 1, "max": 5, "default": 3 }],
+      "verify": "all"
+    },
+    {
+      "slug": "break-continue",
+      "file": "break-continue.cs",
+      "inputs": [{ "name": "stopAfter", "label": "Value of stopAfter", "min": 0, "max": 10, "default": 7 }],
+      "verify": "all"
+    }
+  ]
+}

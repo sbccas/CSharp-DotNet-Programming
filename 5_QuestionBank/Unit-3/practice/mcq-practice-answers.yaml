@@ -1,0 +1,380 @@
+# Unit 3 SELF-ASSESSMENT PRACTICE answers (draft) - Course 403 C#.NET
+# This is NOT the faculty answer key and NOT examination material. Unapproved academic draft (P-15).
+# Publication status: NOT approved. Kept out of Git (.gitignore) and used only by the local review build (P-18).
+# answer = 0-based option index (a list for multiple-answer questions).
+unit: 3
+classification: self-assessment-practice
+status: draft
+approvedForPublication: false
+questionBank: 5_QuestionBank/Unit-3/mcq.yaml
+answers:
+  - id: u3-q001
+    answer: 1
+    explanation: "The title bar shows the Text property; Name is used in code."
+  - id: u3-q002
+    answer: 0
+    explanation: "FormClosing has e.Cancel."
+  - id: u3-q003
+    answer: 0
+    explanation: "ShowDialog blocks the caller until the form closes."
+  - id: u3-q004
+    answer: 0
+    explanation: "Load is the usual place to set initial values."
+  - id: u3-q005
+    answer: 2
+    explanation: "Properties can be set and read before the form is shown."
+    verify: output
+    verifyForms: true
+  - id: u3-q006
+    answer: 1
+    explanation: "TextLength reports the current length; MaxLength limits it."
+  - id: u3-q007
+    answer: 1
+    explanation: "TextChanged also covers pasting and changes from code."
+  - id: u3-q008
+    answer: 2
+    explanation: "AppendText appends at the end and moves the caret there."
+  - id: u3-q009
+    answer: [3]
+    explanation: "Disabled controls cannot be selected; MaxLength = 0 means the default limit."
+  - id: u3-q010
+    answer: 1
+    explanation: "MaxLength limits typing and pasting by the user, not assignments made in code."
+    verify: output
+    verifyForms: true
+  - id: u3-q011
+    answer: 1
+    explanation: "A Label displays captions and results."
+  - id: u3-q012
+    answer: 0
+    explanation: "TextAlign takes a ContentAlignment value."
+  - id: u3-q013
+    answer: 0
+    explanation: "Label inherits Click from Control."
+  - id: u3-q014
+    answer: 0
+    explanation: "Alt with the following letter moves to the next control in tab order."
+  - id: u3-q015
+    answer: 3
+    explanation: "AutoSize fits the label to its text."
+  - id: u3-q016
+    answer: 0
+    explanation: "Click is raised by mouse or keyboard activation."
+  - id: u3-q017
+    answer: 1
+    explanation: "AcceptButton is for Enter."
+  - id: u3-q018
+    answer: 3
+    explanation: "sender is the source object."
+  - id: u3-q019
+    answer: 0
+    explanation: "Subscribe the same method to each button."
+  - id: u3-q020
+    answer: 0
+    explanation: "Enabled = false greys the button."
+  - id: u3-q021
+    answer: 2
+    explanation: "Items is an ObjectCollection."
+  - id: u3-q022
+    answer: 3
+    explanation: "Indexes start at 0, so -1 means none."
+  - id: u3-q023
+    answer: 2
+    explanation: "MultiColumn only changes the layout."
+  - id: u3-q024
+    answer: 3
+    explanation: "AddRange takes an array."
+  - id: u3-q025
+    answer: 0
+    explanation: "RemoveAt(0) removes \"x\"."
+    verify: output
+    verifyForms: true
+  - id: u3-q026
+    answer: 0
+    explanation: "The list drops down from the box."
+  - id: u3-q027
+    answer: 3
+    explanation: "Only DropDownList is selection-only."
+  - id: u3-q028
+    answer: 2
+    explanation: "It is raised when the selection changes."
+  - id: u3-q029
+    answer: 0
+    explanation: "The user may type any text."
+  - id: u3-q030
+    answer: 2
+    explanation: "SelectedText is the highlighted part of the edit box."
+  - id: u3-q031
+    answer: 2
+    explanation: "Checked is a bool."
+  - id: u3-q032
+    answer: 1
+    explanation: "CheckState then has three values."
+  - id: u3-q033
+    answer: 0
+    explanation: "Check boxes are independent."
+  - id: u3-q034
+    answer: 1
+    explanation: "Also raised when code changes Checked."
+  - id: u3-q035
+    answer: 1
+    explanation: "Its values are Unchecked, Checked, Indeterminate."
+  - id: u3-q036
+    answer: 1
+    explanation: "Image holds a System.Drawing.Image."
+  - id: u3-q037
+    answer: 2
+    explanation: "StretchImage ignores proportions."
+  - id: u3-q038
+    answer: 2
+    explanation: "GDI+ reports invalid data as ArgumentException."
+  - id: u3-q039
+    answer: 0
+    explanation: "Copy the image if the file must stay free."
+  - id: u3-q040
+    answer: 3
+    explanation: "The box takes the size of the image."
+  - id: u3-q041
+    answer: 2
+    explanation: "Radio buttons are mutually exclusive."
+  - id: u3-q042
+    answer: 1
+    explanation: "Each GroupBox is a separate group."
+  - id: u3-q043
+    answer: 1
+    explanation: "Set Checked = true."
+  - id: u3-q044
+    answer: 0
+    explanation: "Both controls changed their value."
+  - id: u3-q045
+    answer: 1
+    explanation: "The parent defines the group."
+  - id: u3-q046
+    answer: 1
+    explanation: "LinkLabel draws link areas."
+  - id: u3-q047
+    answer: 2
+    explanation: "Set it in the LinkClicked handler."
+  - id: u3-q048
+    answer: 2
+    explanation: "LinkArea gives start and length."
+  - id: u3-q049
+    answer: 1
+    explanation: "The program must handle LinkClicked."
+  - id: u3-q050
+    answer: 1
+    explanation: "Process.Start with UseShellExecute = true."
+  - id: u3-q051
+    answer: 0
+    explanation: "Horizontal and vertical."
+  - id: u3-q052
+    answer: 1
+    explanation: "Value lies between Minimum and Maximum."
+  - id: u3-q053
+    answer: 1
+    explanation: "Maximum - LargeChange + 1."
+  - id: u3-q054
+    answer: 1
+    explanation: "LargeChange applies to the track."
+  - id: u3-q055
+    answer: 1
+    explanation: "Only user actions raise Scroll."
+  - id: u3-q056
+    answer: 1
+    explanation: "System.Windows.Forms.Timer raises Tick."
+  - id: u3-q057
+    answer: 3
+    explanation: "Interval is in milliseconds."
+  - id: u3-q058
+    answer: 3
+    explanation: "They set Enabled."
+  - id: u3-q059
+    answer: 1
+    explanation: "It is a component in the component tray."
+  - id: u3-q060
+    answer: 2
+    explanation: "It releases the underlying timer."
+  - id: u3-q061
+    answer: 2
+    explanation: "It is a container."
+  - id: u3-q062
+    answer: 3
+    explanation: "AutoScroll shows bars as needed."
+  - id: u3-q063
+    answer: 2
+    explanation: "Visible = false hides the container."
+  - id: u3-q064
+    answer: 1
+    explanation: "Panel has no caption."
+  - id: u3-q065
+    answer: 3
+    explanation: "None, FixedSingle or Fixed3D."
+  - id: u3-q066
+    answer: 3
+    explanation: "Columns appear only in Details view."
+  - id: u3-q067
+    answer: 2
+    explanation: "Each row is an item with sub-items."
+  - id: u3-q068
+    answer: 2
+    explanation: "Without it only the first column is highlighted."
+  - id: u3-q069
+    answer: 3
+    explanation: "SelectedItems may hold several rows."
+  - id: u3-q070
+    answer: 1
+    explanation: "Add ColumnHeader objects."
+  - id: u3-q071
+    answer: 0
+    explanation: "TreeView holds nodes."
+  - id: u3-q072
+    answer: 2
+    explanation: "Nodes contain child nodes."
+  - id: u3-q073
+    answer: 1
+    explanation: "e.Node is the new node."
+  - id: u3-q074
+    answer: 3
+    explanation: "ExpandAll expands the whole subtree."
+  - id: u3-q075
+    answer: 2
+    explanation: "There is one root with two children."
+    verify: output
+    verifyForms: true
+  - id: u3-q076
+    answer: 2
+    explanation: "ToolBar is a legacy .NET Framework control."
+  - id: u3-q077
+    answer: 3
+    explanation: "Buttons are ToolStripItem objects."
+  - id: u3-q078
+    answer: 1
+    explanation: "It separates groups of commands."
+  - id: u3-q079
+    answer: 1
+    explanation: "DisplayStyle allows text, image or both."
+  - id: u3-q080
+    answer: 0
+    explanation: "The Checked state then toggles."
+  - id: u3-q081
+    answer: 2
+    explanation: "StatusBar is a legacy control."
+  - id: u3-q082
+    answer: 3
+    explanation: "StatusBarPanel belongs to the legacy control."
+  - id: u3-q083
+    answer: 3
+    explanation: "Spring = true fills free space."
+  - id: u3-q084
+    answer: 2
+    explanation: "Its default Dock is Bottom."
+  - id: u3-q085
+    answer: 2
+    explanation: "It wraps a progress bar."
+  - id: u3-q086
+    answer: 1
+    explanation: "It derives from UserControl."
+  - id: u3-q087
+    answer: 3
+    explanation: "Public events form the interface."
+  - id: u3-q088
+    answer: 0
+    explanation: "Encapsulation keeps inner controls private."
+  - id: u3-q089
+    answer: 0
+    explanation: "The designer loads the compiled type."
+  - id: u3-q090
+    answer: 3
+    explanation: "UserControl is a ContainerControl, itself a Control."
+  - id: u3-q091
+    answer: 3
+    explanation: "Use MessageBox.Show."
+  - id: u3-q092
+    answer: 2
+    explanation: "The result names the button."
+  - id: u3-q093
+    answer: 2
+    explanation: "Buttons come from MessageBoxButtons."
+  - id: u3-q094
+    answer: 1
+    explanation: "Use the Visual Basic Interaction.InputBox or your own form."
+  - id: u3-q095
+    answer: 0
+    explanation: "MessageBoxIcon.Warning."
+  - id: u3-q096
+    answer: 3
+    explanation: "Only FormClosing can cancel the closing."
+  - id: u3-q097
+    answer: 0
+    explanation: "Show is not modal. Use ShowDialog when the answer is needed."
+  - id: u3-q098
+    answer: 2
+    explanation: "TextChanged is raised for each real change; setting the same text again raises nothing."
+    verify: output
+    verifyForms: true
+  - id: u3-q099
+    answer: 1
+    explanation: "AppendText adds at the end and scrolls with the caret."
+  - id: u3-q100
+    answer: 3
+    explanation: "One handler serves both buttons; sender tells which was clicked."
+    verify: output
+    verifyForms: true
+  - id: u3-q101
+    answer: 2
+    explanation: "These two form properties map the keys to buttons."
+  - id: u3-q102
+    answer: 1
+    explanation: "Removing the first item moves the others up, so index 1 holds Mango."
+    verify: output
+    verifyForms: true
+  - id: u3-q103
+    answer: 0
+    explanation: "Going backwards keeps unvisited indices valid."
+  - id: u3-q104
+    answer: 1
+    explanation: "DropDownList allows only the listed values."
+  - id: u3-q105
+    answer: 3
+    explanation: "Independent choices use check boxes, exclusive ones radio buttons."
+  - id: u3-q106
+    answer: 2
+    explanation: "Dispose the image, or load a copy from a stream."
+  - id: u3-q107
+    answer: 0
+    explanation: "Checking one radio button of a container unchecks the other."
+    verify: output
+    verifyForms: true
+  - id: u3-q108
+    answer: 0
+    explanation: "Radio buttons are exclusive within one container."
+  - id: u3-q109
+    answer: 1
+    explanation: "The largest value reachable is Maximum - LargeChange + 1."
+  - id: u3-q110
+    answer: 2
+    explanation: "Ticks continue while a message box is open."
+  - id: u3-q111
+    answer: 3
+    explanation: "A scrolling panel shows scroll bars when needed."
+  - id: u3-q112
+    answer: 2
+    explanation: "Columns with headings need a column based control."
+  - id: u3-q113
+    answer: 3
+    explanation: "A tree shows a hierarchy that can expand."
+  - id: u3-q114
+    answer: 0
+    explanation: "One method keeps the behaviour identical."
+  - id: u3-q115
+    answer: 1
+    explanation: "A user control packages layout and behaviour for reuse."
+  - id: u3-q116
+    answer: 0
+    explanation: "An event keeps the control independent of any form."
+  - id: u3-q117
+    answer: 1
+    explanation: "The returned DialogResult must be tested."
+  - id: u3-q118
+    answer: 3
+    explanation: "Validation keeps wrong input out and tells the user why."

@@ -1,0 +1,5 @@
+Sorted data: 5 12 19 23 34 47 52 61 78 90
+Search for: 61
+  low = 0, high = 9, middle = 4 (34)
+  low = 5, high = 9, middle = 7 (61)
+Found at index 7

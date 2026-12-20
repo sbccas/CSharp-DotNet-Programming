@@ -1,0 +1,4 @@
+(form)	Form	DataReader demo	
+btnRead	Button	Read students	(form)
+lvwStudents	ListView		(form)
+lblSummary	Label	No data read yet.	(form)

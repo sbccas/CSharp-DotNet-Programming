@@ -1,0 +1,45 @@
+id: p2-06
+number: P2.06
+title: Circle calculations with constants
+unit: 2
+topics:
+  - c403-u2-t03
+  - c403-u2-t02
+difficulty: beginner
+projectType: console
+problem: >-
+  Read the radius of a circular garden in metres and the cost of fencing per metre. Display the area, the circumference
+  and the fencing cost.
+objectives:
+  - Declare constants with const.
+  - Use meaningful variable names.
+  - Combine variables and constants in expressions.
+approach:
+  - Declare a constant for the largest accepted radius.
+  - Read and check radius and cost.
+  - Compute area, circumference and cost.
+  - Print the results with two decimal places.
+explanation: >-
+  Math.PI is a constant that .NET provides, so it should not be typed by hand. MaxRadius is declared with const because
+  it never changes while the program runs; an attempt to assign to it does not compile. Money is stored as decimal,
+  which represents decimal fractions exactly, so the length is converted to decimal before it is multiplied by the cost.
+commonMistakes:
+  - Typing 3.14 or 22/7 instead of Math.PI. 22/7 in C# is integer division and gives 3.
+  - Multiplying a double by a decimal without a cast. This does not compile.
+variations:
+  - Add the cost of grass per square metre.
+  - Let the user choose a circle or a rectangle.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      7
+      45.50
+    expectedOutputFile: expected-output.txt
+  - input: |
+      -2
+      45.50
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

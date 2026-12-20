@@ -1,0 +1,35 @@
+id: p2-30
+number: P2.30
+title: Matrix multiplication
+unit: 2
+topics:
+  - c403-u2-t04
+  - c403-u2-t08
+difficulty: advanced
+projectType: console
+problem: Multiply two matrices. Check first whether the multiplication is possible.
+objectives:
+  - State the size rule for matrix multiplication.
+  - Use three nested loops.
+  - Signal an impossible operation with null.
+approach:
+  - The number of columns of A must equal the number of rows of B.
+  - The result has the rows of A and the columns of B.
+  - Element [r, c] is the sum of a[r, k] * b[k, c] over all k.
+explanation: >-
+  The outer two loops choose one element of the result; the third loop adds the products of row r of A and column c of
+  B. A 2 x 3 matrix times a 3 x 2 matrix gives a 2 x 2 matrix. Multiply returns null when the sizes do not fit, so Main
+  must test the result before using it.
+commonMistakes:
+  - Multiplying element by element. That is a different operation.
+  - Forgetting to reset the sum to 0 for each element.
+variations:
+  - Multiply a matrix by the identity matrix and check the result.
+  - Calculate the square of a 3 x 3 matrix.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

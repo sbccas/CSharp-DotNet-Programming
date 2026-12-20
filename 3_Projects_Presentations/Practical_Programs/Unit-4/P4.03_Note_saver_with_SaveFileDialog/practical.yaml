@@ -1,0 +1,36 @@
+id: p4-03
+number: P4.03
+title: "Note saver with SaveFileDialog"
+unit: 4
+topics:
+  - c403-u4-t02
+difficulty: intermediate
+projectType: winforms
+problem: "Type a note and save it to a file chosen with SaveFileDialog, reporting success or the reason for failure."
+objectives:
+  - "Set Filter, DefaultExt and OverwritePrompt."
+  - "Write a file safely."
+requirements:
+  - "An empty note is not saved."
+  - "Cancel does nothing."
+approach:
+  - "Lay out the form: a multi-line box, a Save button and a status label."
+  - "btnSave, Click: Check the note, ask for a name and write the file."
+explanation: "OverwritePrompt makes the dialog ask before an existing file is replaced. WriteAllText can still fail, for example on a read only folder, so the program reports it and does not crash."
+commonMistakes:
+  - "Saying Saved before the write has succeeded."
+  - "Building a path by joining strings instead of using Path.Combine."
+variations:
+  - "Append to an existing file."
+  - "Remember the last saved name in the title bar."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/NoteSaverWithSaveFileDialog.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

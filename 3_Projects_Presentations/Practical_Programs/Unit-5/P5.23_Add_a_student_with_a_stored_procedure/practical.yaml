@@ -1,0 +1,37 @@
+id: p5-23
+number: P5.23
+unit: 5
+projectType: winforms
+title: "Add a student with a stored procedure"
+topics: [c403-u5-t13]
+difficulty: intermediate
+problem: "Call a stored procedure that inserts a student and returns the new id."
+objectives:
+  - "Set CommandType to StoredProcedure."
+  - "Read an OUTPUT parameter."
+requirements:
+  - "The procedure dbo.usp_AddStudent from the setup script is used."
+  - "A repeated roll number gives a message."
+approach:
+  - "Add one parameter for each parameter of the procedure."
+  - "Execute and show the value of the output parameter."
+explanation: "The new identity value is produced by the database, and the procedure hands it back through @NewId. Errors raised inside the procedure arrive as SqlException."
+commonMistakes:
+  - "Leaving CommandType as Text."
+  - "Not setting the direction of the output parameter."
+variations:
+  - "Let the user choose the department."
+  - "Extend the procedure to refuse an empty name."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ProcedureInsert.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

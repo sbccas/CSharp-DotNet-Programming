@@ -1,0 +1,36 @@
+id: p2-41
+number: P2.41
+title: Methods with optional and named parameters
+unit: 2
+topics:
+  - c403-u2-t07
+difficulty: beginner
+projectType: console
+problem: >-
+  Write a method that calculates the fee for a course with an optional discount and an optional number of instalments.
+  Call it in different ways. Add an overloaded method that prints a line.
+objectives:
+  - Declare parameters with default values.
+  - Call a method with named arguments.
+  - Overload a method.
+approach:
+  - FeePerInstalment(total, discountPercent = 0, instalments = 1) returns the amount of one instalment.
+  - Call it with one, two and three arguments and with named arguments.
+  - Write two versions of Line with different parameters.
+explanation: >-
+  Optional parameters must come after the required ones, and the compiler inserts their default values at the call.
+  Named arguments make a call readable and allow a parameter to be skipped. Overloaded methods share a name but must
+  differ in their parameters; a different return type alone is not enough.
+commonMistakes:
+  - Placing an optional parameter before a required one.
+  - Writing two methods that differ only in the return type.
+variations:
+  - Use a params int[] parameter to add any number of extra charges.
+  - Return both the instalment and the total after discount.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

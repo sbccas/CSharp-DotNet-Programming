@@ -1,0 +1,38 @@
+id: p2-16
+number: P2.16
+title: Multiplication table
+unit: 2
+topics:
+  - c403-u2-t08
+difficulty: beginner
+projectType: console
+problem: Read a whole number and print its multiplication table from 1 to 10, with the numbers aligned in columns.
+objectives:
+  - Use a for loop with a known number of passes.
+  - Align numbers in the output.
+  - Trace the loop variable.
+approach:
+  - Read the number and check it.
+  - Let i run from 1 to 10.
+  - In each pass print number, i and number * i.
+explanation: >-
+  The for statement keeps the start value, the condition and the step in one line, which fits a loop with a known number
+  of passes. The formats {0,4} and {1,2} reserve a minimum width, so the columns stay aligned.
+commonMistakes:
+  - Placing a semicolon after the for line. The loop then has an empty body.
+  - Using i < 10, which omits the last line.
+variations:
+  - Print the table in reverse order.
+  - Print all tables from 1 to 5 next to each other with nested loops.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      7
+    expectedOutputFile: expected-output.txt
+  - input: |
+      x
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

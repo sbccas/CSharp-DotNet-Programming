@@ -1,0 +1,4 @@
+80, 75, 91: Total 246, 82.00% | PASS, grade A
+90, 30, 88: Total 208, 69.33% | FAIL, grade -
+45, 50, 40: Total 135, 45.00% | PASS, grade C
+101, 50, 50: Marks must be 0 to 100.

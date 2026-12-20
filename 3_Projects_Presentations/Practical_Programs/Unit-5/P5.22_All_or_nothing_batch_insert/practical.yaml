@@ -1,0 +1,37 @@
+id: p5-22
+number: P5.22
+unit: 5
+projectType: winforms
+title: "All-or-nothing batch insert"
+topics: [c403-u5-t04]
+difficulty: advanced
+problem: "Insert several students typed on separate lines, adding none of them if any line is wrong."
+objectives:
+  - "Reuse one command with changing parameter values."
+  - "Rely on rollback when a transaction is not committed."
+requirements:
+  - "A wrong line or repeated roll number adds nothing."
+  - "Empty lines are ignored."
+approach:
+  - "Lay out a multiline box and an Import button."
+  - "Insert inside a transaction and commit only after the last line."
+explanation: "Disposing a transaction that was not committed rolls it back, so an early return is safe. One prepared set of parameters serves every line."
+commonMistakes:
+  - "Committing inside the loop."
+  - "Adding the same parameters again for every line."
+variations:
+  - "Read the lines from a text file."
+  - "Report every bad line before importing."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/BatchInsert.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

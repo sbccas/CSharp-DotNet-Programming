@@ -1,0 +1,3 @@
+At start: Ready, 0 characters
+After typing: Editing, 28 characters
+Docked: Bottom

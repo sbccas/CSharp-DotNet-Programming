@@ -1,0 +1,12 @@
+---
+import { EXPERIENCE_LABEL, type Experience } from '../../data/labs';
+const { kind } = Astro.props as { kind: Experience };
+---
+
+<abbr
+  title={EXPERIENCE_LABEL[kind]}
+  class="inline-flex min-w-7 items-center justify-center rounded-chip border border-accent/30 bg-accent-soft px-1.5 py-0.5 font-mono text-[0.7rem] font-semibold text-accent no-underline"
+>
+  {kind}
+  <span class="sr-only">: {EXPERIENCE_LABEL[kind]}</span>
+</abbr>

@@ -1,0 +1,5 @@
+After Cancel: Nickname: Student
+Asked: Use the name Coder?
+After No: Nickname: Student
+Asked: Use the name Coder?
+After Yes: Nickname: Coder

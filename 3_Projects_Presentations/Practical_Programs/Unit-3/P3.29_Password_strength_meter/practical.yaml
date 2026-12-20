@@ -1,0 +1,39 @@
+id: p3-29
+number: P3.29
+title: "Password strength meter"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t03
+difficulty: intermediate
+projectType: winforms
+problem: "Rate a typed password as weak, fair or strong while it is typed."
+objectives:
+  - "Inspect characters of a string."
+  - "Give immediate feedback with a ProgressBar and a Label."
+requirements:
+  - "One point each for length 8 or more, a capital, a digit and a symbol."
+  - "The password is hidden unless Show is ticked."
+  - "Nothing is stored."
+approach:
+  - "Lay out the form: a password box, a Show check box, a bar and a verdict label."
+  - "txtPass, TextChanged: Count the points and show the verdict."
+  - "chkShow, CheckedChanged: Show or hide the characters."
+explanation: "The Any method tests whether at least one character meets a condition. This simple score is a teaching aid; real strength depends mostly on length and on avoiding common passwords."
+commonMistakes:
+  - "Keeping the typed password in a log."
+  - "Calling the score a security guarantee."
+variations:
+  - "List which rules are still missing."
+  - "Reject common words."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/PasswordStrengthMeter.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

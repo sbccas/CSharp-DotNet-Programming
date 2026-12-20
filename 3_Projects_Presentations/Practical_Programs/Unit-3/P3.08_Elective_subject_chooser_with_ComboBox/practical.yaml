@@ -1,0 +1,38 @@
+id: p3-08
+number: P3.08
+title: "Elective subject chooser with ComboBox"
+unit: 3
+topics:
+  - c403-u3-t06
+  - c403-u3-t04
+difficulty: beginner
+projectType: winforms
+problem: "Fill a ComboBox with electives, show the position of the chosen one and allow a new elective to be added."
+objectives:
+  - "Add items to a ComboBox from code."
+  - "Handle SelectedIndexChanged."
+requirements:
+  - "Nothing is selected at start."
+  - "A new name is added only once, ignoring case."
+approach:
+  - "Lay out the form: a drop-down list, a text box with an Add button and a result label."
+  - "cboElective, SelectedIndexChanged: Show the selection and its position."
+  - "btnAdd, Click: Add the typed name if it is new, then select it."
+explanation: "FindStringExact searches the items without regard to case. Items.Add returns the index of the new item, which is then assigned to SelectedIndex so that the event updates the label."
+commonMistakes:
+  - "Reading SelectedItem when nothing is selected."
+  - "Allowing the same item twice."
+variations:
+  - "Sort the list."
+  - "Remove the selected elective."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ElectiveSubjectChooserWithComboBox.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

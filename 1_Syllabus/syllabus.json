@@ -1,0 +1,538 @@
+{
+  "$schemaVersion": 1,
+  "source": {
+    "file": "1_Syllabus/Syllabus 403 CSharp Dot NET.pdf",
+    "sha256": "b03ba3e393b3613bc23bde1cbf5a91fa96cb550d0bd1770f05826139c96f5b1d",
+    "pages": 2,
+    "transcribedOn": "2026-12-09",
+    "facultyVerified": false,
+    "transcriptionNotes": [
+      "Topic text is copied from the PDF; runs of spaces are collapsed to one.",
+      "3.18 is printed as '3.18Implementation of User Controls' (no space after the code); stored without the formatting slip.",
+      "Official spellings are preserved, including 'DataAdepter' (5.6) and lowercase control names such as 'Textbox'.",
+      "The PDF does not name the university; VNSGU affiliation comes from the project owner."
+    ]
+  },
+  "course": {
+    "code": "403",
+    "title": "C#.NET",
+    "programme": "B.Sc. (I.T.)",
+    "semester": 4,
+    "university": "Veer Narmad South Gujarat University (VNSGU)",
+    "credits": 4,
+    "teachingHoursPerWeek": 4,
+    "minimumWeeksPerSemester": 15,
+    "effectiveFrom": "June 2024",
+    "purpose": "This course helps to learn basics programming of windows forms applications using C#.NET",
+    "objective": "The objective of the course is to impart basic introduction to Microsoft .NET technology and concepts of GUI applications.",
+    "prerequisites": "Knowledge of Programming, Object Oriented Programming and Database Management System",
+    "teachingMethodology": "Class Room Teaching, Discussion and Assignment",
+    "courseOutcomes": [
+      {
+        "id": "CO1",
+        "text": "Students will be able to learn about Microsoft .NET Core Technology and the importance of Object Oriented Programming."
+      },
+      {
+        "id": "CO2",
+        "text": "Students will be able to learn about how to connect database by using ADO.NET and perform CRUD operations on database."
+      },
+      {
+        "id": "CO3",
+        "text": "Students will be able to develop windows form based applications using C#.NET."
+      }
+    ],
+    "coPsoMapping": {
+      "status": "blank-in-official-document",
+      "psos": [
+        "PSO1",
+        "PSO2",
+        "PSO3",
+        "PSO4",
+        "PSO5"
+      ]
+    },
+    "referenceBooks": [
+      "C# 11 and .NET 7 by Mark J. Price, Packt Publishing Ltd., 2022",
+      "C# 7 and .NET Core Cookbook by Dirk Strauss, O'Reilly, 2017",
+      "C# 7 and .NET Core: Modern Cross-Platform Development by Mark J. Price, Packt Publishing Ltd., 2017",
+      "Windows Forms Programming in C# by Chris Sells, Addison-Wesley Professional, 2003",
+      "Visual C#.NET: Console Applications and Windows Forms by Fernando Almeida, 2018",
+      "Windows Forms in Action - Second Edition of Windows Forms Programming with C# by Erik Brown, Manning, 2006"
+    ]
+  },
+  "units": [
+    {
+      "id": "c403-u1",
+      "number": 1,
+      "officialTitle": "C#.NET and the .NET Core",
+      "plannedMilestone": "Milestone 1",
+      "topics": [
+        {
+          "id": "c403-u1-t01",
+          "code": "1.1",
+          "officialTitle": "Overview of .NET Core",
+          "status": "approved",
+          "clarification": ".NET Core was renamed .NET from version 5 (2020); current LTS is .NET 10."
+        },
+        {
+          "id": "c403-u1-t02",
+          "code": "1.2",
+          "officialTitle": ".NET Core Architecture",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t03",
+          "code": "1.3",
+          "officialTitle": "Common Language Runtime",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t04",
+          "code": "1.4",
+          "officialTitle": "Common Type System",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t05",
+          "code": "1.5",
+          "officialTitle": "Common Language Specification",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t06",
+          "code": "1.6",
+          "officialTitle": "Microsoft Intermediate Language",
+          "status": "approved",
+          "clarification": "Standardised name is Common Intermediate Language (CIL, ECMA-335)."
+        },
+        {
+          "id": "c403-u1-t07",
+          "code": "1.7",
+          "officialTitle": ".NET Core Assemblies and Libraries",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t08",
+          "code": "1.8",
+          "officialTitle": "Namespaces",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t09",
+          "code": "1.9",
+          "officialTitle": "Class Libraries",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u1-t10",
+          "code": "1.10",
+          "officialTitle": "Introduction of Visual Studio.Net - IDE",
+          "status": "approved",
+          "clarification": "Visual Studio .NET was the 2002-2003 product name; taught with the faculty-approved Visual Studio version."
+        },
+        {
+          "id": "c403-u1-t11",
+          "code": "1.11",
+          "officialTitle": "Appsettings.json",
+          "status": "approved",
+          "clarification": "Not included in console or Windows Forms templates by default; requires Microsoft.Extensions.Configuration.Json."
+        }
+      ]
+    },
+    {
+      "id": "c403-u2",
+      "number": 2,
+      "officialTitle": "Programming in C#.Net Core",
+      "plannedMilestone": "Milestone 2",
+      "topics": [
+        {
+          "id": "c403-u2-t01",
+          "code": "2.1",
+          "officialTitle": "Data Type",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u2-t02",
+          "code": "2.2",
+          "officialTitle": "Variables",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u2-t03",
+          "code": "2.3",
+          "officialTitle": "Constants",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u2-t04",
+          "code": "2.4",
+          "officialTitle": "Arrays",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u2-t05",
+          "code": "2.5",
+          "officialTitle": "Control Array",
+          "status": "approved",
+          "clarification": "Visual Basic 6 concept with no direct C# equivalent; emulated with Control[] or List<T> and a shared event handler."
+        },
+        {
+          "id": "c403-u2-t06",
+          "code": "2.6",
+          "officialTitle": "Collections",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u2-t07",
+          "code": "2.7",
+          "officialTitle": "Functions",
+          "status": "approved",
+          "clarification": "C# terminology is 'methods'."
+        },
+        {
+          "id": "c403-u2-t08",
+          "code": "2.8",
+          "officialTitle": "Control Flow statements",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "c403-u3",
+      "number": 3,
+      "officialTitle": "WinForms Standard Controls with Properties, Events and Methods",
+      "plannedMilestone": "Milestone 3",
+      "topics": [
+        {
+          "id": "c403-u3-t01",
+          "code": "3.1",
+          "officialTitle": "Form",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u3-t02",
+          "code": "3.2",
+          "officialTitle": "Textbox",
+          "status": "approved",
+          "clarification": "API name: TextBox."
+        },
+        {
+          "id": "c403-u3-t03",
+          "code": "3.3",
+          "officialTitle": "Label",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u3-t04",
+          "code": "3.4",
+          "officialTitle": "Button",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u3-t05",
+          "code": "3.5",
+          "officialTitle": "Listbox",
+          "status": "approved",
+          "clarification": "API name: ListBox."
+        },
+        {
+          "id": "c403-u3-t06",
+          "code": "3.6",
+          "officialTitle": "Combobox",
+          "status": "approved",
+          "clarification": "API name: ComboBox."
+        },
+        {
+          "id": "c403-u3-t07",
+          "code": "3.7",
+          "officialTitle": "Checkbox",
+          "status": "approved",
+          "clarification": "API name: CheckBox."
+        },
+        {
+          "id": "c403-u3-t08",
+          "code": "3.8",
+          "officialTitle": "Picturebox",
+          "status": "approved",
+          "clarification": "API name: PictureBox."
+        },
+        {
+          "id": "c403-u3-t09",
+          "code": "3.9",
+          "officialTitle": "Radiobutton",
+          "status": "approved",
+          "clarification": "API name: RadioButton."
+        },
+        {
+          "id": "c403-u3-t10",
+          "code": "3.10",
+          "officialTitle": "Linklabel",
+          "status": "approved",
+          "clarification": "API name: LinkLabel."
+        },
+        {
+          "id": "c403-u3-t11",
+          "code": "3.11",
+          "officialTitle": "Scrollbar",
+          "status": "approved",
+          "clarification": "Two controls: HScrollBar and VScrollBar."
+        },
+        {
+          "id": "c403-u3-t12",
+          "code": "3.12",
+          "officialTitle": "Timer",
+          "status": "approved",
+          "clarification": "System.Windows.Forms.Timer."
+        },
+        {
+          "id": "c403-u3-t13",
+          "code": "3.13",
+          "officialTitle": "Panel",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u3-t14",
+          "code": "3.14",
+          "officialTitle": "Listview",
+          "status": "approved",
+          "clarification": "API name: ListView."
+        },
+        {
+          "id": "c403-u3-t15",
+          "code": "3.15",
+          "officialTitle": "Treeview",
+          "status": "approved",
+          "clarification": "API name: TreeView."
+        },
+        {
+          "id": "c403-u3-t16",
+          "code": "3.16",
+          "officialTitle": "Toolbar",
+          "status": "approved",
+          "clarification": "ToolBar was removed in .NET Core 3.1; in .NET 10 the type exists only for binary compatibility and cannot be instantiated (WFDEV006). Modern replacement: ToolStrip (topic 4.7)."
+        },
+        {
+          "id": "c403-u3-t17",
+          "code": "3.17",
+          "officialTitle": "StatusBar",
+          "status": "approved",
+          "clarification": "Removed in .NET Core 3.1; cannot be instantiated in .NET 10 (WFDEV006). Modern replacement: StatusStrip (topic 4.8)."
+        },
+        {
+          "id": "c403-u3-t18",
+          "code": "3.18",
+          "officialTitle": "Implementation of User Controls",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u3-t19",
+          "code": "3.19",
+          "officialTitle": "Messagebox and Inputbox",
+          "status": "approved",
+          "clarification": "API name: MessageBox. C# has no InputBox class; use Microsoft.VisualBasic.Interaction.InputBox or a custom dialog form."
+        }
+      ]
+    },
+    {
+      "id": "c403-u4",
+      "number": 4,
+      "officialTitle": "Built-In Dialog Boxes, Containers and Menus",
+      "plannedMilestone": "Milestone 4",
+      "topics": [
+        {
+          "id": "c403-u4-t01",
+          "code": "4.1",
+          "officialTitle": "OpenFileDialog",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t02",
+          "code": "4.2",
+          "officialTitle": "SaveFileDialog",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t03",
+          "code": "4.3",
+          "officialTitle": "FontDialog",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t04",
+          "code": "4.4",
+          "officialTitle": "ColorDialog",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t05",
+          "code": "4.5",
+          "officialTitle": "PrintDialog",
+          "status": "approved",
+          "clarification": "Used together with PrintDocument."
+        },
+        {
+          "id": "c403-u4-t06",
+          "code": "4.6",
+          "officialTitle": "MenuStrip",
+          "status": "approved",
+          "clarification": "Replaced MainMenu."
+        },
+        {
+          "id": "c403-u4-t07",
+          "code": "4.7",
+          "officialTitle": "ToolStrip",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t08",
+          "code": "4.8",
+          "officialTitle": "StatusStrip",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t09",
+          "code": "4.9",
+          "officialTitle": "FlowLayoutPanel",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t10",
+          "code": "4.10",
+          "officialTitle": "GroupBoxPanel",
+          "status": "approved",
+          "clarification": "No control of this name exists; taught as GroupBox and Panel."
+        },
+        {
+          "id": "c403-u4-t11",
+          "code": "4.11",
+          "officialTitle": "SplitContainer",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t12",
+          "code": "4.12",
+          "officialTitle": "TabControl",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u4-t13",
+          "code": "4.13",
+          "officialTitle": "TableLayoutPanel",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "c403-u5",
+      "number": 5,
+      "officialTitle": "Database Programming with ADO.NET",
+      "plannedMilestone": "Milestone 5",
+      "topics": [
+        {
+          "id": "c403-u5-t01",
+          "code": "5.1",
+          "officialTitle": "ADO.NET Architecture",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t02",
+          "code": "5.2",
+          "officialTitle": "ADO.NET Components",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t03",
+          "code": "5.3",
+          "officialTitle": "Connection Object",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t04",
+          "code": "5.4",
+          "officialTitle": "Command Object",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t05",
+          "code": "5.5",
+          "officialTitle": "DataReader Object",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t06",
+          "code": "5.6",
+          "officialTitle": "DataAdepter Object",
+          "status": "approved",
+          "clarification": "Official spelling preserved; API name: DataAdapter."
+        },
+        {
+          "id": "c403-u5-t07",
+          "code": "5.7",
+          "officialTitle": "SQL Server .NET Data Provider",
+          "status": "approved",
+          "clarification": "System.Data.SqlClient is deprecated; use Microsoft.Data.SqlClient."
+        },
+        {
+          "id": "c403-u5-t08",
+          "code": "5.8",
+          "officialTitle": "OLEDB .NET Data Provider",
+          "status": "approved",
+          "clarification": "System.Data.OleDb NuGet package, Windows only; Access requires a matching 32/64-bit ACE driver."
+        },
+        {
+          "id": "c403-u5-t09",
+          "code": "5.9",
+          "officialTitle": "DataSet Object",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t10",
+          "code": "5.10",
+          "officialTitle": "DataGrid Object",
+          "status": "approved",
+          "clarification": "DataGrid cannot be instantiated in .NET 10 (WFDEV006); practicals use DataGridView."
+        },
+        {
+          "id": "c403-u5-t11",
+          "code": "5.11",
+          "officialTitle": "Design time data binding",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t12",
+          "code": "5.12",
+          "officialTitle": "Runtime data binding",
+          "status": "approved"
+        },
+        {
+          "id": "c403-u5-t13",
+          "code": "5.13",
+          "officialTitle": "Working with Stored Procedures",
+          "status": "approved"
+        }
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "c403-supp-oop",
+      "title": "Supplementary: Object-Oriented Programming Refresher – Supports CO1",
+      "placement": "End of Unit 2",
+      "supportsOutcome": "CO1",
+      "officialTopic": false,
+      "status": "draft",
+      "coverage": [
+        "Classes and objects",
+        "Fields, properties and methods",
+        "Constructors",
+        "Encapsulation and access modifiers",
+        "Static and instance members",
+        "Inheritance",
+        "Polymorphism: overloading and overriding",
+        "Abstract classes and interfaces",
+        "Composition",
+        "Introduction to exception handling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+A x B (2 x 2)
+   58   64
+  139  154
+B x A (3 x 3)
+   39   54   69
+   49   68   87
+   59   82  105
+A x A
+  not possible: the sizes do not fit

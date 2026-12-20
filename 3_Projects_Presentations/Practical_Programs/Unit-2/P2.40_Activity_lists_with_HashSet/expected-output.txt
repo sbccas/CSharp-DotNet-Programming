@@ -1,0 +1,5 @@
+Duplicate registration: 104
+Both activities:  104 110
+At least one:     101 102 104 107 110 115
+Only music:       101 107
+104 in sports:    True

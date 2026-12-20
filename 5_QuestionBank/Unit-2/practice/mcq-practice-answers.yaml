@@ -1,0 +1,425 @@
+# Unit 2 SELF-ASSESSMENT PRACTICE answers (draft) - Course 403 C#.NET
+# Classification: self-assessment practice. This is NOT the faculty answer key and NOT examination material.
+# The restricted faculty answer key stays in ../_private/ (git-ignored, never copied into any build).
+# Prepared on 2026-12-12 (Batch 1, Phase 2e) for the practice MCQs in ../mcq.yaml; answers and explanations are
+# unapproved academic drafts pending faculty review (P-15).
+# Publication status: NOT approved. Kept out of Git (.gitignore) and used only by the local review build (P-18).
+# answer = 0-based option index (a list for multiple-answer questions). verify/verifyCode are read only by
+# website/scripts/verify-question-bank.mjs.
+unit: 2
+classification: self-assessment-practice
+status: draft
+approvedForPublication: false
+questionBank: 5_QuestionBank/Unit-2/mcq.yaml
+answers:
+  - id: u2-q001
+    answer: 3
+    explanation: long is a 64-bit integer, so it uses 8 bytes. int uses 4 bytes and decimal uses 16 bytes.
+    verify: output
+    verifyCode: Console.Write(sizeof(long));
+  - id: u2-q002
+    answer: 1
+    explanation: >-
+      decimal stores decimal fractions such as 0.10 exactly. double and float store them in binary, which gives
+      small errors.
+  - id: u2-q003
+    answer: 0
+    explanation: >-
+      Both operands of a / b are int, so the fractional part is dropped. In a / 2.0 one operand is double, so the
+      result is 3.5.
+    verify: output
+  - id: u2-q004
+    answer: 0
+    explanation: A cast from double to int removes the fractional part; it does not round. Convert.ToInt32 would give 10.
+    verify: output
+  - id: u2-q005
+    answer: 2
+    explanation: 'A byte holds 0 to 255. Without a checked context the value wraps around: 260 - 256 = 4.'
+    verify: output
+  - id: u2-q006
+    answer: 2
+    explanation: >-
+      The literal 3.5 is a double. Information could be lost, so the compiler asks for an explicit cast (error
+      CS0266).
+    verify: CS0266
+  - id: u2-q007
+    answer:
+      - 0
+      - 2
+      - 4
+    explanation: int, bool and DateTime are structs, which are value types. string and every array are reference types.
+  - id: u2-q008
+    answer: 0
+    explanation: Strings are immutable. Methods such as ToUpper return a new string and leave the original as it was.
+  - id: u2-q009
+    answer: 1
+    explanation: The operator ?? returns its right operand when the left one is null, so -1 is printed.
+    verify: output
+  - id: u2-q010
+    answer: 1
+    explanation: >-
+      TryParse returns false for invalid text. Parse and Convert.ToInt32 throw a FormatException, and a string
+      cannot be cast to int.
+  - id: u2-q011
+    answer: 1
+    explanation: 'In c + 1 the char is converted to int: 65 + 1 = 66. The cast back to char gives the letter B.'
+    verify: output
+  - id: u2-q012
+    answer: 2
+    explanation: >-
+      A name may start with a letter or an underscore. It cannot start with a digit, contain a hyphen or be a
+      keyword.
+  - id: u2-q013
+    answer: 1
+    explanation: >-
+      A local variable has no default value. The compiler reports error CS0165. Only fields and array elements get
+      default values.
+    verify: CS0165
+  - id: u2-q014
+    answer: 2
+    explanation: int is a value type, so b receives a copy of the value. Changing b does not change a.
+    verify: output
+  - id: u2-q015
+    answer: 3
+    explanation: An array is an object. y = x copies the reference, so both variables refer to the same array.
+    verify: output
+  - id: u2-q016
+    answer: 1
+    explanation: >-
+      var lets the compiler find the type from the initial value. After that the type is fixed, as if it had been
+      written out.
+    verify: CS0029
+    verifyCode: var x = 5; x = "five"; Console.Write(x);
+  - id: u2-q017
+    answer: 0
+    explanation: '4.0 is a double literal, so the int is converted and the result is a double: 2.5.'
+    verify: output
+    verifyCode: 'var x = 10 / 4.0; Console.Write(x.GetType() == typeof(double) ? "double" : "other");'
+  - id: u2-q018
+    answer: 1
+    explanation: >-
+      Fields get a default value: 0 for numbers, false for bool and null for references. Only local variables must
+      be assigned first.
+  - id: u2-q019
+    answer:
+      - 0
+      - 3
+    explanation: >-
+      A variable exists only in the block in which it is declared. Other methods receive values through parameters
+      or share fields.
+  - id: u2-q020
+    answer: 0
+    explanation: >-
+      i++ gives 5 and makes i 6. ++i makes i 7 and gives 7. So j is 5 + 7 = 12. Such expressions are hard to read
+      and should be avoided.
+    verify: output
+  - id: u2-q021
+    answer: 1
+    explanation: Local variables and parameters use camelCase. PascalCase is used for classes, methods and properties.
+  - id: u2-q022
+    answer: 0
+    explanation: t += creates a new string and stores its reference in t. The string that s refers to is not changed.
+    verify: output
+  - id: u2-q023
+    answer: 3
+    explanation: The compiler calculates the value and writes it into the compiled code wherever the constant is used.
+  - id: u2-q024
+    answer: 3
+    explanation: A constant cannot be assigned after its declaration. The compiler reports error CS0131.
+    verify: CS0131
+  - id: u2-q025
+    answer: 3
+    explanation: >-
+      DateTime.Now is known only at run time, and DateTime is not a type that const allows. The other values can be
+      calculated by the compiler.
+    verify: CS0283
+    verifyCode: const DateTime Start = DateTime.Now; Console.Write(Start);
+  - id: u2-q026
+    answer: 0
+    explanation: 'A const member is implicitly static, so it belongs to the class: Circle.Pi, not circle1.Pi.'
+  - id: u2-q027
+    answer:
+      - 0
+      - 1
+    explanation: >-
+      After the constructor has finished, the field cannot be assigned again. An assignment elsewhere gives error
+      CS0191.
+  - id: u2-q028
+    answer: 3
+    explanation: >-
+      const needs a value at compile time. static readonly is assigned once at run time and is then protected
+      against changes.
+  - id: u2-q029
+    answer: 1
+    explanation: Mon is 1, so Tue is 2 and Wed is 3. The cast prints the number; without a cast the name is printed.
+    verify: output
+  - id: u2-q030
+    answer: 0
+    explanation: 'A constant may be calculated from other constants. The multiplication comes first: 10 + 1 = 11.'
+    verify: output
+  - id: u2-q031
+    answer: 3
+    explanation: The suffix m marks a decimal literal, f marks float and d marks double. Without a suffix the type is double.
+    verify: output
+    verifyCode: 'Console.Write(19.5m.GetType() == typeof(decimal) && 19.5.GetType() == typeof(double) ? "19.5m" : "other");'
+  - id: u2-q032
+    answer: 1
+    explanation: >-
+      readonly protects only the field, so no other array can be assigned. The elements of the array can still be
+      changed.
+  - id: u2-q033
+    answer: 0
+    explanation: >-
+      The compiler copied the old value into the program. A public static readonly field avoids this, because it is
+      read at run time.
+  - id: u2-q034
+    answer: 2
+    explanation: Indexes start at 0, so an array of 8 elements has the indexes 0 to 7. In general the last index is Length - 1.
+  - id: u2-q035
+    answer: 0
+    explanation: The elements of a new int array have the default value 0.
+    verify: output
+  - id: u2-q036
+    answer: 0
+    explanation: The valid indexes are 0, 1 and 2. The compiler does not check the index; the runtime does.
+    verify: IndexOutOfRangeException
+  - id: u2-q037
+    answer: 0
+    explanation: >-
+      Length is the number of all elements: 2 x 3 = 6. GetLength(1) is the number of columns. GetLength(0) would
+      give the rows.
+    verify: output
+  - id: u2-q038
+    answer: 3
+    explanation: A jagged array is an array of arrays. j has three rows, and the row with index 1 has two elements.
+    verify: output
+  - id: u2-q039
+    answer: 2
+    explanation: One pair of brackets with a comma stands for a rectangular array. int[][] is the type of a jagged array.
+    verify: output
+    verifyCode: >-
+      int[,] m = new int[3, 4]; Console.Write(m.GetLength(0) == 3 && m.GetLength(1) == 4 ? "int[,] m = new int[3,
+      4];" : "other");
+  - id: u2-q040
+    answer: 1
+    explanation: >-
+      The length is fixed. Array.Resize creates a new array, copies the elements and changes the variable. A List<T>
+      can grow.
+  - id: u2-q041
+    answer: 2
+    explanation: >-
+      Sort puts the elements in ascending order: 1,3,4. Reverse then turns the order around. Both change the array
+      itself.
+    verify: output
+  - id: u2-q042
+    answer:
+      - 0
+      - 1
+    explanation: foreach is made for reading. Use a for loop when you need the index or want to change the elements.
+  - id: u2-q043
+    answer: 3
+    explanation: Binary search drops half of the range in every step. That is correct only in sorted data.
+  - id: u2-q044
+    answer: 1
+    explanation: p holds the position of the largest element so far, not its value. It becomes 1 and then 3.
+    verify: output
+  - id: u2-q045
+    answer: 0
+    explanation: C# has no special control array feature. An ordinary array of controls and one shared handler do the same job.
+  - id: u2-q046
+    answer: 2
+    explanation: With one handler for many buttons, sender tells which button was clicked.
+  - id: u2-q047
+    answer: 2
+    explanation: sender has the type object, which has no Text property. It must be cast to Button first.
+  - id: u2-q048
+    answer:
+      - 2
+      - 3
+      - 4
+    explanation: Creation, adding to Controls and attaching the handler are needed. A name is useful but not necessary.
+  - id: u2-q049
+    answer: 0
+    explanation: The object exists in memory, but it is not part of the form, so nobody sees it.
+  - id: u2-q050
+    answer: 0
+    explanation: 'Tag has the type object. A cast is needed when the value is read: (int)button.Tag.'
+  - id: u2-q051
+    answer: 1
+    explanation: >-
+      All three handlers use the same variable i, and its value is 3 when the loop has ended. Copy it first: int
+      index = i; and use index.
+    verify: output
+    verifyCode: >-
+      var actions = new Action[3]; for (int i = 0; i < 3; i++) { actions[i] = () => Console.Write(i); }
+      actions[0]();
+  - id: u2-q052
+    answer: 0
+    explanation: It creates one array whose five elements are null. Each button must be created with new Button() in a loop.
+  - id: u2-q053
+    answer: 2
+    explanation: >-
+      The operator += adds a handler to an event. The method runs later, each time the event occurs. -= removes the
+      handler.
+  - id: u2-q054
+    answer: 3
+    explanation: >-
+      Controls holds only the direct children. A button inside a Panel belongs to the Controls collection of that
+      panel.
+  - id: u2-q055
+    answer: 0
+    explanation: A Click handler returns nothing and has the two parameters object sender and EventArgs e.
+  - id: u2-q056
+    answer: 0
+    explanation: The generic collections are in System.Collections.Generic. ArrayList and Hashtable are in System.Collections.
+  - id: u2-q057
+    answer: 2
+    explanation: A stack removes the newest item first. Pop removes 3; Peek then shows 2 without removing it.
+    verify: output
+  - id: u2-q058
+    answer: 1
+    explanation: A queue removes the oldest item first. After Dequeue removes A, B is at the front and two items remain.
+    verify: output
+  - id: u2-q059
+    answer: 1
+    explanation: >-
+      Assigning through the indexer adds a missing key and replaces the value of an existing key. So there are two
+      keys, and a has 5.
+    verify: output
+  - id: u2-q060
+    answer: 2
+    explanation: >-
+      Every key may occur only once. Add throws an exception for an existing key; the indexer d["a"] = 2 would
+      replace the value.
+    verify: ArgumentException
+  - id: u2-q061
+    answer: 1
+    explanation: A set keeps each value once, so it has three items. Add returns false, because 3 is already in the set.
+    verify: output
+  - id: u2-q062
+    answer: 2
+    explanation: >-
+      A dictionary finds a value directly from its key. A list would have to be searched from the beginning each
+      time.
+  - id: u2-q063
+    answer:
+      - 0
+      - 1
+    explanation: A generic list knows the type of its items. It does not sort them, and it allows duplicates.
+  - id: u2-q064
+    answer: 2
+    explanation: A list must not be changed while foreach goes through it. Use RemoveAll or a for loop that runs backwards.
+    verify: InvalidOperationException
+  - id: u2-q065
+    answer: 2
+    explanation: >-
+      Reading a missing key with the indexer is an error. Use TryGetValue or ContainsKey when the key may be
+      missing.
+    verify: KeyNotFoundException
+    verifyCode: var names = new Dictionary<int, string>(); Console.Write(names[99]);
+  - id: u2-q066
+    answer: 1
+    explanation: Insert gives 5,9,3,8. Remove(8) removes the value 8, and RemoveAt(0) removes the item at index 0, which is 5.
+    verify: output
+  - id: u2-q067
+    answer: 3
+    explanation: void states that the method gives nothing back. Such a method may still use return; to end early.
+  - id: u2-q068
+    answer: 3
+    explanation: The argument is passed by value. The method changes its own copy, so x keeps the value 10.
+    verify: output
+  - id: u2-q069
+    answer: 2
+    explanation: 'With ref the method works on the variable x itself: 4 becomes 8 and then 16.'
+    verify: output
+  - id: u2-q070
+    answer: 1
+    explanation: Both give the method access to the caller's variable. They differ in who must assign it first.
+  - id: u2-q071
+    answer: 3
+    explanation: a is 1, b keeps its default value 5 and the named argument sets c to 10. The sum is 16.
+    verify: output
+  - id: u2-q072
+    answer: 0
+    explanation: >-
+      Overloads must differ in the number or the types of the parameters. A different return type, parameter name or
+      modifier is not enough.
+  - id: u2-q073
+    answer: 2
+    explanation: 'The method calculates the factorial: 5 x 4 x 3 x 2 x 1 = 120.'
+    verify: output
+  - id: u2-q074
+    answer: 0
+    explanation: It collects all remaining arguments in an array, so no other parameter can follow it (error CS0231).
+    verify: CS0231
+    verifyCode: static int S(params int[] n, int x) { return x; } Console.Write(S(1, 2));
+  - id: u2-q075
+    answer:
+      - 1
+      - 3
+    explanation: >-
+      Each call uses its own frame on the call stack. A loop is often faster, and instance methods can be recursive
+      too.
+  - id: u2-q076
+    answer: 1
+    explanation: >-
+      The method receives a copy of the reference. a[0] = 9 changes the caller's array, but the new array is
+      assigned only to the parameter.
+    verify: output
+  - id: u2-q077
+    answer: 1
+    explanation: >-
+      Without arguments the method receives an empty array, so the first call returns 0. The second returns 3, the
+      number of arguments.
+    verify: output
+  - id: u2-q078
+    answer: 3
+    explanation: i starts at 1 and grows by 3. The value 10 still fulfils the condition i <= 10.
+    verify: output
+  - id: u2-q079
+    answer: 3
+    explanation: The body of do-while runs once before the condition is tested. Then 4 > 5 is false, and the loop ends.
+    verify: output
+  - id: u2-q080
+    answer: 1
+    explanation: continue skips only the pass with i = 3. break ends the whole loop when i is 5.
+    verify: output
+  - id: u2-q081
+    answer: 2
+    explanation: >-
+      C# does not allow a section with statements to fall through into the next one. The compiler reports error
+      CS0163.
+    verify: CS0163
+  - id: u2-q082
+    answer: 0
+    explanation: Several case labels may share one section when there are no statements between them.
+    verify: output
+  - id: u2-q083
+    answer: 0
+    explanation: >-
+      while tests the condition first, so the body may be skipped completely. do-while always runs the body at least
+      once.
+  - id: u2-q084
+    answer: 1
+    explanation: The condition must be a bool. if (count) gives error CS0029; write if (count != 0).
+    verify: CS0029
+    verifyCode: int count = 1; if (count) Console.Write(1);
+  - id: u2-q085
+    answer: 3
+    explanation: '&& tests the right side only if the left side is true. n != 0 is false, so the division never happens.'
+    verify: output
+  - id: u2-q086
+    answer:
+      - 0
+      - 2
+    explanation: break leaves the loop, and return leaves the whole method. continue only starts the next pass.
+  - id: u2-q087
+    answer: 2
+    explanation: The inner loop runs 1, 2 and 3 times, so c becomes 1 + 2 + 3 = 6.
+    verify: output
+  - id: u2-q088
+    answer: 0
+    explanation: >-
+      The switch expression first gives C. The if statement then sees that 68 >= 60 and assigns B; the else branch
+      is skipped.
+    verify: output

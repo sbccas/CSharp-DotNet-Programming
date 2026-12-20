@@ -1,0 +1,49 @@
+---
+import { getCollection, render } from 'astro:content';
+import StatusPill from '../../components/ui/StatusPill.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { builtAssessments } from '../../lib/assessments';
+import { withBase } from '../../lib/base';
+import { getUnit } from '../../lib/syllabus';
+
+// Written question banks (questions only). Production: only banks approved in content-sources.json.
+export async function getStaticPaths() {
+  return (await getCollection('questions')).map((bank) => ({ params: { unit: `unit-${bank.data.unit}` }, props: { bank } }));
+}
+
+const { bank } = Astro.props as { bank: Awaited<ReturnType<typeof getCollection<'questions'>>>[number] };
+const unit = getUnit(bank.data.unit)!;
+const { Content } = await render(bank);
+const quiz = builtAssessments().find((a) => a.unit === unit.number);
+const draft = !['approved', 'published'].includes(bank.data.status);
+---
+
+<BaseLayout
+  title={`Unit ${unit.number} question bank`}
+  description={`Practice questions, without answers, for Unit ${unit.number} of Course 403 C#.NET: ${unit.officialTitle}.`}
+  noindex={draft}
+  breadcrumbs={[
+    { label: 'Syllabus', href: 'syllabus/' },
+    { label: `Unit ${unit.number}`, href: `unit-${unit.number}/` },
+    { label: 'Question bank' },
+  ]}
+>
+  <article class="container-wide pt-6 pb-10" data-question-bank={unit.number}>
+    <div class="flex flex-wrap items-center gap-2 text-sm text-muted">
+      <span>Unit {unit.number}</span>
+      <StatusPill status={bank.data.status} />
+      <span>Questions only</span>
+    </div>
+    {quiz && (
+      <p class="mt-3 text-sm">
+        <a href={withBase(`quiz/${quiz.slug}/`)}>Unit {unit.number} practice quiz</a> (self-marking multiple-choice practice)
+      </p>
+    )}
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+      Unit {unit.number} question bank: {unit.officialTitle}
+    </h1>
+    <div class="prose-lab mt-6">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

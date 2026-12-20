@@ -1,0 +1,37 @@
+id: p2-31
+number: P2.31
+title: Batch attendance with a jagged array
+unit: 2
+topics:
+  - c403-u2-t04
+difficulty: intermediate
+projectType: console
+problem: >-
+  Three practical batches have different numbers of students. Store the attended lectures of every student in a jagged
+  array and display the average for each batch and the batch with the best average.
+objectives:
+  - Declare and fill a jagged array.
+  - Use the Length of each inner array.
+  - Compare a jagged with a rectangular array.
+approach:
+  - Create int[][] with one inner array per batch.
+  - For each batch add the values of its inner array.
+  - Divide by the length of this inner array.
+  - Remember the batch with the highest average.
+explanation: >-
+  A jagged array is an array of arrays, and every inner array has its own length. batches.Length is the number of
+  batches and batches[b].Length the number of students in batch b. A rectangular array would waste elements for the
+  smaller batches and would need an extra rule for unused places.
+commonMistakes:
+  - Using one fixed number as the limit of the inner loop.
+  - Writing batches[b, s] instead of batches[b][s].
+variations:
+  - Add a batch without students and prevent the division by zero.
+  - Find the student with the lowest attendance in all batches.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

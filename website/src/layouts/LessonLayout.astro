@@ -1,0 +1,310 @@
+---
+import { collectionApproved } from '../lib/approval';
+import LessonSidebar from '../components/lesson/LessonSidebar.astro';
+import PrevNext from '../components/lesson/PrevNext.astro';
+import TableOfContents from '../components/lesson/TableOfContents.astro';
+import OopSidebar from '../components/lesson/OopSidebar.astro';
+import ActivityProgress from '../components/progress/ActivityProgress';
+import LessonProgress from '../components/progress/LessonProgress';
+import StatusPill from '../components/ui/StatusPill.astro';
+import ExperienceBadge from '../components/ui/ExperienceBadge.astro';
+import type { Experience } from '../data/labs';
+import type { LessonLink } from '../lib/lessons';
+import type { Status } from '../lib/status';
+import type { Topic } from '../lib/syllabus';
+import { withBase } from '../lib/base';
+import BaseLayout from './BaseLayout.astro';
+
+/**
+ * Layout for lesson pages: real lessons (from 2_Lecture_Notes via the content
+ * pipeline) and the development-only framework sample (devSample: true).
+ */
+export interface LessonFrontmatter {
+  title: string;
+  description: string;
+  unit?: number;
+  topicCode?: string;
+  status: Status;
+  readingMinutes?: number;
+  devSample?: boolean;
+  experiences?: Experience[];
+  codeVerification?: 'verified' | 'verified-compat' | 'partly-verified' | 'not-verified' | 'no-code';
+}
+interface NavLink {
+  title: string;
+  href: string;
+}
+interface Props {
+  frontmatter?: LessonFrontmatter;
+  headings?: { depth: number; slug: string; text: string }[];
+  sidebar?: { unit: { number: number; officialTitle: string; topics: Topic[] }; links: Map<string, LessonLink>; currentId?: string };
+  prev?: NavLink;
+  next?: NavLink;
+  /** Stable topic id; enables browser-local progress (real lessons only). */
+  topicId?: string;
+  /** Interactive lab modules for this topic (only passed when the lab is built). */
+  labLinks?: { id: string; title: string; href: string; note: string; modules: NavLink[] }[];
+  /** Solved practice programs for this topic (only those in this build). */
+  practicals?: NavLink[];
+  /** Supplementary OOP module: never shown as an official topic. */
+  supplementary?: { id: string; code: string; modules: { id: string; code: string; title: string; href: string }[] };
+}
+const props = Astro.props as Props & LessonFrontmatter;
+const fm = (props.frontmatter ?? props) as LessonFrontmatter;
+const { headings = [], sidebar, prev, next, labLinks, topicId, practicals = [], supplementary } = props;
+const dev = fm.devSample === true;
+const breadcrumbs = dev
+  ? [{ label: 'Development', href: undefined }, { label: fm.title }]
+  : supplementary
+    ? [{ label: 'Supplementary OOP', href: 'oop/' }, { label: `${supplementary.code} ${fm.title}` }]
+    : [
+        { label: 'Syllabus', href: 'syllabus/' },
+        ...(fm.unit ? [{ label: `Unit ${fm.unit}`, href: `unit-${fm.unit}/` }] : []),
+        { label: `${fm.topicCode ? `${fm.topicCode} ` : ''}${fm.title}` },
+      ];
+const verificationText: Record<string, string> = {
+  verified: 'Complete programs on this page were compiled and run; outputs shown are the captured outputs.',
+  'verified-compat':
+    'Complete programs on this page were compiled and run with the .NET 8 SDK as a compatibility check. They have not yet been verified with .NET 10, the course reference version.',
+  'partly-verified': 'Some examples were compiled and run; the others are marked as not execution-verified.',
+  'not-verified': 'Code on this page has not been execution-verified yet.',
+  'no-code': 'This lesson has no executable code.',
+};
+---
+
+<BaseLayout
+  title={supplementary ? `${supplementary.code} ${fm.title} (supplementary)` : fm.topicCode ? `${fm.topicCode} ${fm.title}` : fm.title}
+  description={fm.description}
+  noindex={dev || !['approved', 'published'].includes(fm.status)}
+  breadcrumbs={breadcrumbs}
+  ogType="article"
+>
+  {dev && (
+    <div slot="banner" role="note" class="border-b border-warning/40 bg-warning-soft" data-dev-sample-banner>
+      <p class="container-wide py-3 text-sm text-ink">
+        <strong>Development sample only.</strong> This page demonstrates the lesson components. It is not course material, has not been
+        reviewed or approved, and is excluded from the production build, search and search engines.
+      </p>
+    </div>
+  )}
+  <div class="container-wide lesson-grid pt-6" data-lesson>
+    {sidebar && (
+      <aside class="lesson-grid__nav">
+        <div class="lesson-grid__sticky">
+          <LessonSidebar {...sidebar} />
+        </div>
+      </aside>
+    )}
+    {supplementary && (
+      <aside class="lesson-grid__nav">
+        <div class="lesson-grid__sticky">
+          <OopSidebar modules={supplementary.modules} currentId={supplementary.id} />
+        </div>
+      </aside>
+    )}
+    <article class="lesson-grid__main min-w-0">
+      <header class="max-w-[72ch]">
+        <div class="flex flex-wrap items-center gap-2 text-sm text-muted">
+          {supplementary && <span class="font-mono font-semibold text-primary">Supplementary module {supplementary.code}</span>}
+          {fm.topicCode && <span class="font-mono font-semibold text-primary">Topic {fm.topicCode}</span>}
+          {fm.unit && <span>Unit {fm.unit}</span>}
+          <StatusPill status={fm.status} />
+          {fm.readingMinutes && <span>{fm.readingMinutes} min read</span>}
+          {fm.experiences?.map((e) => (
+            <ExperienceBadge kind={e} />
+          ))}
+        </div>
+        <h1 class="mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">{fm.title}</h1>
+        <p class="mt-3 text-lg text-muted">{fm.description}</p>
+        {!dev && fm.status !== 'published' && fm.status !== 'approved' && (
+          <p class="mt-4 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-draft-notice>
+            <strong>{fm.status === 'in-review' ? 'In review' : 'Draft'}:</strong> written for faculty review. Not yet approved course
+            material.
+          </p>
+        )}
+        {supplementary && (
+          <p class="mt-4 rounded-card border border-line bg-surface-2 p-3 text-sm text-ink" role="note" data-supplementary-notice>
+            <strong>Not an official syllabus topic.</strong> This module prepares you for the classes and objects used in Units 3 to 5. It
+            does not count in the syllabus coverage.
+          </p>
+        )}
+        {fm.codeVerification && (
+          <p class="mt-3 text-sm text-muted" data-code-verification={fm.codeVerification}>
+            <span class="font-medium text-ink">Code check:</span> {verificationText[fm.codeVerification]}
+          </p>
+        )}
+      </header>
+
+      {(labLinks ?? [])
+        .filter((lab) => lab.modules.length > 0)
+        .map((lab) => (
+          <aside
+            class="mt-4 max-w-[72ch] rounded-card border border-primary/30 bg-primary-soft p-4"
+            aria-labelledby={`lab-links-title-${lab.id}`}
+            data-lab-links={lab.id}
+          >
+            <h2 id={`lab-links-title-${lab.id}`} class="text-base font-semibold text-ink">
+              Explore in Lab {lab.id}: <a href={withBase(lab.href)}>{lab.title}</a>
+            </h2>
+            <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
+              {lab.modules.map((m) => (
+                <li>
+                  <a href={withBase(m.href)}>{m.title}</a>
+                </li>
+              ))}
+            </ul>
+            <p class="mt-2 text-xs text-muted">{lab.note}</p>
+          </aside>
+        ))}
+      <div class="lesson-mobile-nav">
+        {sidebar && (
+          <details class="lesson-disclosure lg:hidden" data-mobile-lessons>
+            <summary>Unit {sidebar.unit.number} lessons</summary>
+            <LessonSidebar {...sidebar} label={`Unit ${sidebar.unit.number} lessons (menu)`} />
+          </details>
+        )}
+        {supplementary && (
+          <details class="lesson-disclosure lg:hidden" data-mobile-lessons>
+            <summary>Supplementary modules</summary>
+            <OopSidebar modules={supplementary.modules} currentId={supplementary.id} label="Supplementary modules (menu)" />
+          </details>
+        )}
+        {headings.some((h) => h.depth === 2) && (
+          <details class="lesson-disclosure xl:hidden" data-mobile-toc>
+            <summary>On this page</summary>
+            <TableOfContents headings={headings} id="toc-mobile" />
+          </details>
+        )}
+      </div>
+
+      <div class="prose-lab lesson-body mt-8" data-lesson-body>
+        <slot />
+      </div>
+      {practicals.length > 0 && (
+        <section
+          class="mt-10 max-w-[72ch] rounded-card border border-line bg-surface p-4"
+          aria-labelledby="practicals-title"
+          data-lesson-practicals
+        >
+          <h2 id="practicals-title" class="text-base font-semibold text-ink">
+            Solved practice programs for this topic
+          </h2>
+          <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
+            {practicals.map((p) => (
+              <li>
+                <a href={withBase(p.href)}>{p.title}</a>
+              </li>
+            ))}
+          </ul>
+          <p class="mt-2 text-xs text-muted">
+            {collectionApproved('practicals') ? 'Practice programs' : 'Draft practice programs'}, not an official practical list.
+          </p>
+        </section>
+      )}
+      {topicId && !dev && (
+        <div data-pagefind-ignore>
+          <LessonProgress client:load topic={topicId} code={fm.topicCode ?? ''} title={fm.title} />
+        </div>
+      )}
+      {supplementary && (
+        <div data-pagefind-ignore>
+          <ActivityProgress client:load id={supplementary.id} label={`Supplementary module ${supplementary.code}`} kind="supplementary" />
+        </div>
+      )}
+      {(prev || next) && <PrevNext prev={prev} next={next} />}
+    </article>
+    {headings.some((h) => h.depth === 2) && (
+      <aside class="lesson-grid__toc">
+        <div class="lesson-grid__sticky">
+          <TableOfContents headings={headings} />
+        </div>
+      </aside>
+    )}
+  </div>
+</BaseLayout>
+
+<script>
+  // Code blocks: title bar with language or file name, copy button. Line numbers are CSS-only.
+  document.querySelectorAll<HTMLPreElement>('[data-lesson-body] pre.astro-code').forEach((pre) => {
+    if (pre.closest('[data-code-example]') || pre.parentElement?.classList.contains('code-block')) return;
+    const fig = document.createElement('figure');
+    fig.className = 'code-block';
+    if (pre.hasAttribute('data-output')) fig.classList.add('code-block--output');
+    const bar = document.createElement('figcaption');
+    bar.className = 'code-block__bar';
+    const label = document.createElement('span');
+    label.className = 'code-block__title';
+    const lang = pre.dataset.lang && pre.dataset.lang !== 'text' ? pre.dataset.lang : '';
+    label.textContent = pre.dataset.title ?? (pre.hasAttribute('data-output') ? 'Output' : lang.toUpperCase() || 'Code');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'code-example__copy';
+    btn.textContent = 'Copy';
+    btn.setAttribute('aria-label', `Copy ${label.textContent}`);
+    btn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(pre.querySelector('code')?.textContent ?? pre.textContent ?? '');
+        btn.textContent = 'Copied';
+      } catch {
+        btn.textContent = 'Copy failed';
+      }
+      status.textContent = `${label.textContent}: ${btn.textContent.toLowerCase()}`;
+      setTimeout(() => {
+        btn.textContent = 'Copy';
+        status.textContent = '';
+      }, 1800);
+    });
+    // Screen readers hear the result through a polite live region (the button keeps its label).
+    const status = document.createElement('span');
+    status.className = 'sr-only';
+    status.setAttribute('role', 'status');
+    bar.append(label, btn, status);
+    pre.replaceWith(fig);
+    fig.append(bar, pre);
+    pre.tabIndex = 0;
+  });
+
+  // Wide diagrams and tables scroll inside their own box on small screens; make those boxes
+  // keyboard-focusable so they can be scrolled without a mouse (WCAG 2.1.1).
+  const scrollables = document.querySelectorAll<HTMLElement>('[data-lesson-body] .lesson-diagram, [data-lesson-body] table');
+  const markScrollable = () =>
+    scrollables.forEach((el) => {
+      if (el.scrollWidth > el.clientWidth + 1) el.tabIndex = 0;
+      else el.removeAttribute('tabindex');
+    });
+  markScrollable();
+  // Widths can change after this script runs (web fonts, images, rotation), so watch the boxes themselves.
+  const observer = new ResizeObserver(markScrollable);
+  scrollables.forEach((el) => observer.observe(el));
+  window.addEventListener('load', markScrollable);
+  void document.fonts.ready.then(markScrollable);
+
+  // Highlight the table-of-contents entry for the section being read.
+  const links = new Map<string, HTMLAnchorElement[]>();
+  document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]').forEach((a) => {
+    const k = a.dataset.tocLink!;
+    links.set(k, [...(links.get(k) ?? []), a]);
+  });
+  const targets = [...links.keys()].map((id) => document.getElementById(id)).filter((el): el is HTMLElement => !!el);
+  if (targets.length && 'IntersectionObserver' in window) {
+    const setActive = (id: string) =>
+      links.forEach((as, k) =>
+        as.forEach((a) => (k === id ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'))),
+      );
+    const obs = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]) setActive(visible[0].target.id);
+      },
+      { rootMargin: '-80px 0px -70% 0px' },
+    );
+    targets.forEach((t) => obs.observe(t));
+  }
+
+  // Close the mobile disclosures after choosing a link.
+  document.querySelectorAll<HTMLDetailsElement>('.lesson-disclosure').forEach((d) =>
+    d.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement).closest('a')) d.open = false;
+    }),
+  );
+</script>

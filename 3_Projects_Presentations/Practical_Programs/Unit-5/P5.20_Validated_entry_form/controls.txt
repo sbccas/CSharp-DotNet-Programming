@@ -1,0 +1,6 @@
+(form)	Form	Validated entry	
+txtRoll	TextBox		(form)
+txtName	TextBox		(form)
+txtMarks	TextBox		(form)
+btnSave	Button	Save	(form)
+lblStatus	Label		(form)

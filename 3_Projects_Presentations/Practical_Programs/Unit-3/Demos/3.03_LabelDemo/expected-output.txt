@@ -1,0 +1,5 @@
+At start: No roll number yet
+Wrong input: Error: enter a positive number (DarkRed)
+Right input: Card issued to roll number 42 (DarkGreen)
+Heading is bold: True
+Heading auto size: True

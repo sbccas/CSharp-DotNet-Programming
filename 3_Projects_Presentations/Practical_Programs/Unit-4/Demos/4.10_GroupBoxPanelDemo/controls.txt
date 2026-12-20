@@ -1,0 +1,10 @@
+(form)	Form	GroupBox and Panel demo	
+grpCourse	GroupBox	Course	(form)
+radBca	RadioButton	BCA	grpCourse
+radBsc	RadioButton	B.Sc. (I.T.)	grpCourse
+grpShift	GroupBox	Shift	(form)
+radMorning	RadioButton	Morning	grpShift
+radNoon	RadioButton	Noon	grpShift
+chkShift	CheckBox	Choose a shift	(form)
+pnlSummary	Panel		(form)
+lblSummary	Label	Course: BCA, shift: Morning	pnlSummary

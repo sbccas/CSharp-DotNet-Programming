@@ -1,0 +1,18 @@
+---
+/** Learning objectives for a lesson. */
+const { items } = Astro.props as { items: string[] };
+---
+
+<section class="lesson-objectives not-prose" aria-labelledby="objectives-title">
+  <h2 id="objectives-title" class="text-lg font-semibold text-ink">
+    After this lesson you will be able to
+  </h2>
+  <ul class="mt-3 grid gap-2">
+    {items.map((o) => (
+      <li class="flex gap-2.5 text-ink">
+        <span aria-hidden="true" class="mt-1 inline-block size-4 shrink-0 rounded-full border-2 border-primary" />
+        <span>{o}</span>
+      </li>
+    ))}
+  </ul>
+</section>

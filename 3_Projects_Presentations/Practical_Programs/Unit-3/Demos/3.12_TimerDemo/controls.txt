@@ -1,0 +1,6 @@
+(form)	Form	Timer demo	
+txtSeconds	TextBox	10	(form)
+btnStart	Button	Start	(form)
+btnStop	Button	Stop	(form)
+prgDone	ProgressBar		(form)
+lblRemaining	Label	Ready	(form)

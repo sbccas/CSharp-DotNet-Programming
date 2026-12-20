@@ -1,0 +1,6 @@
+Convert enabled: False
+Source: names.txt: True
+Same file: Choose a different destination.
+Status: Written names-upper.txt
+Copy: ASHA, RAVI
+Original: asha, ravi

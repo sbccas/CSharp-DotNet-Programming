@@ -1,0 +1,3757 @@
+{
+  "lab": "L06",
+  "capturedWith": {
+    "sdk": "8.0.100",
+    "targetFramework": "net8.0",
+    "mode": "compatibility",
+    "os": "Windows_NT 10.0.17763 (win32 x64)",
+    "date": "2026-12-12"
+  },
+  "runs": {
+    "basic-call?side=0": {
+      "output": "Area = 0\n",
+      "events": [
+        "SET Main.side=0",
+        "CALL Square(number=0)",
+        "SET Square.result=0",
+        "RET Square=0",
+        "SET Main.area=0",
+        "OUT Area = 0\\n",
+        "END side=0, area=0"
+      ]
+    },
+    "basic-call?side=1": {
+      "output": "Area = 1\n",
+      "events": [
+        "SET Main.side=1",
+        "CALL Square(number=1)",
+        "SET Square.result=1",
+        "RET Square=1",
+        "SET Main.area=1",
+        "OUT Area = 1\\n",
+        "END side=1, area=1"
+      ]
+    },
+    "basic-call?side=2": {
+      "output": "Area = 4\n",
+      "events": [
+        "SET Main.side=2",
+        "CALL Square(number=2)",
+        "SET Square.result=4",
+        "RET Square=4",
+        "SET Main.area=4",
+        "OUT Area = 4\\n",
+        "END side=2, area=4"
+      ]
+    },
+    "basic-call?side=3": {
+      "output": "Area = 9\n",
+      "events": [
+        "SET Main.side=3",
+        "CALL Square(number=3)",
+        "SET Square.result=9",
+        "RET Square=9",
+        "SET Main.area=9",
+        "OUT Area = 9\\n",
+        "END side=3, area=9"
+      ]
+    },
+    "basic-call?side=4": {
+      "output": "Area = 16\n",
+      "events": [
+        "SET Main.side=4",
+        "CALL Square(number=4)",
+        "SET Square.result=16",
+        "RET Square=16",
+        "SET Main.area=16",
+        "OUT Area = 16\\n",
+        "END side=4, area=16"
+      ]
+    },
+    "basic-call?side=5": {
+      "output": "Area = 25\n",
+      "events": [
+        "SET Main.side=5",
+        "CALL Square(number=5)",
+        "SET Square.result=25",
+        "RET Square=25",
+        "SET Main.area=25",
+        "OUT Area = 25\\n",
+        "END side=5, area=25"
+      ]
+    },
+    "basic-call?side=6": {
+      "output": "Area = 36\n",
+      "events": [
+        "SET Main.side=6",
+        "CALL Square(number=6)",
+        "SET Square.result=36",
+        "RET Square=36",
+        "SET Main.area=36",
+        "OUT Area = 36\\n",
+        "END side=6, area=36"
+      ]
+    },
+    "basic-call?side=7": {
+      "output": "Area = 49\n",
+      "events": [
+        "SET Main.side=7",
+        "CALL Square(number=7)",
+        "SET Square.result=49",
+        "RET Square=49",
+        "SET Main.area=49",
+        "OUT Area = 49\\n",
+        "END side=7, area=49"
+      ]
+    },
+    "basic-call?side=8": {
+      "output": "Area = 64\n",
+      "events": [
+        "SET Main.side=8",
+        "CALL Square(number=8)",
+        "SET Square.result=64",
+        "RET Square=64",
+        "SET Main.area=64",
+        "OUT Area = 64\\n",
+        "END side=8, area=64"
+      ]
+    },
+    "basic-call?side=9": {
+      "output": "Area = 81\n",
+      "events": [
+        "SET Main.side=9",
+        "CALL Square(number=9)",
+        "SET Square.result=81",
+        "RET Square=81",
+        "SET Main.area=81",
+        "OUT Area = 81\\n",
+        "END side=9, area=81"
+      ]
+    },
+    "basic-call?side=10": {
+      "output": "Area = 100\n",
+      "events": [
+        "SET Main.side=10",
+        "CALL Square(number=10)",
+        "SET Square.result=100",
+        "RET Square=100",
+        "SET Main.area=100",
+        "OUT Area = 100\\n",
+        "END side=10, area=100"
+      ]
+    },
+    "basic-call?side=11": {
+      "output": "Area = 121\n",
+      "events": [
+        "SET Main.side=11",
+        "CALL Square(number=11)",
+        "SET Square.result=121",
+        "RET Square=121",
+        "SET Main.area=121",
+        "OUT Area = 121\\n",
+        "END side=11, area=121"
+      ]
+    },
+    "basic-call?side=12": {
+      "output": "Area = 144\n",
+      "events": [
+        "SET Main.side=12",
+        "CALL Square(number=12)",
+        "SET Square.result=144",
+        "RET Square=144",
+        "SET Main.area=144",
+        "OUT Area = 144\\n",
+        "END side=12, area=144"
+      ]
+    },
+    "parameters?qty=1": {
+      "output": "Quantity: 1\nBill: 30\n",
+      "events": [
+        "SET Main.qty=1",
+        "CALL BillAmount(quantity=1, price=40, discount=10)",
+        "SET BillAmount.amount=30",
+        "RET BillAmount=30",
+        "SET Main.bill=30",
+        "OUT Quantity: 1\\n",
+        "OUT Bill: 30\\n",
+        "END qty=1, bill=30"
+      ]
+    },
+    "parameters?qty=2": {
+      "output": "Quantity: 2\nBill: 70\n",
+      "events": [
+        "SET Main.qty=2",
+        "CALL BillAmount(quantity=2, price=40, discount=10)",
+        "SET BillAmount.amount=70",
+        "RET BillAmount=70",
+        "SET Main.bill=70",
+        "OUT Quantity: 2\\n",
+        "OUT Bill: 70\\n",
+        "END qty=2, bill=70"
+      ]
+    },
+    "parameters?qty=3": {
+      "output": "Quantity: 3\nBill: 110\n",
+      "events": [
+        "SET Main.qty=3",
+        "CALL BillAmount(quantity=3, price=40, discount=10)",
+        "SET BillAmount.amount=110",
+        "RET BillAmount=110",
+        "SET Main.bill=110",
+        "OUT Quantity: 3\\n",
+        "OUT Bill: 110\\n",
+        "END qty=3, bill=110"
+      ]
+    },
+    "parameters?qty=4": {
+      "output": "Quantity: 4\nBill: 150\n",
+      "events": [
+        "SET Main.qty=4",
+        "CALL BillAmount(quantity=4, price=40, discount=10)",
+        "SET BillAmount.amount=150",
+        "RET BillAmount=150",
+        "SET Main.bill=150",
+        "OUT Quantity: 4\\n",
+        "OUT Bill: 150\\n",
+        "END qty=4, bill=150"
+      ]
+    },
+    "parameters?qty=5": {
+      "output": "Quantity: 5\nBill: 190\n",
+      "events": [
+        "SET Main.qty=5",
+        "CALL BillAmount(quantity=5, price=40, discount=10)",
+        "SET BillAmount.amount=190",
+        "RET BillAmount=190",
+        "SET Main.bill=190",
+        "OUT Quantity: 5\\n",
+        "OUT Bill: 190\\n",
+        "END qty=5, bill=190"
+      ]
+    },
+    "parameters?qty=6": {
+      "output": "Quantity: 6\nBill: 230\n",
+      "events": [
+        "SET Main.qty=6",
+        "CALL BillAmount(quantity=6, price=40, discount=10)",
+        "SET BillAmount.amount=230",
+        "RET BillAmount=230",
+        "SET Main.bill=230",
+        "OUT Quantity: 6\\n",
+        "OUT Bill: 230\\n",
+        "END qty=6, bill=230"
+      ]
+    },
+    "parameters?qty=7": {
+      "output": "Quantity: 7\nBill: 270\n",
+      "events": [
+        "SET Main.qty=7",
+        "CALL BillAmount(quantity=7, price=40, discount=10)",
+        "SET BillAmount.amount=270",
+        "RET BillAmount=270",
+        "SET Main.bill=270",
+        "OUT Quantity: 7\\n",
+        "OUT Bill: 270\\n",
+        "END qty=7, bill=270"
+      ]
+    },
+    "parameters?qty=8": {
+      "output": "Quantity: 8\nBill: 310\n",
+      "events": [
+        "SET Main.qty=8",
+        "CALL BillAmount(quantity=8, price=40, discount=10)",
+        "SET BillAmount.amount=310",
+        "RET BillAmount=310",
+        "SET Main.bill=310",
+        "OUT Quantity: 8\\n",
+        "OUT Bill: 310\\n",
+        "END qty=8, bill=310"
+      ]
+    },
+    "parameters?qty=9": {
+      "output": "Quantity: 9\nBill: 350\n",
+      "events": [
+        "SET Main.qty=9",
+        "CALL BillAmount(quantity=9, price=40, discount=10)",
+        "SET BillAmount.amount=350",
+        "RET BillAmount=350",
+        "SET Main.bill=350",
+        "OUT Quantity: 9\\n",
+        "OUT Bill: 350\\n",
+        "END qty=9, bill=350"
+      ]
+    },
+    "parameters?qty=10": {
+      "output": "Quantity: 10\nBill: 390\n",
+      "events": [
+        "SET Main.qty=10",
+        "CALL BillAmount(quantity=10, price=40, discount=10)",
+        "SET BillAmount.amount=390",
+        "RET BillAmount=390",
+        "SET Main.bill=390",
+        "OUT Quantity: 10\\n",
+        "OUT Bill: 390\\n",
+        "END qty=10, bill=390"
+      ]
+    },
+    "pass-by-value?score=0": {
+      "output": "Inside AddBonus: 5\nAfter the call: 0\n",
+      "events": [
+        "SET Main.score=0",
+        "CALL AddBonus(marks=0)",
+        "SET AddBonus.marks=5",
+        "OUT Inside AddBonus: 5\\n",
+        "RET AddBonus",
+        "OUT After the call: 0\\n",
+        "END score=0"
+      ]
+    },
+    "pass-by-value?score=1": {
+      "output": "Inside AddBonus: 6\nAfter the call: 1\n",
+      "events": [
+        "SET Main.score=1",
+        "CALL AddBonus(marks=1)",
+        "SET AddBonus.marks=6",
+        "OUT Inside AddBonus: 6\\n",
+        "RET AddBonus",
+        "OUT After the call: 1\\n",
+        "END score=1"
+      ]
+    },
+    "pass-by-value?score=2": {
+      "output": "Inside AddBonus: 7\nAfter the call: 2\n",
+      "events": [
+        "SET Main.score=2",
+        "CALL AddBonus(marks=2)",
+        "SET AddBonus.marks=7",
+        "OUT Inside AddBonus: 7\\n",
+        "RET AddBonus",
+        "OUT After the call: 2\\n",
+        "END score=2"
+      ]
+    },
+    "pass-by-value?score=3": {
+      "output": "Inside AddBonus: 8\nAfter the call: 3\n",
+      "events": [
+        "SET Main.score=3",
+        "CALL AddBonus(marks=3)",
+        "SET AddBonus.marks=8",
+        "OUT Inside AddBonus: 8\\n",
+        "RET AddBonus",
+        "OUT After the call: 3\\n",
+        "END score=3"
+      ]
+    },
+    "pass-by-value?score=4": {
+      "output": "Inside AddBonus: 9\nAfter the call: 4\n",
+      "events": [
+        "SET Main.score=4",
+        "CALL AddBonus(marks=4)",
+        "SET AddBonus.marks=9",
+        "OUT Inside AddBonus: 9\\n",
+        "RET AddBonus",
+        "OUT After the call: 4\\n",
+        "END score=4"
+      ]
+    },
+    "pass-by-value?score=5": {
+      "output": "Inside AddBonus: 10\nAfter the call: 5\n",
+      "events": [
+        "SET Main.score=5",
+        "CALL AddBonus(marks=5)",
+        "SET AddBonus.marks=10",
+        "OUT Inside AddBonus: 10\\n",
+        "RET AddBonus",
+        "OUT After the call: 5\\n",
+        "END score=5"
+      ]
+    },
+    "pass-by-value?score=6": {
+      "output": "Inside AddBonus: 11\nAfter the call: 6\n",
+      "events": [
+        "SET Main.score=6",
+        "CALL AddBonus(marks=6)",
+        "SET AddBonus.marks=11",
+        "OUT Inside AddBonus: 11\\n",
+        "RET AddBonus",
+        "OUT After the call: 6\\n",
+        "END score=6"
+      ]
+    },
+    "pass-by-value?score=7": {
+      "output": "Inside AddBonus: 12\nAfter the call: 7\n",
+      "events": [
+        "SET Main.score=7",
+        "CALL AddBonus(marks=7)",
+        "SET AddBonus.marks=12",
+        "OUT Inside AddBonus: 12\\n",
+        "RET AddBonus",
+        "OUT After the call: 7\\n",
+        "END score=7"
+      ]
+    },
+    "pass-by-value?score=8": {
+      "output": "Inside AddBonus: 13\nAfter the call: 8\n",
+      "events": [
+        "SET Main.score=8",
+        "CALL AddBonus(marks=8)",
+        "SET AddBonus.marks=13",
+        "OUT Inside AddBonus: 13\\n",
+        "RET AddBonus",
+        "OUT After the call: 8\\n",
+        "END score=8"
+      ]
+    },
+    "pass-by-value?score=9": {
+      "output": "Inside AddBonus: 14\nAfter the call: 9\n",
+      "events": [
+        "SET Main.score=9",
+        "CALL AddBonus(marks=9)",
+        "SET AddBonus.marks=14",
+        "OUT Inside AddBonus: 14\\n",
+        "RET AddBonus",
+        "OUT After the call: 9\\n",
+        "END score=9"
+      ]
+    },
+    "pass-by-value?score=10": {
+      "output": "Inside AddBonus: 15\nAfter the call: 10\n",
+      "events": [
+        "SET Main.score=10",
+        "CALL AddBonus(marks=10)",
+        "SET AddBonus.marks=15",
+        "OUT Inside AddBonus: 15\\n",
+        "RET AddBonus",
+        "OUT After the call: 10\\n",
+        "END score=10"
+      ]
+    },
+    "pass-by-value?score=11": {
+      "output": "Inside AddBonus: 16\nAfter the call: 11\n",
+      "events": [
+        "SET Main.score=11",
+        "CALL AddBonus(marks=11)",
+        "SET AddBonus.marks=16",
+        "OUT Inside AddBonus: 16\\n",
+        "RET AddBonus",
+        "OUT After the call: 11\\n",
+        "END score=11"
+      ]
+    },
+    "pass-by-value?score=12": {
+      "output": "Inside AddBonus: 17\nAfter the call: 12\n",
+      "events": [
+        "SET Main.score=12",
+        "CALL AddBonus(marks=12)",
+        "SET AddBonus.marks=17",
+        "OUT Inside AddBonus: 17\\n",
+        "RET AddBonus",
+        "OUT After the call: 12\\n",
+        "END score=12"
+      ]
+    },
+    "pass-by-value?score=13": {
+      "output": "Inside AddBonus: 18\nAfter the call: 13\n",
+      "events": [
+        "SET Main.score=13",
+        "CALL AddBonus(marks=13)",
+        "SET AddBonus.marks=18",
+        "OUT Inside AddBonus: 18\\n",
+        "RET AddBonus",
+        "OUT After the call: 13\\n",
+        "END score=13"
+      ]
+    },
+    "pass-by-value?score=14": {
+      "output": "Inside AddBonus: 19\nAfter the call: 14\n",
+      "events": [
+        "SET Main.score=14",
+        "CALL AddBonus(marks=14)",
+        "SET AddBonus.marks=19",
+        "OUT Inside AddBonus: 19\\n",
+        "RET AddBonus",
+        "OUT After the call: 14\\n",
+        "END score=14"
+      ]
+    },
+    "pass-by-value?score=15": {
+      "output": "Inside AddBonus: 20\nAfter the call: 15\n",
+      "events": [
+        "SET Main.score=15",
+        "CALL AddBonus(marks=15)",
+        "SET AddBonus.marks=20",
+        "OUT Inside AddBonus: 20\\n",
+        "RET AddBonus",
+        "OUT After the call: 15\\n",
+        "END score=15"
+      ]
+    },
+    "pass-by-value?score=16": {
+      "output": "Inside AddBonus: 21\nAfter the call: 16\n",
+      "events": [
+        "SET Main.score=16",
+        "CALL AddBonus(marks=16)",
+        "SET AddBonus.marks=21",
+        "OUT Inside AddBonus: 21\\n",
+        "RET AddBonus",
+        "OUT After the call: 16\\n",
+        "END score=16"
+      ]
+    },
+    "pass-by-value?score=17": {
+      "output": "Inside AddBonus: 22\nAfter the call: 17\n",
+      "events": [
+        "SET Main.score=17",
+        "CALL AddBonus(marks=17)",
+        "SET AddBonus.marks=22",
+        "OUT Inside AddBonus: 22\\n",
+        "RET AddBonus",
+        "OUT After the call: 17\\n",
+        "END score=17"
+      ]
+    },
+    "pass-by-value?score=18": {
+      "output": "Inside AddBonus: 23\nAfter the call: 18\n",
+      "events": [
+        "SET Main.score=18",
+        "CALL AddBonus(marks=18)",
+        "SET AddBonus.marks=23",
+        "OUT Inside AddBonus: 23\\n",
+        "RET AddBonus",
+        "OUT After the call: 18\\n",
+        "END score=18"
+      ]
+    },
+    "pass-by-value?score=19": {
+      "output": "Inside AddBonus: 24\nAfter the call: 19\n",
+      "events": [
+        "SET Main.score=19",
+        "CALL AddBonus(marks=19)",
+        "SET AddBonus.marks=24",
+        "OUT Inside AddBonus: 24\\n",
+        "RET AddBonus",
+        "OUT After the call: 19\\n",
+        "END score=19"
+      ]
+    },
+    "pass-by-value?score=20": {
+      "output": "Inside AddBonus: 25\nAfter the call: 20\n",
+      "events": [
+        "SET Main.score=20",
+        "CALL AddBonus(marks=20)",
+        "SET AddBonus.marks=25",
+        "OUT Inside AddBonus: 25\\n",
+        "RET AddBonus",
+        "OUT After the call: 20\\n",
+        "END score=20"
+      ]
+    },
+    "pass-by-value?score=21": {
+      "output": "Inside AddBonus: 26\nAfter the call: 21\n",
+      "events": [
+        "SET Main.score=21",
+        "CALL AddBonus(marks=21)",
+        "SET AddBonus.marks=26",
+        "OUT Inside AddBonus: 26\\n",
+        "RET AddBonus",
+        "OUT After the call: 21\\n",
+        "END score=21"
+      ]
+    },
+    "pass-by-value?score=22": {
+      "output": "Inside AddBonus: 27\nAfter the call: 22\n",
+      "events": [
+        "SET Main.score=22",
+        "CALL AddBonus(marks=22)",
+        "SET AddBonus.marks=27",
+        "OUT Inside AddBonus: 27\\n",
+        "RET AddBonus",
+        "OUT After the call: 22\\n",
+        "END score=22"
+      ]
+    },
+    "pass-by-value?score=23": {
+      "output": "Inside AddBonus: 28\nAfter the call: 23\n",
+      "events": [
+        "SET Main.score=23",
+        "CALL AddBonus(marks=23)",
+        "SET AddBonus.marks=28",
+        "OUT Inside AddBonus: 28\\n",
+        "RET AddBonus",
+        "OUT After the call: 23\\n",
+        "END score=23"
+      ]
+    },
+    "pass-by-value?score=24": {
+      "output": "Inside AddBonus: 29\nAfter the call: 24\n",
+      "events": [
+        "SET Main.score=24",
+        "CALL AddBonus(marks=24)",
+        "SET AddBonus.marks=29",
+        "OUT Inside AddBonus: 29\\n",
+        "RET AddBonus",
+        "OUT After the call: 24\\n",
+        "END score=24"
+      ]
+    },
+    "pass-by-value?score=25": {
+      "output": "Inside AddBonus: 30\nAfter the call: 25\n",
+      "events": [
+        "SET Main.score=25",
+        "CALL AddBonus(marks=25)",
+        "SET AddBonus.marks=30",
+        "OUT Inside AddBonus: 30\\n",
+        "RET AddBonus",
+        "OUT After the call: 25\\n",
+        "END score=25"
+      ]
+    },
+    "pass-by-value?score=26": {
+      "output": "Inside AddBonus: 31\nAfter the call: 26\n",
+      "events": [
+        "SET Main.score=26",
+        "CALL AddBonus(marks=26)",
+        "SET AddBonus.marks=31",
+        "OUT Inside AddBonus: 31\\n",
+        "RET AddBonus",
+        "OUT After the call: 26\\n",
+        "END score=26"
+      ]
+    },
+    "pass-by-value?score=27": {
+      "output": "Inside AddBonus: 32\nAfter the call: 27\n",
+      "events": [
+        "SET Main.score=27",
+        "CALL AddBonus(marks=27)",
+        "SET AddBonus.marks=32",
+        "OUT Inside AddBonus: 32\\n",
+        "RET AddBonus",
+        "OUT After the call: 27\\n",
+        "END score=27"
+      ]
+    },
+    "pass-by-value?score=28": {
+      "output": "Inside AddBonus: 33\nAfter the call: 28\n",
+      "events": [
+        "SET Main.score=28",
+        "CALL AddBonus(marks=28)",
+        "SET AddBonus.marks=33",
+        "OUT Inside AddBonus: 33\\n",
+        "RET AddBonus",
+        "OUT After the call: 28\\n",
+        "END score=28"
+      ]
+    },
+    "pass-by-value?score=29": {
+      "output": "Inside AddBonus: 34\nAfter the call: 29\n",
+      "events": [
+        "SET Main.score=29",
+        "CALL AddBonus(marks=29)",
+        "SET AddBonus.marks=34",
+        "OUT Inside AddBonus: 34\\n",
+        "RET AddBonus",
+        "OUT After the call: 29\\n",
+        "END score=29"
+      ]
+    },
+    "pass-by-value?score=30": {
+      "output": "Inside AddBonus: 35\nAfter the call: 30\n",
+      "events": [
+        "SET Main.score=30",
+        "CALL AddBonus(marks=30)",
+        "SET AddBonus.marks=35",
+        "OUT Inside AddBonus: 35\\n",
+        "RET AddBonus",
+        "OUT After the call: 30\\n",
+        "END score=30"
+      ]
+    },
+    "pass-by-value?score=31": {
+      "output": "Inside AddBonus: 36\nAfter the call: 31\n",
+      "events": [
+        "SET Main.score=31",
+        "CALL AddBonus(marks=31)",
+        "SET AddBonus.marks=36",
+        "OUT Inside AddBonus: 36\\n",
+        "RET AddBonus",
+        "OUT After the call: 31\\n",
+        "END score=31"
+      ]
+    },
+    "pass-by-value?score=32": {
+      "output": "Inside AddBonus: 37\nAfter the call: 32\n",
+      "events": [
+        "SET Main.score=32",
+        "CALL AddBonus(marks=32)",
+        "SET AddBonus.marks=37",
+        "OUT Inside AddBonus: 37\\n",
+        "RET AddBonus",
+        "OUT After the call: 32\\n",
+        "END score=32"
+      ]
+    },
+    "pass-by-value?score=33": {
+      "output": "Inside AddBonus: 38\nAfter the call: 33\n",
+      "events": [
+        "SET Main.score=33",
+        "CALL AddBonus(marks=33)",
+        "SET AddBonus.marks=38",
+        "OUT Inside AddBonus: 38\\n",
+        "RET AddBonus",
+        "OUT After the call: 33\\n",
+        "END score=33"
+      ]
+    },
+    "pass-by-value?score=34": {
+      "output": "Inside AddBonus: 39\nAfter the call: 34\n",
+      "events": [
+        "SET Main.score=34",
+        "CALL AddBonus(marks=34)",
+        "SET AddBonus.marks=39",
+        "OUT Inside AddBonus: 39\\n",
+        "RET AddBonus",
+        "OUT After the call: 34\\n",
+        "END score=34"
+      ]
+    },
+    "pass-by-value?score=35": {
+      "output": "Inside AddBonus: 40\nAfter the call: 35\n",
+      "events": [
+        "SET Main.score=35",
+        "CALL AddBonus(marks=35)",
+        "SET AddBonus.marks=40",
+        "OUT Inside AddBonus: 40\\n",
+        "RET AddBonus",
+        "OUT After the call: 35\\n",
+        "END score=35"
+      ]
+    },
+    "pass-by-value?score=36": {
+      "output": "Inside AddBonus: 41\nAfter the call: 36\n",
+      "events": [
+        "SET Main.score=36",
+        "CALL AddBonus(marks=36)",
+        "SET AddBonus.marks=41",
+        "OUT Inside AddBonus: 41\\n",
+        "RET AddBonus",
+        "OUT After the call: 36\\n",
+        "END score=36"
+      ]
+    },
+    "pass-by-value?score=37": {
+      "output": "Inside AddBonus: 42\nAfter the call: 37\n",
+      "events": [
+        "SET Main.score=37",
+        "CALL AddBonus(marks=37)",
+        "SET AddBonus.marks=42",
+        "OUT Inside AddBonus: 42\\n",
+        "RET AddBonus",
+        "OUT After the call: 37\\n",
+        "END score=37"
+      ]
+    },
+    "pass-by-value?score=38": {
+      "output": "Inside AddBonus: 43\nAfter the call: 38\n",
+      "events": [
+        "SET Main.score=38",
+        "CALL AddBonus(marks=38)",
+        "SET AddBonus.marks=43",
+        "OUT Inside AddBonus: 43\\n",
+        "RET AddBonus",
+        "OUT After the call: 38\\n",
+        "END score=38"
+      ]
+    },
+    "pass-by-value?score=39": {
+      "output": "Inside AddBonus: 44\nAfter the call: 39\n",
+      "events": [
+        "SET Main.score=39",
+        "CALL AddBonus(marks=39)",
+        "SET AddBonus.marks=44",
+        "OUT Inside AddBonus: 44\\n",
+        "RET AddBonus",
+        "OUT After the call: 39\\n",
+        "END score=39"
+      ]
+    },
+    "pass-by-value?score=40": {
+      "output": "Inside AddBonus: 45\nAfter the call: 40\n",
+      "events": [
+        "SET Main.score=40",
+        "CALL AddBonus(marks=40)",
+        "SET AddBonus.marks=45",
+        "OUT Inside AddBonus: 45\\n",
+        "RET AddBonus",
+        "OUT After the call: 40\\n",
+        "END score=40"
+      ]
+    },
+    "pass-by-value?score=41": {
+      "output": "Inside AddBonus: 46\nAfter the call: 41\n",
+      "events": [
+        "SET Main.score=41",
+        "CALL AddBonus(marks=41)",
+        "SET AddBonus.marks=46",
+        "OUT Inside AddBonus: 46\\n",
+        "RET AddBonus",
+        "OUT After the call: 41\\n",
+        "END score=41"
+      ]
+    },
+    "pass-by-value?score=42": {
+      "output": "Inside AddBonus: 47\nAfter the call: 42\n",
+      "events": [
+        "SET Main.score=42",
+        "CALL AddBonus(marks=42)",
+        "SET AddBonus.marks=47",
+        "OUT Inside AddBonus: 47\\n",
+        "RET AddBonus",
+        "OUT After the call: 42\\n",
+        "END score=42"
+      ]
+    },
+    "pass-by-value?score=43": {
+      "output": "Inside AddBonus: 48\nAfter the call: 43\n",
+      "events": [
+        "SET Main.score=43",
+        "CALL AddBonus(marks=43)",
+        "SET AddBonus.marks=48",
+        "OUT Inside AddBonus: 48\\n",
+        "RET AddBonus",
+        "OUT After the call: 43\\n",
+        "END score=43"
+      ]
+    },
+    "pass-by-value?score=44": {
+      "output": "Inside AddBonus: 49\nAfter the call: 44\n",
+      "events": [
+        "SET Main.score=44",
+        "CALL AddBonus(marks=44)",
+        "SET AddBonus.marks=49",
+        "OUT Inside AddBonus: 49\\n",
+        "RET AddBonus",
+        "OUT After the call: 44\\n",
+        "END score=44"
+      ]
+    },
+    "pass-by-value?score=45": {
+      "output": "Inside AddBonus: 50\nAfter the call: 45\n",
+      "events": [
+        "SET Main.score=45",
+        "CALL AddBonus(marks=45)",
+        "SET AddBonus.marks=50",
+        "OUT Inside AddBonus: 50\\n",
+        "RET AddBonus",
+        "OUT After the call: 45\\n",
+        "END score=45"
+      ]
+    },
+    "pass-by-value?score=46": {
+      "output": "Inside AddBonus: 51\nAfter the call: 46\n",
+      "events": [
+        "SET Main.score=46",
+        "CALL AddBonus(marks=46)",
+        "SET AddBonus.marks=51",
+        "OUT Inside AddBonus: 51\\n",
+        "RET AddBonus",
+        "OUT After the call: 46\\n",
+        "END score=46"
+      ]
+    },
+    "pass-by-value?score=47": {
+      "output": "Inside AddBonus: 52\nAfter the call: 47\n",
+      "events": [
+        "SET Main.score=47",
+        "CALL AddBonus(marks=47)",
+        "SET AddBonus.marks=52",
+        "OUT Inside AddBonus: 52\\n",
+        "RET AddBonus",
+        "OUT After the call: 47\\n",
+        "END score=47"
+      ]
+    },
+    "pass-by-value?score=48": {
+      "output": "Inside AddBonus: 53\nAfter the call: 48\n",
+      "events": [
+        "SET Main.score=48",
+        "CALL AddBonus(marks=48)",
+        "SET AddBonus.marks=53",
+        "OUT Inside AddBonus: 53\\n",
+        "RET AddBonus",
+        "OUT After the call: 48\\n",
+        "END score=48"
+      ]
+    },
+    "pass-by-value?score=49": {
+      "output": "Inside AddBonus: 54\nAfter the call: 49\n",
+      "events": [
+        "SET Main.score=49",
+        "CALL AddBonus(marks=49)",
+        "SET AddBonus.marks=54",
+        "OUT Inside AddBonus: 54\\n",
+        "RET AddBonus",
+        "OUT After the call: 49\\n",
+        "END score=49"
+      ]
+    },
+    "pass-by-value?score=50": {
+      "output": "Inside AddBonus: 55\nAfter the call: 50\n",
+      "events": [
+        "SET Main.score=50",
+        "CALL AddBonus(marks=50)",
+        "SET AddBonus.marks=55",
+        "OUT Inside AddBonus: 55\\n",
+        "RET AddBonus",
+        "OUT After the call: 50\\n",
+        "END score=50"
+      ]
+    },
+    "pass-by-value?score=51": {
+      "output": "Inside AddBonus: 56\nAfter the call: 51\n",
+      "events": [
+        "SET Main.score=51",
+        "CALL AddBonus(marks=51)",
+        "SET AddBonus.marks=56",
+        "OUT Inside AddBonus: 56\\n",
+        "RET AddBonus",
+        "OUT After the call: 51\\n",
+        "END score=51"
+      ]
+    },
+    "pass-by-value?score=52": {
+      "output": "Inside AddBonus: 57\nAfter the call: 52\n",
+      "events": [
+        "SET Main.score=52",
+        "CALL AddBonus(marks=52)",
+        "SET AddBonus.marks=57",
+        "OUT Inside AddBonus: 57\\n",
+        "RET AddBonus",
+        "OUT After the call: 52\\n",
+        "END score=52"
+      ]
+    },
+    "pass-by-value?score=53": {
+      "output": "Inside AddBonus: 58\nAfter the call: 53\n",
+      "events": [
+        "SET Main.score=53",
+        "CALL AddBonus(marks=53)",
+        "SET AddBonus.marks=58",
+        "OUT Inside AddBonus: 58\\n",
+        "RET AddBonus",
+        "OUT After the call: 53\\n",
+        "END score=53"
+      ]
+    },
+    "pass-by-value?score=54": {
+      "output": "Inside AddBonus: 59\nAfter the call: 54\n",
+      "events": [
+        "SET Main.score=54",
+        "CALL AddBonus(marks=54)",
+        "SET AddBonus.marks=59",
+        "OUT Inside AddBonus: 59\\n",
+        "RET AddBonus",
+        "OUT After the call: 54\\n",
+        "END score=54"
+      ]
+    },
+    "pass-by-value?score=55": {
+      "output": "Inside AddBonus: 60\nAfter the call: 55\n",
+      "events": [
+        "SET Main.score=55",
+        "CALL AddBonus(marks=55)",
+        "SET AddBonus.marks=60",
+        "OUT Inside AddBonus: 60\\n",
+        "RET AddBonus",
+        "OUT After the call: 55\\n",
+        "END score=55"
+      ]
+    },
+    "pass-by-value?score=56": {
+      "output": "Inside AddBonus: 61\nAfter the call: 56\n",
+      "events": [
+        "SET Main.score=56",
+        "CALL AddBonus(marks=56)",
+        "SET AddBonus.marks=61",
+        "OUT Inside AddBonus: 61\\n",
+        "RET AddBonus",
+        "OUT After the call: 56\\n",
+        "END score=56"
+      ]
+    },
+    "pass-by-value?score=57": {
+      "output": "Inside AddBonus: 62\nAfter the call: 57\n",
+      "events": [
+        "SET Main.score=57",
+        "CALL AddBonus(marks=57)",
+        "SET AddBonus.marks=62",
+        "OUT Inside AddBonus: 62\\n",
+        "RET AddBonus",
+        "OUT After the call: 57\\n",
+        "END score=57"
+      ]
+    },
+    "pass-by-value?score=58": {
+      "output": "Inside AddBonus: 63\nAfter the call: 58\n",
+      "events": [
+        "SET Main.score=58",
+        "CALL AddBonus(marks=58)",
+        "SET AddBonus.marks=63",
+        "OUT Inside AddBonus: 63\\n",
+        "RET AddBonus",
+        "OUT After the call: 58\\n",
+        "END score=58"
+      ]
+    },
+    "pass-by-value?score=59": {
+      "output": "Inside AddBonus: 64\nAfter the call: 59\n",
+      "events": [
+        "SET Main.score=59",
+        "CALL AddBonus(marks=59)",
+        "SET AddBonus.marks=64",
+        "OUT Inside AddBonus: 64\\n",
+        "RET AddBonus",
+        "OUT After the call: 59\\n",
+        "END score=59"
+      ]
+    },
+    "pass-by-value?score=60": {
+      "output": "Inside AddBonus: 65\nAfter the call: 60\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "OUT Inside AddBonus: 65\\n",
+        "RET AddBonus",
+        "OUT After the call: 60\\n",
+        "END score=60"
+      ]
+    },
+    "pass-by-value?score=61": {
+      "output": "Inside AddBonus: 66\nAfter the call: 61\n",
+      "events": [
+        "SET Main.score=61",
+        "CALL AddBonus(marks=61)",
+        "SET AddBonus.marks=66",
+        "OUT Inside AddBonus: 66\\n",
+        "RET AddBonus",
+        "OUT After the call: 61\\n",
+        "END score=61"
+      ]
+    },
+    "pass-by-value?score=62": {
+      "output": "Inside AddBonus: 67\nAfter the call: 62\n",
+      "events": [
+        "SET Main.score=62",
+        "CALL AddBonus(marks=62)",
+        "SET AddBonus.marks=67",
+        "OUT Inside AddBonus: 67\\n",
+        "RET AddBonus",
+        "OUT After the call: 62\\n",
+        "END score=62"
+      ]
+    },
+    "pass-by-value?score=63": {
+      "output": "Inside AddBonus: 68\nAfter the call: 63\n",
+      "events": [
+        "SET Main.score=63",
+        "CALL AddBonus(marks=63)",
+        "SET AddBonus.marks=68",
+        "OUT Inside AddBonus: 68\\n",
+        "RET AddBonus",
+        "OUT After the call: 63\\n",
+        "END score=63"
+      ]
+    },
+    "pass-by-value?score=64": {
+      "output": "Inside AddBonus: 69\nAfter the call: 64\n",
+      "events": [
+        "SET Main.score=64",
+        "CALL AddBonus(marks=64)",
+        "SET AddBonus.marks=69",
+        "OUT Inside AddBonus: 69\\n",
+        "RET AddBonus",
+        "OUT After the call: 64\\n",
+        "END score=64"
+      ]
+    },
+    "pass-by-value?score=65": {
+      "output": "Inside AddBonus: 70\nAfter the call: 65\n",
+      "events": [
+        "SET Main.score=65",
+        "CALL AddBonus(marks=65)",
+        "SET AddBonus.marks=70",
+        "OUT Inside AddBonus: 70\\n",
+        "RET AddBonus",
+        "OUT After the call: 65\\n",
+        "END score=65"
+      ]
+    },
+    "pass-by-value?score=66": {
+      "output": "Inside AddBonus: 71\nAfter the call: 66\n",
+      "events": [
+        "SET Main.score=66",
+        "CALL AddBonus(marks=66)",
+        "SET AddBonus.marks=71",
+        "OUT Inside AddBonus: 71\\n",
+        "RET AddBonus",
+        "OUT After the call: 66\\n",
+        "END score=66"
+      ]
+    },
+    "pass-by-value?score=67": {
+      "output": "Inside AddBonus: 72\nAfter the call: 67\n",
+      "events": [
+        "SET Main.score=67",
+        "CALL AddBonus(marks=67)",
+        "SET AddBonus.marks=72",
+        "OUT Inside AddBonus: 72\\n",
+        "RET AddBonus",
+        "OUT After the call: 67\\n",
+        "END score=67"
+      ]
+    },
+    "pass-by-value?score=68": {
+      "output": "Inside AddBonus: 73\nAfter the call: 68\n",
+      "events": [
+        "SET Main.score=68",
+        "CALL AddBonus(marks=68)",
+        "SET AddBonus.marks=73",
+        "OUT Inside AddBonus: 73\\n",
+        "RET AddBonus",
+        "OUT After the call: 68\\n",
+        "END score=68"
+      ]
+    },
+    "pass-by-value?score=69": {
+      "output": "Inside AddBonus: 74\nAfter the call: 69\n",
+      "events": [
+        "SET Main.score=69",
+        "CALL AddBonus(marks=69)",
+        "SET AddBonus.marks=74",
+        "OUT Inside AddBonus: 74\\n",
+        "RET AddBonus",
+        "OUT After the call: 69\\n",
+        "END score=69"
+      ]
+    },
+    "pass-by-value?score=70": {
+      "output": "Inside AddBonus: 75\nAfter the call: 70\n",
+      "events": [
+        "SET Main.score=70",
+        "CALL AddBonus(marks=70)",
+        "SET AddBonus.marks=75",
+        "OUT Inside AddBonus: 75\\n",
+        "RET AddBonus",
+        "OUT After the call: 70\\n",
+        "END score=70"
+      ]
+    },
+    "pass-by-value?score=71": {
+      "output": "Inside AddBonus: 76\nAfter the call: 71\n",
+      "events": [
+        "SET Main.score=71",
+        "CALL AddBonus(marks=71)",
+        "SET AddBonus.marks=76",
+        "OUT Inside AddBonus: 76\\n",
+        "RET AddBonus",
+        "OUT After the call: 71\\n",
+        "END score=71"
+      ]
+    },
+    "pass-by-value?score=72": {
+      "output": "Inside AddBonus: 77\nAfter the call: 72\n",
+      "events": [
+        "SET Main.score=72",
+        "CALL AddBonus(marks=72)",
+        "SET AddBonus.marks=77",
+        "OUT Inside AddBonus: 77\\n",
+        "RET AddBonus",
+        "OUT After the call: 72\\n",
+        "END score=72"
+      ]
+    },
+    "pass-by-value?score=73": {
+      "output": "Inside AddBonus: 78\nAfter the call: 73\n",
+      "events": [
+        "SET Main.score=73",
+        "CALL AddBonus(marks=73)",
+        "SET AddBonus.marks=78",
+        "OUT Inside AddBonus: 78\\n",
+        "RET AddBonus",
+        "OUT After the call: 73\\n",
+        "END score=73"
+      ]
+    },
+    "pass-by-value?score=74": {
+      "output": "Inside AddBonus: 79\nAfter the call: 74\n",
+      "events": [
+        "SET Main.score=74",
+        "CALL AddBonus(marks=74)",
+        "SET AddBonus.marks=79",
+        "OUT Inside AddBonus: 79\\n",
+        "RET AddBonus",
+        "OUT After the call: 74\\n",
+        "END score=74"
+      ]
+    },
+    "pass-by-value?score=75": {
+      "output": "Inside AddBonus: 80\nAfter the call: 75\n",
+      "events": [
+        "SET Main.score=75",
+        "CALL AddBonus(marks=75)",
+        "SET AddBonus.marks=80",
+        "OUT Inside AddBonus: 80\\n",
+        "RET AddBonus",
+        "OUT After the call: 75\\n",
+        "END score=75"
+      ]
+    },
+    "pass-by-value?score=76": {
+      "output": "Inside AddBonus: 81\nAfter the call: 76\n",
+      "events": [
+        "SET Main.score=76",
+        "CALL AddBonus(marks=76)",
+        "SET AddBonus.marks=81",
+        "OUT Inside AddBonus: 81\\n",
+        "RET AddBonus",
+        "OUT After the call: 76\\n",
+        "END score=76"
+      ]
+    },
+    "pass-by-value?score=77": {
+      "output": "Inside AddBonus: 82\nAfter the call: 77\n",
+      "events": [
+        "SET Main.score=77",
+        "CALL AddBonus(marks=77)",
+        "SET AddBonus.marks=82",
+        "OUT Inside AddBonus: 82\\n",
+        "RET AddBonus",
+        "OUT After the call: 77\\n",
+        "END score=77"
+      ]
+    },
+    "pass-by-value?score=78": {
+      "output": "Inside AddBonus: 83\nAfter the call: 78\n",
+      "events": [
+        "SET Main.score=78",
+        "CALL AddBonus(marks=78)",
+        "SET AddBonus.marks=83",
+        "OUT Inside AddBonus: 83\\n",
+        "RET AddBonus",
+        "OUT After the call: 78\\n",
+        "END score=78"
+      ]
+    },
+    "pass-by-value?score=79": {
+      "output": "Inside AddBonus: 84\nAfter the call: 79\n",
+      "events": [
+        "SET Main.score=79",
+        "CALL AddBonus(marks=79)",
+        "SET AddBonus.marks=84",
+        "OUT Inside AddBonus: 84\\n",
+        "RET AddBonus",
+        "OUT After the call: 79\\n",
+        "END score=79"
+      ]
+    },
+    "pass-by-value?score=80": {
+      "output": "Inside AddBonus: 85\nAfter the call: 80\n",
+      "events": [
+        "SET Main.score=80",
+        "CALL AddBonus(marks=80)",
+        "SET AddBonus.marks=85",
+        "OUT Inside AddBonus: 85\\n",
+        "RET AddBonus",
+        "OUT After the call: 80\\n",
+        "END score=80"
+      ]
+    },
+    "pass-by-value?score=81": {
+      "output": "Inside AddBonus: 86\nAfter the call: 81\n",
+      "events": [
+        "SET Main.score=81",
+        "CALL AddBonus(marks=81)",
+        "SET AddBonus.marks=86",
+        "OUT Inside AddBonus: 86\\n",
+        "RET AddBonus",
+        "OUT After the call: 81\\n",
+        "END score=81"
+      ]
+    },
+    "pass-by-value?score=82": {
+      "output": "Inside AddBonus: 87\nAfter the call: 82\n",
+      "events": [
+        "SET Main.score=82",
+        "CALL AddBonus(marks=82)",
+        "SET AddBonus.marks=87",
+        "OUT Inside AddBonus: 87\\n",
+        "RET AddBonus",
+        "OUT After the call: 82\\n",
+        "END score=82"
+      ]
+    },
+    "pass-by-value?score=83": {
+      "output": "Inside AddBonus: 88\nAfter the call: 83\n",
+      "events": [
+        "SET Main.score=83",
+        "CALL AddBonus(marks=83)",
+        "SET AddBonus.marks=88",
+        "OUT Inside AddBonus: 88\\n",
+        "RET AddBonus",
+        "OUT After the call: 83\\n",
+        "END score=83"
+      ]
+    },
+    "pass-by-value?score=84": {
+      "output": "Inside AddBonus: 89\nAfter the call: 84\n",
+      "events": [
+        "SET Main.score=84",
+        "CALL AddBonus(marks=84)",
+        "SET AddBonus.marks=89",
+        "OUT Inside AddBonus: 89\\n",
+        "RET AddBonus",
+        "OUT After the call: 84\\n",
+        "END score=84"
+      ]
+    },
+    "pass-by-value?score=85": {
+      "output": "Inside AddBonus: 90\nAfter the call: 85\n",
+      "events": [
+        "SET Main.score=85",
+        "CALL AddBonus(marks=85)",
+        "SET AddBonus.marks=90",
+        "OUT Inside AddBonus: 90\\n",
+        "RET AddBonus",
+        "OUT After the call: 85\\n",
+        "END score=85"
+      ]
+    },
+    "pass-by-value?score=86": {
+      "output": "Inside AddBonus: 91\nAfter the call: 86\n",
+      "events": [
+        "SET Main.score=86",
+        "CALL AddBonus(marks=86)",
+        "SET AddBonus.marks=91",
+        "OUT Inside AddBonus: 91\\n",
+        "RET AddBonus",
+        "OUT After the call: 86\\n",
+        "END score=86"
+      ]
+    },
+    "pass-by-value?score=87": {
+      "output": "Inside AddBonus: 92\nAfter the call: 87\n",
+      "events": [
+        "SET Main.score=87",
+        "CALL AddBonus(marks=87)",
+        "SET AddBonus.marks=92",
+        "OUT Inside AddBonus: 92\\n",
+        "RET AddBonus",
+        "OUT After the call: 87\\n",
+        "END score=87"
+      ]
+    },
+    "pass-by-value?score=88": {
+      "output": "Inside AddBonus: 93\nAfter the call: 88\n",
+      "events": [
+        "SET Main.score=88",
+        "CALL AddBonus(marks=88)",
+        "SET AddBonus.marks=93",
+        "OUT Inside AddBonus: 93\\n",
+        "RET AddBonus",
+        "OUT After the call: 88\\n",
+        "END score=88"
+      ]
+    },
+    "pass-by-value?score=89": {
+      "output": "Inside AddBonus: 94\nAfter the call: 89\n",
+      "events": [
+        "SET Main.score=89",
+        "CALL AddBonus(marks=89)",
+        "SET AddBonus.marks=94",
+        "OUT Inside AddBonus: 94\\n",
+        "RET AddBonus",
+        "OUT After the call: 89\\n",
+        "END score=89"
+      ]
+    },
+    "pass-by-value?score=90": {
+      "output": "Inside AddBonus: 95\nAfter the call: 90\n",
+      "events": [
+        "SET Main.score=90",
+        "CALL AddBonus(marks=90)",
+        "SET AddBonus.marks=95",
+        "OUT Inside AddBonus: 95\\n",
+        "RET AddBonus",
+        "OUT After the call: 90\\n",
+        "END score=90"
+      ]
+    },
+    "pass-by-value?score=91": {
+      "output": "Inside AddBonus: 96\nAfter the call: 91\n",
+      "events": [
+        "SET Main.score=91",
+        "CALL AddBonus(marks=91)",
+        "SET AddBonus.marks=96",
+        "OUT Inside AddBonus: 96\\n",
+        "RET AddBonus",
+        "OUT After the call: 91\\n",
+        "END score=91"
+      ]
+    },
+    "pass-by-value?score=92": {
+      "output": "Inside AddBonus: 97\nAfter the call: 92\n",
+      "events": [
+        "SET Main.score=92",
+        "CALL AddBonus(marks=92)",
+        "SET AddBonus.marks=97",
+        "OUT Inside AddBonus: 97\\n",
+        "RET AddBonus",
+        "OUT After the call: 92\\n",
+        "END score=92"
+      ]
+    },
+    "pass-by-value?score=93": {
+      "output": "Inside AddBonus: 98\nAfter the call: 93\n",
+      "events": [
+        "SET Main.score=93",
+        "CALL AddBonus(marks=93)",
+        "SET AddBonus.marks=98",
+        "OUT Inside AddBonus: 98\\n",
+        "RET AddBonus",
+        "OUT After the call: 93\\n",
+        "END score=93"
+      ]
+    },
+    "pass-by-value?score=94": {
+      "output": "Inside AddBonus: 99\nAfter the call: 94\n",
+      "events": [
+        "SET Main.score=94",
+        "CALL AddBonus(marks=94)",
+        "SET AddBonus.marks=99",
+        "OUT Inside AddBonus: 99\\n",
+        "RET AddBonus",
+        "OUT After the call: 94\\n",
+        "END score=94"
+      ]
+    },
+    "pass-by-value?score=95": {
+      "output": "Inside AddBonus: 100\nAfter the call: 95\n",
+      "events": [
+        "SET Main.score=95",
+        "CALL AddBonus(marks=95)",
+        "SET AddBonus.marks=100",
+        "OUT Inside AddBonus: 100\\n",
+        "RET AddBonus",
+        "OUT After the call: 95\\n",
+        "END score=95"
+      ]
+    },
+    "pass-by-value?score=96": {
+      "output": "Inside AddBonus: 101\nAfter the call: 96\n",
+      "events": [
+        "SET Main.score=96",
+        "CALL AddBonus(marks=96)",
+        "SET AddBonus.marks=101",
+        "OUT Inside AddBonus: 101\\n",
+        "RET AddBonus",
+        "OUT After the call: 96\\n",
+        "END score=96"
+      ]
+    },
+    "pass-by-value?score=97": {
+      "output": "Inside AddBonus: 102\nAfter the call: 97\n",
+      "events": [
+        "SET Main.score=97",
+        "CALL AddBonus(marks=97)",
+        "SET AddBonus.marks=102",
+        "OUT Inside AddBonus: 102\\n",
+        "RET AddBonus",
+        "OUT After the call: 97\\n",
+        "END score=97"
+      ]
+    },
+    "pass-by-value?score=98": {
+      "output": "Inside AddBonus: 103\nAfter the call: 98\n",
+      "events": [
+        "SET Main.score=98",
+        "CALL AddBonus(marks=98)",
+        "SET AddBonus.marks=103",
+        "OUT Inside AddBonus: 103\\n",
+        "RET AddBonus",
+        "OUT After the call: 98\\n",
+        "END score=98"
+      ]
+    },
+    "pass-by-value?score=99": {
+      "output": "Inside AddBonus: 104\nAfter the call: 99\n",
+      "events": [
+        "SET Main.score=99",
+        "CALL AddBonus(marks=99)",
+        "SET AddBonus.marks=104",
+        "OUT Inside AddBonus: 104\\n",
+        "RET AddBonus",
+        "OUT After the call: 99\\n",
+        "END score=99"
+      ]
+    },
+    "pass-by-value?score=100": {
+      "output": "Inside AddBonus: 105\nAfter the call: 100\n",
+      "events": [
+        "SET Main.score=100",
+        "CALL AddBonus(marks=100)",
+        "SET AddBonus.marks=105",
+        "OUT Inside AddBonus: 105\\n",
+        "RET AddBonus",
+        "OUT After the call: 100\\n",
+        "END score=100"
+      ]
+    },
+    "ref-out?total=17&groups=5": {
+      "output": "Score: 65\n17 / 5 = 3 remainder 2\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=17",
+        "SET Main.groups=5",
+        "CALL Divide(a=17, b=5, quotient=out, remainder=out)",
+        "SET Divide.quotient=3",
+        "SET Divide.remainder=2",
+        "RET Divide",
+        "OUT 17 / 5 = 3 remainder 2\\n",
+        "END score=65, total=17, groups=5, q=3, r=2"
+      ]
+    },
+    "ref-out?total=0&groups=1": {
+      "output": "Score: 65\n0 / 1 = 0 remainder 0\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=0",
+        "SET Main.groups=1",
+        "CALL Divide(a=0, b=1, quotient=out, remainder=out)",
+        "SET Divide.quotient=0",
+        "SET Divide.remainder=0",
+        "RET Divide",
+        "OUT 0 / 1 = 0 remainder 0\\n",
+        "END score=65, total=0, groups=1, q=0, r=0"
+      ]
+    },
+    "ref-out?total=0&groups=9": {
+      "output": "Score: 65\n0 / 9 = 0 remainder 0\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=0",
+        "SET Main.groups=9",
+        "CALL Divide(a=0, b=9, quotient=out, remainder=out)",
+        "SET Divide.quotient=0",
+        "SET Divide.remainder=0",
+        "RET Divide",
+        "OUT 0 / 9 = 0 remainder 0\\n",
+        "END score=65, total=0, groups=9, q=0, r=0"
+      ]
+    },
+    "ref-out?total=50&groups=1": {
+      "output": "Score: 65\n50 / 1 = 50 remainder 0\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=50",
+        "SET Main.groups=1",
+        "CALL Divide(a=50, b=1, quotient=out, remainder=out)",
+        "SET Divide.quotient=50",
+        "SET Divide.remainder=0",
+        "RET Divide",
+        "OUT 50 / 1 = 50 remainder 0\\n",
+        "END score=65, total=50, groups=1, q=50, r=0"
+      ]
+    },
+    "ref-out?total=50&groups=9": {
+      "output": "Score: 65\n50 / 9 = 5 remainder 5\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=50",
+        "SET Main.groups=9",
+        "CALL Divide(a=50, b=9, quotient=out, remainder=out)",
+        "SET Divide.quotient=5",
+        "SET Divide.remainder=5",
+        "RET Divide",
+        "OUT 50 / 9 = 5 remainder 5\\n",
+        "END score=65, total=50, groups=9, q=5, r=5"
+      ]
+    },
+    "ref-out?total=4&groups=5": {
+      "output": "Score: 65\n4 / 5 = 0 remainder 4\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=4",
+        "SET Main.groups=5",
+        "CALL Divide(a=4, b=5, quotient=out, remainder=out)",
+        "SET Divide.quotient=0",
+        "SET Divide.remainder=4",
+        "RET Divide",
+        "OUT 4 / 5 = 0 remainder 4\\n",
+        "END score=65, total=4, groups=5, q=0, r=4"
+      ]
+    },
+    "ref-out?total=20&groups=4": {
+      "output": "Score: 65\n20 / 4 = 5 remainder 0\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=20",
+        "SET Main.groups=4",
+        "CALL Divide(a=20, b=4, quotient=out, remainder=out)",
+        "SET Divide.quotient=5",
+        "SET Divide.remainder=0",
+        "RET Divide",
+        "OUT 20 / 4 = 5 remainder 0\\n",
+        "END score=65, total=20, groups=4, q=5, r=0"
+      ]
+    },
+    "ref-out?total=31&groups=7": {
+      "output": "Score: 65\n31 / 7 = 4 remainder 3\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=31",
+        "SET Main.groups=7",
+        "CALL Divide(a=31, b=7, quotient=out, remainder=out)",
+        "SET Divide.quotient=4",
+        "SET Divide.remainder=3",
+        "RET Divide",
+        "OUT 31 / 7 = 4 remainder 3\\n",
+        "END score=65, total=31, groups=7, q=4, r=3"
+      ]
+    },
+    "ref-out?total=49&groups=2": {
+      "output": "Score: 65\n49 / 2 = 24 remainder 1\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=49",
+        "SET Main.groups=2",
+        "CALL Divide(a=49, b=2, quotient=out, remainder=out)",
+        "SET Divide.quotient=24",
+        "SET Divide.remainder=1",
+        "RET Divide",
+        "OUT 49 / 2 = 24 remainder 1\\n",
+        "END score=65, total=49, groups=2, q=24, r=1"
+      ]
+    },
+    "ref-out?total=9&groups=9": {
+      "output": "Score: 65\n9 / 9 = 1 remainder 0\n",
+      "events": [
+        "SET Main.score=60",
+        "CALL AddBonus(marks=60)",
+        "SET AddBonus.marks=65",
+        "RET AddBonus",
+        "OUT Score: 65\\n",
+        "SET Main.total=9",
+        "SET Main.groups=9",
+        "CALL Divide(a=9, b=9, quotient=out, remainder=out)",
+        "SET Divide.quotient=1",
+        "SET Divide.remainder=0",
+        "RET Divide",
+        "OUT 9 / 9 = 1 remainder 0\\n",
+        "END score=65, total=9, groups=9, q=1, r=0"
+      ]
+    },
+    "nested-calls?a=0&b=0": {
+      "output": "Sum of squares = 0\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=0, b=0)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=0",
+        "SET Main.answer=0",
+        "OUT Sum of squares = 0\\n",
+        "END a=0, b=0, answer=0"
+      ]
+    },
+    "nested-calls?a=0&b=1": {
+      "output": "Sum of squares = 1\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=0, b=1)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=1",
+        "SET Main.answer=1",
+        "OUT Sum of squares = 1\\n",
+        "END a=0, b=1, answer=1"
+      ]
+    },
+    "nested-calls?a=0&b=2": {
+      "output": "Sum of squares = 4\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=0, b=2)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=4",
+        "SET Main.answer=4",
+        "OUT Sum of squares = 4\\n",
+        "END a=0, b=2, answer=4"
+      ]
+    },
+    "nested-calls?a=0&b=3": {
+      "output": "Sum of squares = 9\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=0, b=3)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=9",
+        "SET Main.answer=9",
+        "OUT Sum of squares = 9\\n",
+        "END a=0, b=3, answer=9"
+      ]
+    },
+    "nested-calls?a=0&b=4": {
+      "output": "Sum of squares = 16\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=0, b=4)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=16",
+        "SET Main.answer=16",
+        "OUT Sum of squares = 16\\n",
+        "END a=0, b=4, answer=16"
+      ]
+    },
+    "nested-calls?a=0&b=5": {
+      "output": "Sum of squares = 25\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=0, b=5)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=25",
+        "SET Main.answer=25",
+        "OUT Sum of squares = 25\\n",
+        "END a=0, b=5, answer=25"
+      ]
+    },
+    "nested-calls?a=0&b=6": {
+      "output": "Sum of squares = 36\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=0, b=6)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=36",
+        "SET Main.answer=36",
+        "OUT Sum of squares = 36\\n",
+        "END a=0, b=6, answer=36"
+      ]
+    },
+    "nested-calls?a=0&b=7": {
+      "output": "Sum of squares = 49\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=0, b=7)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=49",
+        "SET Main.answer=49",
+        "OUT Sum of squares = 49\\n",
+        "END a=0, b=7, answer=49"
+      ]
+    },
+    "nested-calls?a=0&b=8": {
+      "output": "Sum of squares = 64\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=0, b=8)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=64",
+        "SET Main.answer=64",
+        "OUT Sum of squares = 64\\n",
+        "END a=0, b=8, answer=64"
+      ]
+    },
+    "nested-calls?a=0&b=9": {
+      "output": "Sum of squares = 81\n",
+      "events": [
+        "SET Main.a=0",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=0, b=9)",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.first=0",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=81",
+        "SET Main.answer=81",
+        "OUT Sum of squares = 81\\n",
+        "END a=0, b=9, answer=81"
+      ]
+    },
+    "nested-calls?a=1&b=0": {
+      "output": "Sum of squares = 1\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=1, b=0)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=1",
+        "SET Main.answer=1",
+        "OUT Sum of squares = 1\\n",
+        "END a=1, b=0, answer=1"
+      ]
+    },
+    "nested-calls?a=1&b=1": {
+      "output": "Sum of squares = 2\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=1, b=1)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=2",
+        "SET Main.answer=2",
+        "OUT Sum of squares = 2\\n",
+        "END a=1, b=1, answer=2"
+      ]
+    },
+    "nested-calls?a=1&b=2": {
+      "output": "Sum of squares = 5\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=1, b=2)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=5",
+        "SET Main.answer=5",
+        "OUT Sum of squares = 5\\n",
+        "END a=1, b=2, answer=5"
+      ]
+    },
+    "nested-calls?a=1&b=3": {
+      "output": "Sum of squares = 10\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=1, b=3)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=10",
+        "SET Main.answer=10",
+        "OUT Sum of squares = 10\\n",
+        "END a=1, b=3, answer=10"
+      ]
+    },
+    "nested-calls?a=1&b=4": {
+      "output": "Sum of squares = 17\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=1, b=4)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=17",
+        "SET Main.answer=17",
+        "OUT Sum of squares = 17\\n",
+        "END a=1, b=4, answer=17"
+      ]
+    },
+    "nested-calls?a=1&b=5": {
+      "output": "Sum of squares = 26\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=1, b=5)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=26",
+        "SET Main.answer=26",
+        "OUT Sum of squares = 26\\n",
+        "END a=1, b=5, answer=26"
+      ]
+    },
+    "nested-calls?a=1&b=6": {
+      "output": "Sum of squares = 37\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=1, b=6)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=37",
+        "SET Main.answer=37",
+        "OUT Sum of squares = 37\\n",
+        "END a=1, b=6, answer=37"
+      ]
+    },
+    "nested-calls?a=1&b=7": {
+      "output": "Sum of squares = 50\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=1, b=7)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=50",
+        "SET Main.answer=50",
+        "OUT Sum of squares = 50\\n",
+        "END a=1, b=7, answer=50"
+      ]
+    },
+    "nested-calls?a=1&b=8": {
+      "output": "Sum of squares = 65\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=1, b=8)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=65",
+        "SET Main.answer=65",
+        "OUT Sum of squares = 65\\n",
+        "END a=1, b=8, answer=65"
+      ]
+    },
+    "nested-calls?a=1&b=9": {
+      "output": "Sum of squares = 82\n",
+      "events": [
+        "SET Main.a=1",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=1, b=9)",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.first=1",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=82",
+        "SET Main.answer=82",
+        "OUT Sum of squares = 82\\n",
+        "END a=1, b=9, answer=82"
+      ]
+    },
+    "nested-calls?a=2&b=0": {
+      "output": "Sum of squares = 4\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=2, b=0)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=4",
+        "SET Main.answer=4",
+        "OUT Sum of squares = 4\\n",
+        "END a=2, b=0, answer=4"
+      ]
+    },
+    "nested-calls?a=2&b=1": {
+      "output": "Sum of squares = 5\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=2, b=1)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=5",
+        "SET Main.answer=5",
+        "OUT Sum of squares = 5\\n",
+        "END a=2, b=1, answer=5"
+      ]
+    },
+    "nested-calls?a=2&b=2": {
+      "output": "Sum of squares = 8\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=2, b=2)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=8",
+        "SET Main.answer=8",
+        "OUT Sum of squares = 8\\n",
+        "END a=2, b=2, answer=8"
+      ]
+    },
+    "nested-calls?a=2&b=3": {
+      "output": "Sum of squares = 13\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=2, b=3)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=13",
+        "SET Main.answer=13",
+        "OUT Sum of squares = 13\\n",
+        "END a=2, b=3, answer=13"
+      ]
+    },
+    "nested-calls?a=2&b=4": {
+      "output": "Sum of squares = 20\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=2, b=4)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=20",
+        "SET Main.answer=20",
+        "OUT Sum of squares = 20\\n",
+        "END a=2, b=4, answer=20"
+      ]
+    },
+    "nested-calls?a=2&b=5": {
+      "output": "Sum of squares = 29\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=2, b=5)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=29",
+        "SET Main.answer=29",
+        "OUT Sum of squares = 29\\n",
+        "END a=2, b=5, answer=29"
+      ]
+    },
+    "nested-calls?a=2&b=6": {
+      "output": "Sum of squares = 40\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=2, b=6)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=40",
+        "SET Main.answer=40",
+        "OUT Sum of squares = 40\\n",
+        "END a=2, b=6, answer=40"
+      ]
+    },
+    "nested-calls?a=2&b=7": {
+      "output": "Sum of squares = 53\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=2, b=7)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=53",
+        "SET Main.answer=53",
+        "OUT Sum of squares = 53\\n",
+        "END a=2, b=7, answer=53"
+      ]
+    },
+    "nested-calls?a=2&b=8": {
+      "output": "Sum of squares = 68\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=2, b=8)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=68",
+        "SET Main.answer=68",
+        "OUT Sum of squares = 68\\n",
+        "END a=2, b=8, answer=68"
+      ]
+    },
+    "nested-calls?a=2&b=9": {
+      "output": "Sum of squares = 85\n",
+      "events": [
+        "SET Main.a=2",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=2, b=9)",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.first=4",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=85",
+        "SET Main.answer=85",
+        "OUT Sum of squares = 85\\n",
+        "END a=2, b=9, answer=85"
+      ]
+    },
+    "nested-calls?a=3&b=0": {
+      "output": "Sum of squares = 9\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=3, b=0)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=9",
+        "SET Main.answer=9",
+        "OUT Sum of squares = 9\\n",
+        "END a=3, b=0, answer=9"
+      ]
+    },
+    "nested-calls?a=3&b=1": {
+      "output": "Sum of squares = 10\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=3, b=1)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=10",
+        "SET Main.answer=10",
+        "OUT Sum of squares = 10\\n",
+        "END a=3, b=1, answer=10"
+      ]
+    },
+    "nested-calls?a=3&b=2": {
+      "output": "Sum of squares = 13\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=3, b=2)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=13",
+        "SET Main.answer=13",
+        "OUT Sum of squares = 13\\n",
+        "END a=3, b=2, answer=13"
+      ]
+    },
+    "nested-calls?a=3&b=3": {
+      "output": "Sum of squares = 18\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=3, b=3)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=18",
+        "SET Main.answer=18",
+        "OUT Sum of squares = 18\\n",
+        "END a=3, b=3, answer=18"
+      ]
+    },
+    "nested-calls?a=3&b=4": {
+      "output": "Sum of squares = 25\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=3, b=4)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=25",
+        "SET Main.answer=25",
+        "OUT Sum of squares = 25\\n",
+        "END a=3, b=4, answer=25"
+      ]
+    },
+    "nested-calls?a=3&b=5": {
+      "output": "Sum of squares = 34\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=3, b=5)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=34",
+        "SET Main.answer=34",
+        "OUT Sum of squares = 34\\n",
+        "END a=3, b=5, answer=34"
+      ]
+    },
+    "nested-calls?a=3&b=6": {
+      "output": "Sum of squares = 45\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=3, b=6)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=45",
+        "SET Main.answer=45",
+        "OUT Sum of squares = 45\\n",
+        "END a=3, b=6, answer=45"
+      ]
+    },
+    "nested-calls?a=3&b=7": {
+      "output": "Sum of squares = 58\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=3, b=7)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=58",
+        "SET Main.answer=58",
+        "OUT Sum of squares = 58\\n",
+        "END a=3, b=7, answer=58"
+      ]
+    },
+    "nested-calls?a=3&b=8": {
+      "output": "Sum of squares = 73\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=3, b=8)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=73",
+        "SET Main.answer=73",
+        "OUT Sum of squares = 73\\n",
+        "END a=3, b=8, answer=73"
+      ]
+    },
+    "nested-calls?a=3&b=9": {
+      "output": "Sum of squares = 90\n",
+      "events": [
+        "SET Main.a=3",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=3, b=9)",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.first=9",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=90",
+        "SET Main.answer=90",
+        "OUT Sum of squares = 90\\n",
+        "END a=3, b=9, answer=90"
+      ]
+    },
+    "nested-calls?a=4&b=0": {
+      "output": "Sum of squares = 16\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=4, b=0)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=16",
+        "SET Main.answer=16",
+        "OUT Sum of squares = 16\\n",
+        "END a=4, b=0, answer=16"
+      ]
+    },
+    "nested-calls?a=4&b=1": {
+      "output": "Sum of squares = 17\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=4, b=1)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=17",
+        "SET Main.answer=17",
+        "OUT Sum of squares = 17\\n",
+        "END a=4, b=1, answer=17"
+      ]
+    },
+    "nested-calls?a=4&b=2": {
+      "output": "Sum of squares = 20\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=4, b=2)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=20",
+        "SET Main.answer=20",
+        "OUT Sum of squares = 20\\n",
+        "END a=4, b=2, answer=20"
+      ]
+    },
+    "nested-calls?a=4&b=3": {
+      "output": "Sum of squares = 25\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=4, b=3)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=25",
+        "SET Main.answer=25",
+        "OUT Sum of squares = 25\\n",
+        "END a=4, b=3, answer=25"
+      ]
+    },
+    "nested-calls?a=4&b=4": {
+      "output": "Sum of squares = 32\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=4, b=4)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=32",
+        "SET Main.answer=32",
+        "OUT Sum of squares = 32\\n",
+        "END a=4, b=4, answer=32"
+      ]
+    },
+    "nested-calls?a=4&b=5": {
+      "output": "Sum of squares = 41\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=4, b=5)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=41",
+        "SET Main.answer=41",
+        "OUT Sum of squares = 41\\n",
+        "END a=4, b=5, answer=41"
+      ]
+    },
+    "nested-calls?a=4&b=6": {
+      "output": "Sum of squares = 52\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=4, b=6)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=52",
+        "SET Main.answer=52",
+        "OUT Sum of squares = 52\\n",
+        "END a=4, b=6, answer=52"
+      ]
+    },
+    "nested-calls?a=4&b=7": {
+      "output": "Sum of squares = 65\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=4, b=7)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=65",
+        "SET Main.answer=65",
+        "OUT Sum of squares = 65\\n",
+        "END a=4, b=7, answer=65"
+      ]
+    },
+    "nested-calls?a=4&b=8": {
+      "output": "Sum of squares = 80\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=4, b=8)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=80",
+        "SET Main.answer=80",
+        "OUT Sum of squares = 80\\n",
+        "END a=4, b=8, answer=80"
+      ]
+    },
+    "nested-calls?a=4&b=9": {
+      "output": "Sum of squares = 97\n",
+      "events": [
+        "SET Main.a=4",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=4, b=9)",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.first=16",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=97",
+        "SET Main.answer=97",
+        "OUT Sum of squares = 97\\n",
+        "END a=4, b=9, answer=97"
+      ]
+    },
+    "nested-calls?a=5&b=0": {
+      "output": "Sum of squares = 25\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=5, b=0)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=25",
+        "SET Main.answer=25",
+        "OUT Sum of squares = 25\\n",
+        "END a=5, b=0, answer=25"
+      ]
+    },
+    "nested-calls?a=5&b=1": {
+      "output": "Sum of squares = 26\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=5, b=1)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=26",
+        "SET Main.answer=26",
+        "OUT Sum of squares = 26\\n",
+        "END a=5, b=1, answer=26"
+      ]
+    },
+    "nested-calls?a=5&b=2": {
+      "output": "Sum of squares = 29\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=5, b=2)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=29",
+        "SET Main.answer=29",
+        "OUT Sum of squares = 29\\n",
+        "END a=5, b=2, answer=29"
+      ]
+    },
+    "nested-calls?a=5&b=3": {
+      "output": "Sum of squares = 34\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=5, b=3)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=34",
+        "SET Main.answer=34",
+        "OUT Sum of squares = 34\\n",
+        "END a=5, b=3, answer=34"
+      ]
+    },
+    "nested-calls?a=5&b=4": {
+      "output": "Sum of squares = 41\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=5, b=4)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=41",
+        "SET Main.answer=41",
+        "OUT Sum of squares = 41\\n",
+        "END a=5, b=4, answer=41"
+      ]
+    },
+    "nested-calls?a=5&b=5": {
+      "output": "Sum of squares = 50\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=5, b=5)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=50",
+        "SET Main.answer=50",
+        "OUT Sum of squares = 50\\n",
+        "END a=5, b=5, answer=50"
+      ]
+    },
+    "nested-calls?a=5&b=6": {
+      "output": "Sum of squares = 61\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=5, b=6)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=61",
+        "SET Main.answer=61",
+        "OUT Sum of squares = 61\\n",
+        "END a=5, b=6, answer=61"
+      ]
+    },
+    "nested-calls?a=5&b=7": {
+      "output": "Sum of squares = 74\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=5, b=7)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=74",
+        "SET Main.answer=74",
+        "OUT Sum of squares = 74\\n",
+        "END a=5, b=7, answer=74"
+      ]
+    },
+    "nested-calls?a=5&b=8": {
+      "output": "Sum of squares = 89\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=5, b=8)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=89",
+        "SET Main.answer=89",
+        "OUT Sum of squares = 89\\n",
+        "END a=5, b=8, answer=89"
+      ]
+    },
+    "nested-calls?a=5&b=9": {
+      "output": "Sum of squares = 106\n",
+      "events": [
+        "SET Main.a=5",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=5, b=9)",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.first=25",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=106",
+        "SET Main.answer=106",
+        "OUT Sum of squares = 106\\n",
+        "END a=5, b=9, answer=106"
+      ]
+    },
+    "nested-calls?a=6&b=0": {
+      "output": "Sum of squares = 36\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=6, b=0)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=36",
+        "SET Main.answer=36",
+        "OUT Sum of squares = 36\\n",
+        "END a=6, b=0, answer=36"
+      ]
+    },
+    "nested-calls?a=6&b=1": {
+      "output": "Sum of squares = 37\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=6, b=1)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=37",
+        "SET Main.answer=37",
+        "OUT Sum of squares = 37\\n",
+        "END a=6, b=1, answer=37"
+      ]
+    },
+    "nested-calls?a=6&b=2": {
+      "output": "Sum of squares = 40\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=6, b=2)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=40",
+        "SET Main.answer=40",
+        "OUT Sum of squares = 40\\n",
+        "END a=6, b=2, answer=40"
+      ]
+    },
+    "nested-calls?a=6&b=3": {
+      "output": "Sum of squares = 45\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=6, b=3)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=45",
+        "SET Main.answer=45",
+        "OUT Sum of squares = 45\\n",
+        "END a=6, b=3, answer=45"
+      ]
+    },
+    "nested-calls?a=6&b=4": {
+      "output": "Sum of squares = 52\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=6, b=4)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=52",
+        "SET Main.answer=52",
+        "OUT Sum of squares = 52\\n",
+        "END a=6, b=4, answer=52"
+      ]
+    },
+    "nested-calls?a=6&b=5": {
+      "output": "Sum of squares = 61\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=6, b=5)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=61",
+        "SET Main.answer=61",
+        "OUT Sum of squares = 61\\n",
+        "END a=6, b=5, answer=61"
+      ]
+    },
+    "nested-calls?a=6&b=6": {
+      "output": "Sum of squares = 72\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=6, b=6)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=72",
+        "SET Main.answer=72",
+        "OUT Sum of squares = 72\\n",
+        "END a=6, b=6, answer=72"
+      ]
+    },
+    "nested-calls?a=6&b=7": {
+      "output": "Sum of squares = 85\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=6, b=7)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=85",
+        "SET Main.answer=85",
+        "OUT Sum of squares = 85\\n",
+        "END a=6, b=7, answer=85"
+      ]
+    },
+    "nested-calls?a=6&b=8": {
+      "output": "Sum of squares = 100\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=6, b=8)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=100",
+        "SET Main.answer=100",
+        "OUT Sum of squares = 100\\n",
+        "END a=6, b=8, answer=100"
+      ]
+    },
+    "nested-calls?a=6&b=9": {
+      "output": "Sum of squares = 117\n",
+      "events": [
+        "SET Main.a=6",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=6, b=9)",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.first=36",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=117",
+        "SET Main.answer=117",
+        "OUT Sum of squares = 117\\n",
+        "END a=6, b=9, answer=117"
+      ]
+    },
+    "nested-calls?a=7&b=0": {
+      "output": "Sum of squares = 49\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=7, b=0)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=49",
+        "SET Main.answer=49",
+        "OUT Sum of squares = 49\\n",
+        "END a=7, b=0, answer=49"
+      ]
+    },
+    "nested-calls?a=7&b=1": {
+      "output": "Sum of squares = 50\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=7, b=1)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=50",
+        "SET Main.answer=50",
+        "OUT Sum of squares = 50\\n",
+        "END a=7, b=1, answer=50"
+      ]
+    },
+    "nested-calls?a=7&b=2": {
+      "output": "Sum of squares = 53\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=7, b=2)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=53",
+        "SET Main.answer=53",
+        "OUT Sum of squares = 53\\n",
+        "END a=7, b=2, answer=53"
+      ]
+    },
+    "nested-calls?a=7&b=3": {
+      "output": "Sum of squares = 58\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=7, b=3)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=58",
+        "SET Main.answer=58",
+        "OUT Sum of squares = 58\\n",
+        "END a=7, b=3, answer=58"
+      ]
+    },
+    "nested-calls?a=7&b=4": {
+      "output": "Sum of squares = 65\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=7, b=4)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=65",
+        "SET Main.answer=65",
+        "OUT Sum of squares = 65\\n",
+        "END a=7, b=4, answer=65"
+      ]
+    },
+    "nested-calls?a=7&b=5": {
+      "output": "Sum of squares = 74\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=7, b=5)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=74",
+        "SET Main.answer=74",
+        "OUT Sum of squares = 74\\n",
+        "END a=7, b=5, answer=74"
+      ]
+    },
+    "nested-calls?a=7&b=6": {
+      "output": "Sum of squares = 85\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=7, b=6)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=85",
+        "SET Main.answer=85",
+        "OUT Sum of squares = 85\\n",
+        "END a=7, b=6, answer=85"
+      ]
+    },
+    "nested-calls?a=7&b=7": {
+      "output": "Sum of squares = 98\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=7, b=7)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=98",
+        "SET Main.answer=98",
+        "OUT Sum of squares = 98\\n",
+        "END a=7, b=7, answer=98"
+      ]
+    },
+    "nested-calls?a=7&b=8": {
+      "output": "Sum of squares = 113\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=7, b=8)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=113",
+        "SET Main.answer=113",
+        "OUT Sum of squares = 113\\n",
+        "END a=7, b=8, answer=113"
+      ]
+    },
+    "nested-calls?a=7&b=9": {
+      "output": "Sum of squares = 130\n",
+      "events": [
+        "SET Main.a=7",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=7, b=9)",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.first=49",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=130",
+        "SET Main.answer=130",
+        "OUT Sum of squares = 130\\n",
+        "END a=7, b=9, answer=130"
+      ]
+    },
+    "nested-calls?a=8&b=0": {
+      "output": "Sum of squares = 64\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=8, b=0)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=64",
+        "SET Main.answer=64",
+        "OUT Sum of squares = 64\\n",
+        "END a=8, b=0, answer=64"
+      ]
+    },
+    "nested-calls?a=8&b=1": {
+      "output": "Sum of squares = 65\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=8, b=1)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=65",
+        "SET Main.answer=65",
+        "OUT Sum of squares = 65\\n",
+        "END a=8, b=1, answer=65"
+      ]
+    },
+    "nested-calls?a=8&b=2": {
+      "output": "Sum of squares = 68\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=8, b=2)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=68",
+        "SET Main.answer=68",
+        "OUT Sum of squares = 68\\n",
+        "END a=8, b=2, answer=68"
+      ]
+    },
+    "nested-calls?a=8&b=3": {
+      "output": "Sum of squares = 73\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=8, b=3)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=73",
+        "SET Main.answer=73",
+        "OUT Sum of squares = 73\\n",
+        "END a=8, b=3, answer=73"
+      ]
+    },
+    "nested-calls?a=8&b=4": {
+      "output": "Sum of squares = 80\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=8, b=4)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=80",
+        "SET Main.answer=80",
+        "OUT Sum of squares = 80\\n",
+        "END a=8, b=4, answer=80"
+      ]
+    },
+    "nested-calls?a=8&b=5": {
+      "output": "Sum of squares = 89\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=8, b=5)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=89",
+        "SET Main.answer=89",
+        "OUT Sum of squares = 89\\n",
+        "END a=8, b=5, answer=89"
+      ]
+    },
+    "nested-calls?a=8&b=6": {
+      "output": "Sum of squares = 100\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=8, b=6)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=100",
+        "SET Main.answer=100",
+        "OUT Sum of squares = 100\\n",
+        "END a=8, b=6, answer=100"
+      ]
+    },
+    "nested-calls?a=8&b=7": {
+      "output": "Sum of squares = 113\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=8, b=7)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=113",
+        "SET Main.answer=113",
+        "OUT Sum of squares = 113\\n",
+        "END a=8, b=7, answer=113"
+      ]
+    },
+    "nested-calls?a=8&b=8": {
+      "output": "Sum of squares = 128\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=8, b=8)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=128",
+        "SET Main.answer=128",
+        "OUT Sum of squares = 128\\n",
+        "END a=8, b=8, answer=128"
+      ]
+    },
+    "nested-calls?a=8&b=9": {
+      "output": "Sum of squares = 145\n",
+      "events": [
+        "SET Main.a=8",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=8, b=9)",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.first=64",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=145",
+        "SET Main.answer=145",
+        "OUT Sum of squares = 145\\n",
+        "END a=8, b=9, answer=145"
+      ]
+    },
+    "nested-calls?a=9&b=0": {
+      "output": "Sum of squares = 81\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=0",
+        "CALL SumOfSquares(a=9, b=0)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=0)",
+        "RET Square=0",
+        "SET SumOfSquares.second=0",
+        "RET SumOfSquares=81",
+        "SET Main.answer=81",
+        "OUT Sum of squares = 81\\n",
+        "END a=9, b=0, answer=81"
+      ]
+    },
+    "nested-calls?a=9&b=1": {
+      "output": "Sum of squares = 82\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=1",
+        "CALL SumOfSquares(a=9, b=1)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=1)",
+        "RET Square=1",
+        "SET SumOfSquares.second=1",
+        "RET SumOfSquares=82",
+        "SET Main.answer=82",
+        "OUT Sum of squares = 82\\n",
+        "END a=9, b=1, answer=82"
+      ]
+    },
+    "nested-calls?a=9&b=2": {
+      "output": "Sum of squares = 85\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=2",
+        "CALL SumOfSquares(a=9, b=2)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=2)",
+        "RET Square=4",
+        "SET SumOfSquares.second=4",
+        "RET SumOfSquares=85",
+        "SET Main.answer=85",
+        "OUT Sum of squares = 85\\n",
+        "END a=9, b=2, answer=85"
+      ]
+    },
+    "nested-calls?a=9&b=3": {
+      "output": "Sum of squares = 90\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=3",
+        "CALL SumOfSquares(a=9, b=3)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=3)",
+        "RET Square=9",
+        "SET SumOfSquares.second=9",
+        "RET SumOfSquares=90",
+        "SET Main.answer=90",
+        "OUT Sum of squares = 90\\n",
+        "END a=9, b=3, answer=90"
+      ]
+    },
+    "nested-calls?a=9&b=4": {
+      "output": "Sum of squares = 97\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=4",
+        "CALL SumOfSquares(a=9, b=4)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=4)",
+        "RET Square=16",
+        "SET SumOfSquares.second=16",
+        "RET SumOfSquares=97",
+        "SET Main.answer=97",
+        "OUT Sum of squares = 97\\n",
+        "END a=9, b=4, answer=97"
+      ]
+    },
+    "nested-calls?a=9&b=5": {
+      "output": "Sum of squares = 106\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=5",
+        "CALL SumOfSquares(a=9, b=5)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=5)",
+        "RET Square=25",
+        "SET SumOfSquares.second=25",
+        "RET SumOfSquares=106",
+        "SET Main.answer=106",
+        "OUT Sum of squares = 106\\n",
+        "END a=9, b=5, answer=106"
+      ]
+    },
+    "nested-calls?a=9&b=6": {
+      "output": "Sum of squares = 117\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=6",
+        "CALL SumOfSquares(a=9, b=6)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=6)",
+        "RET Square=36",
+        "SET SumOfSquares.second=36",
+        "RET SumOfSquares=117",
+        "SET Main.answer=117",
+        "OUT Sum of squares = 117\\n",
+        "END a=9, b=6, answer=117"
+      ]
+    },
+    "nested-calls?a=9&b=7": {
+      "output": "Sum of squares = 130\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=7",
+        "CALL SumOfSquares(a=9, b=7)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=7)",
+        "RET Square=49",
+        "SET SumOfSquares.second=49",
+        "RET SumOfSquares=130",
+        "SET Main.answer=130",
+        "OUT Sum of squares = 130\\n",
+        "END a=9, b=7, answer=130"
+      ]
+    },
+    "nested-calls?a=9&b=8": {
+      "output": "Sum of squares = 145\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=8",
+        "CALL SumOfSquares(a=9, b=8)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=8)",
+        "RET Square=64",
+        "SET SumOfSquares.second=64",
+        "RET SumOfSquares=145",
+        "SET Main.answer=145",
+        "OUT Sum of squares = 145\\n",
+        "END a=9, b=8, answer=145"
+      ]
+    },
+    "nested-calls?a=9&b=9": {
+      "output": "Sum of squares = 162\n",
+      "events": [
+        "SET Main.a=9",
+        "SET Main.b=9",
+        "CALL SumOfSquares(a=9, b=9)",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.first=81",
+        "CALL Square(x=9)",
+        "RET Square=81",
+        "SET SumOfSquares.second=81",
+        "RET SumOfSquares=162",
+        "SET Main.answer=162",
+        "OUT Sum of squares = 162\\n",
+        "END a=9, b=9, answer=162"
+      ]
+    },
+    "recursion?n=0": {
+      "output": "0! = 1\n",
+      "events": [
+        "SET Main.n=0",
+        "CALL Factorial(n=0)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "SET Main.result=1",
+        "OUT 0! = 1\\n",
+        "END n=0, result=1"
+      ]
+    },
+    "recursion?n=1": {
+      "output": "1! = 1\n",
+      "events": [
+        "SET Main.n=1",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "SET Main.result=1",
+        "OUT 1! = 1\\n",
+        "END n=1, result=1"
+      ]
+    },
+    "recursion?n=2": {
+      "output": "2! = 2\n",
+      "events": [
+        "SET Main.n=2",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "SET Main.result=2",
+        "OUT 2! = 2\\n",
+        "END n=2, result=2"
+      ]
+    },
+    "recursion?n=3": {
+      "output": "3! = 6\n",
+      "events": [
+        "SET Main.n=3",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "SET Main.result=6",
+        "OUT 3! = 6\\n",
+        "END n=3, result=6"
+      ]
+    },
+    "recursion?n=4": {
+      "output": "4! = 24\n",
+      "events": [
+        "SET Main.n=4",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "SET Main.result=24",
+        "OUT 4! = 24\\n",
+        "END n=4, result=24"
+      ]
+    },
+    "recursion?n=5": {
+      "output": "5! = 120\n",
+      "events": [
+        "SET Main.n=5",
+        "CALL Factorial(n=5)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "RET Factorial=120",
+        "SET Main.result=120",
+        "OUT 5! = 120\\n",
+        "END n=5, result=120"
+      ]
+    },
+    "recursion?n=6": {
+      "output": "6! = 720\n",
+      "events": [
+        "SET Main.n=6",
+        "CALL Factorial(n=6)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=5)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "RET Factorial=120",
+        "RET Factorial=720",
+        "SET Main.result=720",
+        "OUT 6! = 720\\n",
+        "END n=6, result=720"
+      ]
+    },
+    "recursion?n=7": {
+      "output": "7! = 5040\n",
+      "events": [
+        "SET Main.n=7",
+        "CALL Factorial(n=7)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=6)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=5)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "RET Factorial=120",
+        "RET Factorial=720",
+        "RET Factorial=5040",
+        "SET Main.result=5040",
+        "OUT 7! = 5040\\n",
+        "END n=7, result=5040"
+      ]
+    },
+    "recursion?n=8": {
+      "output": "8! = 40320\n",
+      "events": [
+        "SET Main.n=8",
+        "CALL Factorial(n=8)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=7)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=6)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=5)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "RET Factorial=120",
+        "RET Factorial=720",
+        "RET Factorial=5040",
+        "RET Factorial=40320",
+        "SET Main.result=40320",
+        "OUT 8! = 40320\\n",
+        "END n=8, result=40320"
+      ]
+    },
+    "recursion?n=9": {
+      "output": "9! = 362880\n",
+      "events": [
+        "SET Main.n=9",
+        "CALL Factorial(n=9)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=8)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=7)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=6)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=5)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "RET Factorial=120",
+        "RET Factorial=720",
+        "RET Factorial=5040",
+        "RET Factorial=40320",
+        "RET Factorial=362880",
+        "SET Main.result=362880",
+        "OUT 9! = 362880\\n",
+        "END n=9, result=362880"
+      ]
+    },
+    "recursion?n=10": {
+      "output": "10! = 3628800\n",
+      "events": [
+        "SET Main.n=10",
+        "CALL Factorial(n=10)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=9)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=8)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=7)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=6)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=5)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=4)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=3)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=2)",
+        "COND n <= 1 = False",
+        "CALL Factorial(n=1)",
+        "COND n <= 1 = True",
+        "RET Factorial=1",
+        "RET Factorial=2",
+        "RET Factorial=6",
+        "RET Factorial=24",
+        "RET Factorial=120",
+        "RET Factorial=720",
+        "RET Factorial=5040",
+        "RET Factorial=40320",
+        "RET Factorial=362880",
+        "RET Factorial=3628800",
+        "SET Main.result=3628800",
+        "OUT 10! = 3628800\\n",
+        "END n=10, result=3628800"
+      ]
+    }
+  }
+}

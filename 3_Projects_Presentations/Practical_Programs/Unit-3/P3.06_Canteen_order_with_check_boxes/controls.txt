@@ -1,0 +1,7 @@
+(form)	Form	Canteen order	
+chkTea	CheckBox	Tea (Rs 10)	(form)
+chkSamosa	CheckBox	Samosa (Rs 15)	(form)
+chkSandwich	CheckBox	Sandwich (Rs 40)	(form)
+chkJuice	CheckBox	Juice (Rs 30)	(form)
+lblTotal	Label	0 item(s), total Rs 0	(form)
+btnClear	Button	Clear	(form)

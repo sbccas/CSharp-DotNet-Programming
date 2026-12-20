@@ -1,0 +1,1873 @@
+{
+  "$comment": "Publication control layer 2 of 2. Only files listed in entries with approved: true are loaded into the website build. Academic content stays in the numbered folders at the repository root; this file never copies it. See docs/ARCHITECTURE.md.",
+  "version": 1,
+  "collections": {
+    "lessons": {
+      "root": "2_Lecture_Notes",
+      "extensions": [".md", ".mdx"]
+    },
+    "practicals": {
+      "root": "3_Projects_Presentations/Practical_Programs",
+      "extensions": [".yaml"]
+    },
+    "questions": {
+      "root": "5_QuestionBank",
+      "extensions": [".md", ".mdx"]
+    },
+    "supplementary": {
+      "root": "2_Lecture_Notes/Supplementary_OOP",
+      "extensions": [".md"]
+    },
+    "projects": {
+      "root": "3_Projects_Presentations/Student_Management_System",
+      "extensions": [".md"]
+    },
+    "resources": {
+      "root": "6_eBooks_ExtraResources",
+      "extensions": [".md"]
+    },
+    "glossary": {
+      "root": "6_eBooks_ExtraResources/Glossary",
+      "extensions": [".yaml"]
+    },
+    "ebook": {
+      "root": "6_eBooks_ExtraResources/eBook",
+      "extensions": [".md"]
+    }
+  },
+  "entries": [
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.01_Overview_of_NET_Core.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.02_NET_Core_Architecture.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.03_Common_Language_Runtime.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.04_Common_Type_System.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.05_Common_Language_Specification.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.06_Microsoft_Intermediate_Language.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.07_NET_Core_Assemblies_and_Libraries.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.08_Namespaces.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.09_Class_Libraries.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.10_Introduction_of_Visual_Studio_NET_IDE.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-1/1.11_Appsettings_json.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.01_Data_Type.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.02_Variables.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.03_Constants.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.04_Arrays.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.05_Control_Array.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.06_Collections.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.07_Functions.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-2/2.08_Control_Flow_statements.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.01_Size_and_range_of_built_in_types/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.02_Implicit_and_explicit_conversion/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.03_Temperature_converter_with_safe_input/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.04_Absent_students_with_nullable_marks/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.05_Swap_two_variables/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.06_Circle_calculations_with_constants/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.07_Copying_a_value_and_copying_a_reference/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.08_Arithmetic_on_two_numbers/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.09_Operator_precedence_and_increment/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.10_Scholarship_eligibility/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.11_Largest_of_three_numbers/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.12_Result_and_grade_from_marks/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.13_Electricity_bill_with_slabs/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.14_Menu_driven_calculator/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.15_Days_in_a_month_and_leap_years/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.16_Multiplication_table/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.17_Digits_reverse_and_palindrome/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.18_Factorial_and_overflow/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.19_Prime_numbers_in_a_range/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.20_Fibonacci_series/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.21_GCD_and_LCM/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.22_Star_patterns/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.23_Number_patterns/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.24_Marks_statistics_with_an_array/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.25_Linear_search/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.26_Binary_search/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.27_Bubble_sort_and_Array_Sort/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.28_Second_largest_element_and_reversing/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.29_Matrix_addition_and_transpose/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.30_Matrix_multiplication/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.31_Batch_attendance_with_a_jagged_array/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.32_Calculator_keypad_with_a_button_array/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.33_Seat_booking_with_a_grid_of_buttons/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.34_Quiz_form_with_a_radio_button_array/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.35_To_do_list_with_List/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.36_Phone_book_with_Dictionary/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.37_Word_frequency/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.38_Bracket_checker_with_Stack/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.39_Print_queue_with_Queue/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.40_Activity_lists_with_HashSet/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.41_Methods_with_optional_and_named_parameters/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.42_Parameter_passing_by_value_ref_out_and_in/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.43_Recursive_methods/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.44_Tower_of_Hanoi/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.45_Student_marks_register/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-2/P2.46_Constants_readonly_fields_and_an_enum/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S1_Classes_and_Objects.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S2_Properties_and_Encapsulation.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S3_Constructors.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S4_Static_and_Instance_Members.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S5_Inheritance.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S6_Polymorphism.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S7_Abstract_Classes_and_Interfaces.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S8_Composition.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "supplementary",
+      "path": "2_Lecture_Notes/Supplementary_OOP/S9_Introduction_to_Exception_Handling.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.01_Form.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.02_Textbox.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.03_Label.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.04_Button.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.05_Listbox.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.06_Combobox.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.07_Checkbox.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.08_Picturebox.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.09_Radiobutton.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.10_Linklabel.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.11_Scrollbar.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.12_Timer.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.13_Panel.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.14_Listview.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.15_Treeview.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.16_Toolbar.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.17_StatusBar.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.18_Implementation_of_User_Controls.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-3/3.19_Messagebox_and_Inputbox.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.01_OpenFileDialog.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.02_SaveFileDialog.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.03_FontDialog.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.04_ColorDialog.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.05_PrintDialog.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.06_MenuStrip.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.07_ToolStrip.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.08_StatusStrip.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.09_FlowLayoutPanel.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.10_GroupBoxPanel.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.11_SplitContainer.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.12_TabControl.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-4/4.13_TableLayoutPanel.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.01_Greeting_form/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.02_Student_information_form/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.03_Four_function_calculator/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.04_Temperature_converter_with_radio_buttons/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.05_Grade_calculator_for_three_subjects/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.06_Canteen_order_with_check_boxes/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.07_Fee_payment_mode_with_radio_buttons/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.08_Elective_subject_chooser_with_ComboBox/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.09_Subject_list_manager/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.10_Move_students_between_two_lists/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.11_Picture_slideshow_with_PictureBox/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.12_Age_calculator_with_DateTimePicker/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.13_Download_progress_simulation/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.14_Digital_clock/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.15_Stopwatch_with_lap_list/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.16_Quick_link_panel_with_LinkLabel/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.17_Colour_mixer_with_scroll_bars/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.18_Admission_form_in_steps_with_panels/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.19_Marks_register_with_ListView/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.20_College_department_tree/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.21_Text_style_toolbar/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.22_Character_counter_with_a_status_bar/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.23_Reusable_marks_entry_user_control/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.24_Rename_with_InputBox_style_dialog_and_confirm/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.25_Keypad_with_a_shared_event_handler/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.26_Login_check_with_ErrorProvider/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.27_Course_registration_form/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.28_Form_event_order_log/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.29_Password_strength_meter/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.30_Stationery_bill_with_NumericUpDown/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-3/P3.31_One_question_at_a_time_quiz/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.01_Message_box_answers_explorer/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.02_Text_file_statistics/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.03_Note_saver_with_SaveFileDialog/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.04_Text_file_copier/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.05_Certificate_name_styler/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.06_Theme_colour_chooser/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.07_Marks_list_printer/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.08_Menu_driven_calculator/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.09_Recent_items_menu_built_at_run_time/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.10_Context_menu_for_a_task_list/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.11_Shape_list_toolbar/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.12_Status_bar_with_line_and_column/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.13_Batch_job_progress_in_the_status_bar/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.14_Tag_cloud_with_FlowLayoutPanel/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.15_Colour_palette_in_a_flow_panel/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.16_Pizza_order_with_group_boxes/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.17_Show_and_hide_a_settings_panel/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.18_Contact_list_with_split_view/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.19_Student_profile_on_tabs/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.20_Add_and_close_tabs/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.21_Keypad_calculator_with_TableLayoutPanel/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.22_Resizable_feedback_form_with_anchors/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.23_Several_text_files_in_tabs/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.24_Marks_file_viewer/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-4/P4.25_Interface_customisation_utility/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.01_Create_a_database_connection/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.02_Test_connection_availability/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.03_Retrieve_a_single_record/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.04_Retrieve_multiple_records/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.05_Class_figures_with_ExecuteScalar/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.06_Insert_a_student_record/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.07_Update_marks/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.08_Delete_with_confirmation/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.09_Search_by_name/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.10_DataReader_traversal_with_two_result_sets/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.11_Edit_departments_with_a_DataAdapter/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.12_Department_report_from_a_DataSet/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.13_DataTable_without_a_database/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.14_Result_list_in_a_DataGridView/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.15_Choose_a_department_from_a_ComboBox/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.16_Record_navigation/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.17_Filter_loaded_rows/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.18_Database_driven_calculations/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.19_Master_detail_display/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.20_Validated_entry_form/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.21_Transfer_between_accounts_in_a_transaction/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.22_All_or_nothing_batch_insert/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.23_Add_a_student_with_a_stored_procedure/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.24_Transfer_with_a_stored_procedure/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.25_Database_exception_handling/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.26_Detect_a_change_by_another_user/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.27_Write_a_database_report_to_a_file/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.28_Access_phone_book_with_OLE_DB/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Unit-5/P5.29_Columns_bound_at_design_time/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Mini_Projects/MP.01_Student_Information_and_Grade_Calculator/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Mini_Projects/MP.02_Notepad_style_Text_Editor/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "practicals",
+      "path": "3_Projects_Presentations/Practical_Programs/Mini_Projects/MP.03_File_and_Image_Viewer/practical.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "questions",
+      "path": "5_QuestionBank/Unit-3/Unit-3_Question_Bank.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "questions",
+      "path": "5_QuestionBank/Unit-4/Unit-4_Question_Bank.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "questions",
+      "path": "5_QuestionBank/Unit-5/Unit-5_Question_Bank.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.01_ADONET_Architecture.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.02_ADONET_Components.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.03_Connection_Object.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.04_Command_Object.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.05_DataReader_Object.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.06_DataAdepter_Object.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.07_SQL_Server_NET_Data_Provider.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.08_OLEDB_NET_Data_Provider.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.09_DataSet_Object.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.10_DataGrid_Object.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.11_Design_time_data_binding.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.12_Runtime_data_binding.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "lessons",
+      "path": "2_Lecture_Notes/Unit-5/5.13_Working_with_Stored_Procedures.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "projects",
+      "path": "3_Projects_Presentations/Student_Management_System/docs/INSTALL.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "projects",
+      "path": "3_Projects_Presentations/Student_Management_System/docs/ARCHITECTURE.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "projects",
+      "path": "3_Projects_Presentations/Student_Management_System/docs/DATA_DICTIONARY.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "projects",
+      "path": "3_Projects_Presentations/Student_Management_System/docs/WALKTHROUGH.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "projects",
+      "path": "3_Projects_Presentations/Student_Management_System/docs/TESTING.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "projects",
+      "path": "3_Projects_Presentations/Student_Management_System/docs/EXERCISES.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/01_dotnet_architecture.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/02_data_types.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/03_operators_control.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/04_arrays_collections.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/05_methods_recursion.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/06_oop.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/07_winforms_controls.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/08_winforms_events.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/09_dialogs.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/10_menus_layout.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/11_adonet_classes.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/12_sql_crud.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/13_parameters.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/14_connected_disconnected.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Cheat_Sheets/15_troubleshooting.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/01_revision_sequence.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/02_practical_preparation.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/03_model_theory_paper_1.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/04_model_theory_paper_2.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/05_model_theory_paper_3.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/06_model_practical_set_1.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Exam_Preparation/07_model_practical_set_2.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/01_teaching_sequence.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/02_classroom_activities.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/03_lab_teaching_guide.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/04_project_demonstration.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/05_academic_review_checklist.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/06_classroom_and_setup.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "resources",
+      "path": "6_eBooks_ExtraResources/Faculty_Corner/07_known_limitations.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "glossary",
+      "path": "6_eBooks_ExtraResources/Glossary/glossary.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "collection": "ebook",
+      "path": "6_eBooks_ExtraResources/eBook/front-matter.md",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    }
+  ],
+  "labs": [
+    {
+      "id": "L01",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L02",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L03",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L04",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L05",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L06",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L07",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L08",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L09",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "L10",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "U1-PRACTICE",
+      "questions": "5_QuestionBank/Unit-1/mcq.yaml",
+      "answers": "5_QuestionBank/Unit-1/practice/mcq-practice-answers.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "U2-PRACTICE",
+      "questions": "5_QuestionBank/Unit-2/mcq.yaml",
+      "answers": "5_QuestionBank/Unit-2/practice/mcq-practice-answers.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "U3-PRACTICE",
+      "questions": "5_QuestionBank/Unit-3/mcq.yaml",
+      "answers": "5_QuestionBank/Unit-3/practice/mcq-practice-answers.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "U4-PRACTICE",
+      "questions": "5_QuestionBank/Unit-4/mcq.yaml",
+      "answers": "5_QuestionBank/Unit-4/practice/mcq-practice-answers.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    },
+    {
+      "id": "U5-PRACTICE",
+      "questions": "5_QuestionBank/Unit-5/mcq.yaml",
+      "answers": "5_QuestionBank/Unit-5/practice/mcq-practice-answers.yaml",
+      "approved": true,
+      "approvedBy": "Asst. Prof. Hitesh P. Patel",
+      "approvedOn": "2026-12-20"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Empty: Enter two numbers.
+btnAdd: Result: 19
+btnSubtract: Result: 11
+btnMultiply: Result: 60
+btnDivide: Result: 3.75
+Zero: Cannot divide by zero.

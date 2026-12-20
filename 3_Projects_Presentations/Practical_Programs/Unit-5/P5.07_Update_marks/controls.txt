@@ -1,0 +1,5 @@
+(form)	Form	Update marks	
+txtRoll	TextBox		(form)
+txtMarks	TextBox		(form)
+btnUpdate	Button	Update	(form)
+lblStatus	Label	Leave marks empty for absent.	(form)

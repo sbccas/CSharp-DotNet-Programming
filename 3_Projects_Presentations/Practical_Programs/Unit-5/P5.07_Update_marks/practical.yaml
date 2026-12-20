@@ -1,0 +1,37 @@
+id: p5-07
+number: P5.07
+unit: 5
+projectType: winforms
+title: "Update marks"
+topics: [c403-u5-t04]
+difficulty: beginner
+problem: "Change the marks of one student, allowing marks to be removed for an absent student."
+objectives:
+  - "Run a parameterised UPDATE with a WHERE clause."
+  - "Use the number of affected rows to report the result."
+requirements:
+  - "Marks outside 0 to 100 are refused."
+  - "An empty box stores NULL."
+approach:
+  - "Lay out roll number and marks boxes, an Update button and a status label."
+  - "Validate both values, then execute the UPDATE."
+explanation: "ExecuteNonQuery returns 1 when the student exists and 0 when not. A decimal parameter is given precision and scale that match the column."
+commonMistakes:
+  - "Leaving out WHERE and changing every student."
+  - "Reporting success without checking the number of rows."
+variations:
+  - "Show the old marks before changing them."
+  - "Give grace marks to all students below 40 with one statement."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/UpdateRecord.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

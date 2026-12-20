@@ -1,0 +1,29 @@
+---
+import { withBase } from '../../lib/base';
+
+export interface Props {
+  modules: { id: string; code: string; title: string; href: string }[];
+  currentId: string;
+  label?: string;
+}
+const { modules, currentId, label = 'Supplementary modules' } = Astro.props;
+---
+
+<nav aria-label={label} class="lesson-sidebar">
+  <p class="text-xs font-semibold tracking-wider text-primary uppercase">Supplementary</p>
+  <p class="mt-1 text-sm leading-snug font-semibold text-ink">
+    <a href={withBase('oop/')} class="text-ink no-underline hover:text-primary">
+      Object-oriented programming
+    </a>
+  </p>
+  <ol class="mt-4 grid gap-0.5">
+    {modules.map((m) => (
+      <li>
+        <a href={withBase(m.href)} aria-current={m.id === currentId ? 'page' : undefined} class="lesson-sidebar__link">
+          <span class="font-mono text-xs text-muted">{m.code}</span>
+          <span>{m.title}</span>
+        </a>
+      </li>
+    ))}
+  </ol>
+</nav>

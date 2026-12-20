@@ -1,0 +1,6 @@
+At start: Pay by Cash, now (mode events: 0)
+UPI chosen: Pay by UPI, now (mode events: 2)
+Later chosen: Pay by UPI, later (mode events: 2)
+UPI still checked: True
+Card chosen: Pay by Card, later (mode events: 4)
+Cash checked: False

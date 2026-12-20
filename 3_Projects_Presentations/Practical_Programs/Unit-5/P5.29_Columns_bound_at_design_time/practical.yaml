@@ -1,0 +1,38 @@
+id: p5-29
+number: P5.29
+unit: 5
+projectType: winforms
+title: "Grid columns defined at design time"
+topics: [c403-u5-t11, c403-u5-t10]
+difficulty: intermediate
+problem: "Show students in a grid whose columns, headings and data fields are fixed in the designer file."
+objectives:
+  - "Set DataPropertyName on columns defined in the designer."
+  - "Connect a grid to a BindingSource at design time and supply the data at run time."
+requirements:
+  - "Columns are not generated automatically."
+  - "The designer file holds layout and binding; the other file holds the data code."
+approach:
+  - "Declare a BindingSource and three columns in InitializeComponent."
+  - "Give the BindingSource a filled DataTable when the form loads."
+explanation: "Design-time binding fixes which field each column shows before the program runs. The data itself still arrives at run time. The designer file here is written by hand in the style the designer produces; it was not created by Visual Studio."
+commonMistakes:
+  - "Leaving AutoGenerateColumns on, which adds a second set of columns."
+  - "Misspelling DataPropertyName, which leaves the column empty."
+variations:
+  - "Format the roll number column."
+  - "Add a BindingNavigator in the designer."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/MainForm.Designer.cs
+  - App/Program.cs
+  - App/DesignTimeGrid.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

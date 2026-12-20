@@ -1,0 +1,3 @@
+(form)	Form	Clock	
+lblTime	Label	21:27:11	(form)
+chk24	CheckBox	24 hour clock	(form)

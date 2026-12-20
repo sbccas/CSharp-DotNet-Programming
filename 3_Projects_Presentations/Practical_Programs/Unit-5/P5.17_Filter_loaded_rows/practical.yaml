@@ -1,0 +1,37 @@
+id: p5-17
+number: P5.17
+unit: 5
+projectType: winforms
+title: "Filter loaded rows without a new query"
+topics: [c403-u5-t09, c403-u5-t12]
+difficulty: intermediate
+problem: "Filter the students shown by part of a name and by minimum marks while the user types."
+objectives:
+  - "Use DataView.RowFilter."
+  - "Escape typed text for the filter syntax."
+requirements:
+  - "No query is sent while filtering."
+  - "Quotes and brackets typed by the user cause no error."
+approach:
+  - "Load once, bind the DefaultView and rebuild the filter on each change."
+  - "Show how many rows are visible."
+explanation: "Filtering in memory is quick for small tables. The filter is not SQL, but it is still a small language, so typed text must be escaped."
+commonMistakes:
+  - "Using a name with an apostrophe without doubling it."
+  - "Loading thousands of rows only to show a few."
+variations:
+  - "Add a department filter."
+  - "Sort by clicking the column headers."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/FilteredView.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

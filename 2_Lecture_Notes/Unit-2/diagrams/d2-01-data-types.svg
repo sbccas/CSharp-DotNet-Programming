@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="d2-01-data-types-title d2-01-data-types-desc">
+<title id="d2-01-data-types-title">Classification of common C# data types</title>
+<desc id="d2-01-data-types-desc">Tree diagram. C# types divide into value types and reference types. Value types: integral types such as byte, short, int and long; real types float, double and decimal; bool and char; user-defined struct and enum. Reference types: string, object, arrays, class, interface and delegate. A value type variable holds the value itself; a reference type variable holds a reference to an object.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="d2-01-data-types-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="400" fill="var(--surface,#ffffff)"/>
+<rect class="dg-primary" x="280" y="18" width="200" height="48" rx="10"/>
+<text class="dg-t dg-b" x="380.0" y="47.0" text-anchor="middle">C# data types</text>
+<rect class="dg-accent" x="40" y="108" width="320" height="52" rx="10"/>
+<text class="dg-t dg-b" x="200.0" y="130.0" text-anchor="middle">Value types</text>
+<text class="dg-t dg-s" x="200.0" y="150.0" text-anchor="middle">the variable holds the value</text>
+<rect class="dg-secondary" x="400" y="108" width="320" height="52" rx="10"/>
+<text class="dg-t dg-b" x="560.0" y="130.0" text-anchor="middle">Reference types</text>
+<text class="dg-t dg-s" x="560.0" y="150.0" text-anchor="middle">the variable holds a reference</text>
+<path class="dg-line" d="M380 66 L380 86 L200 86 L200 106" marker-end="url(#d2-01-data-types-arrow)"/>
+<path class="dg-line" d="M380 66 L380 86 L560 86 L560 106" marker-end="url(#d2-01-data-types-arrow)"/>
+<rect class="dg-plain" x="40" y="178" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="56" y="204" text-anchor="start">Integral</text>
+<text class="dg-t dg-m" x="344" y="204" text-anchor="end">byte short int long</text>
+<rect class="dg-plain" x="40" y="228" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="56" y="254" text-anchor="start">Real numbers</text>
+<text class="dg-t dg-m" x="344" y="254" text-anchor="end">float double decimal</text>
+<rect class="dg-plain" x="40" y="278" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="56" y="304" text-anchor="start">Other simple</text>
+<text class="dg-t dg-m" x="344" y="304" text-anchor="end">bool char</text>
+<rect class="dg-plain" x="40" y="328" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="56" y="354" text-anchor="start">Own types</text>
+<text class="dg-t dg-m" x="344" y="354" text-anchor="end">struct enum</text>
+<rect class="dg-plain" x="400" y="178" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="416" y="204" text-anchor="start">Text</text>
+<text class="dg-t dg-m" x="704" y="204" text-anchor="end">string</text>
+<rect class="dg-plain" x="400" y="228" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="416" y="254" text-anchor="start">Base of all types</text>
+<text class="dg-t dg-m" x="704" y="254" text-anchor="end">object</text>
+<rect class="dg-plain" x="400" y="278" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="416" y="304" text-anchor="start">Arrays</text>
+<text class="dg-t dg-m" x="704" y="304" text-anchor="end">int[] string[]</text>
+<rect class="dg-plain" x="400" y="328" width="320" height="42" rx="10"/>
+<text class="dg-t dg-b" x="416" y="354" text-anchor="start">Own types</text>
+<text class="dg-t dg-m" x="704" y="354" text-anchor="end">class interface delegate</text>
+</svg>

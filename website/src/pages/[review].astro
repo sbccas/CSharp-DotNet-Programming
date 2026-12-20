@@ -1,0 +1,85 @@
+---
+import { getCollection } from 'astro:content';
+/** Review index: exists only in the local review build (npm run build:review). */
+import StatusPill from '../components/ui/StatusPill.astro';
+import { REVIEW_MODE } from '../config/build-mode.mjs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/base';
+import { LAB_DEFINITIONS } from '../labs/registry';
+import { isLabBuilt, labPath } from '../lib/labs';
+import { getLessons, lessonPath } from '../lib/lessons';
+import { getOopModules, oopPath } from '../lib/oop';
+import { getPracticals } from '../lib/practicals';
+import { buildCatalog } from '../lib/catalog';
+
+export function getStaticPaths() {
+  return REVIEW_MODE ? [{ params: { review: 'review' } }] : [];
+}
+const lessons = await getLessons();
+const oop = await getOopModules();
+const practicals = await getPracticals();
+const labs = LAB_DEFINITIONS.filter((d) => isLabBuilt(d.id));
+const { quizzes } = await buildCatalog();
+const banks = (await getCollection('questions')).sort((a, b) => a.data.unit - b.data.unit);
+---
+
+<BaseLayout title="Review index" description="Local review build: every lesson listed for faculty review, with its status." noindex>
+  <div class="container-wide pt-8">
+    <h1 class="text-3xl font-bold text-ink">Review index</h1>
+    <p class="mt-3 max-w-3xl text-muted">
+      Lessons listed in <code>website/content-sources.json</code>. Draft and in-review lessons appear only in this local review build.
+    </p>
+    <ol class="mt-8 divide-y divide-line overflow-hidden rounded-card border border-line bg-surface">
+      {lessons.map((l) => (
+        <li class="grid gap-2 p-4 sm:grid-cols-[4rem_1fr_auto] sm:items-center">
+          <span class="font-mono text-sm font-semibold text-primary">{l.data.code}</span>
+          <a href={withBase(lessonPath(l))}>{l.data.title}</a>
+          <span class="flex items-center gap-2 text-xs text-muted">
+            Code: {l.data.codeVerification}
+            <StatusPill status={l.data.status} />
+          </span>
+        </li>
+      ))}
+    </ol>
+    <h2 class="mt-10 text-xl font-bold text-ink">Labs</h2>
+    <ul class="mt-3 list-disc space-y-1 pl-5" data-review-labs>
+      {labs.map((d) => (
+        <li>
+          <a href={withBase(labPath(d.id))}>
+            {d.id} {d.title}
+          </a>{' '}
+          ({d.modules.length} {d.kind === 'captured' ? 'modules' : 'scenarios'})
+        </li>
+      ))}
+    </ul>
+    <h2 class="mt-10 text-xl font-bold text-ink">Practical programs and quizzes</h2>
+    <ul class="mt-3 list-disc space-y-1 pl-5">
+      <li>
+        <a href={withBase('practicals/')}>Solved practice programs</a> ({practicals.length} drafts, not an official practical list)
+      </li>
+      {banks.map((b) => (
+        <li>
+          <a href={withBase(`question-bank/unit-${b.data.unit}/`)}>Unit {b.data.unit} question bank</a> (draft, questions only)
+        </li>
+      ))}
+      {quizzes.map((q) => (
+        <li>
+          <a href={q.href}>{q.title}</a> (draft, self-assessment)
+        </li>
+      ))}
+    </ul>
+    <h2 class="mt-10 text-xl font-bold text-ink">Supplementary OOP modules (not official topics)</h2>
+    <ul class="mt-3 list-disc space-y-1 pl-5" data-review-oop>
+      {oop.map((m) => (
+        <li>
+          <a href={withBase(oopPath(m))}>
+            {m.data.code} {m.data.title}
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6">
+      <a href={withBase('dev/lesson-framework-sample/')}>Lesson framework sample (development only)</a>
+    </p>
+  </div>
+</BaseLayout>

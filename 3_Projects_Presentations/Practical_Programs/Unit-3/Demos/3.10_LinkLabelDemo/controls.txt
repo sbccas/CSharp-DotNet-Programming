@@ -1,0 +1,4 @@
+(form)	Form	LinkLabel demo	
+lnkHelp	LinkLabel	Show help	(form)
+lnkDocs	LinkLabel	Read the Windows Forms documentation	(form)
+lblMessage	Label	No link used yet	(form)

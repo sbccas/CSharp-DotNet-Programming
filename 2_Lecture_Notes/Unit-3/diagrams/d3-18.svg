@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 110" width="760" height="110" role="img" aria-labelledby="d3-18-title d3-18-desc">
+<title id="d3-18-title">A reusable user control</title>
+<desc id="d3-18-desc">The MarkEntry user control contains a label and a text box, exposes properties and raises an event that the form handles.</desc>
+<style>
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:15px}
+.dg-b{font-weight:700}
+.dg-s{font-size:12.5px;fill:var(--text-muted,#4f5472)}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="d3-18-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="110" fill="var(--surface,#ffffff)"/>
+<rect class="dg-secondary" x="20" y="16" width="155" height="68" rx="10"/>
+<text class="dg-t dg-b" x="97" y="45" text-anchor="middle">MarkEntry : UserControl</text>
+<text class="dg-t dg-s" x="97" y="66" text-anchor="middle">Label and TextBox inside</text>
+<path class="dg-line" d="M178 50 L205 50" marker-end="url(#d3-18-arrow)"/>
+<rect class="dg-secondary" x="209" y="16" width="155" height="68" rx="10"/>
+<text class="dg-t dg-b" x="286" y="45" text-anchor="middle">Properties</text>
+<text class="dg-t dg-s" x="286" y="66" text-anchor="middle">Subject, Mark</text>
+<path class="dg-line" d="M366 50 L393 50" marker-end="url(#d3-18-arrow)"/>
+<rect class="dg-secondary" x="397" y="16" width="155" height="68" rx="10"/>
+<text class="dg-t dg-b" x="474" y="45" text-anchor="middle">Event</text>
+<text class="dg-t dg-s" x="474" y="66" text-anchor="middle">MarkChanged</text>
+<path class="dg-line" d="M555 50 L582 50" marker-end="url(#d3-18-arrow)"/>
+<rect class="dg-secondary" x="586" y="16" width="155" height="68" rx="10"/>
+<text class="dg-t dg-b" x="663" y="45" text-anchor="middle">Form</text>
+<text class="dg-t dg-s" x="663" y="66" text-anchor="middle">updates the total</text>
+</svg>

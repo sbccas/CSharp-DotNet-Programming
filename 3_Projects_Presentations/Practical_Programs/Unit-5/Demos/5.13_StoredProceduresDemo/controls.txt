@@ -1,0 +1,7 @@
+(form)	Form	Stored procedures demo	
+txtCity	TextBox	Surat	(form)
+nudDepartment	NumericUpDown	1	(form)
+btnByCity	Button	By city	(form)
+btnCount	Button	Count	(form)
+dgvResult	DataGridView		(form)
+lblStatus	Label	Ready	(form)

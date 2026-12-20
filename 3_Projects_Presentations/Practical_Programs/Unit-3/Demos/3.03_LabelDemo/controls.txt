@@ -1,0 +1,6 @@
+(form)	Form	Label demo	
+lblTitle	Label	Library card	(form)
+lblRoll	Label	Roll number:	(form)
+txtRoll	TextBox		(form)
+btnShow	Button	Show	(form)
+lblResult	Label	No roll number yet	(form)

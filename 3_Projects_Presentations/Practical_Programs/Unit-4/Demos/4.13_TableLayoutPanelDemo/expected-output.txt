@@ -1,0 +1,6 @@
+Name box grew by: 120
+Address box grew in height by: 60
+Save button moved right by: 120
+Result: Enter a name.
+Result: Saved Asha
+Name length after Clear: 0

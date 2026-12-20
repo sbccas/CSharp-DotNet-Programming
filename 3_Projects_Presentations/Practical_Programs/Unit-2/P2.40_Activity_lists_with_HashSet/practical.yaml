@@ -1,0 +1,36 @@
+id: p2-40
+number: P2.40
+title: Activity lists with HashSet<T>
+unit: 2
+topics:
+  - c403-u2-t06
+difficulty: intermediate
+projectType: console
+problem: >-
+  Two activity lists contain roll numbers. Find duplicate registrations, the students who joined both activities, those
+  who joined at least one and those who joined only the first.
+objectives:
+  - Use the return value of Add to find duplicates.
+  - Use IntersectWith, UnionWith and ExceptWith.
+  - Know that these methods change the set on which they are called.
+approach:
+  - Add the roll numbers of the first list one by one; Add returns false for a duplicate.
+  - Create a new set for each operation.
+  - Sort the results before printing.
+explanation: >-
+  A HashSet stores each value once. IntersectWith keeps common values, UnionWith adds all values of the other set and
+  ExceptWith removes them. Because each method changes its own set, the program makes a copy first. A HashSet has no
+  guaranteed order, so the results are sorted for printing.
+commonMistakes:
+  - Calling music.IntersectWith(sports) and then using music as if it were unchanged.
+  - Expecting the elements in the order of insertion.
+variations:
+  - Find students who joined exactly one activity with SymmetricExceptWith.
+  - Read the roll numbers from the keyboard.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

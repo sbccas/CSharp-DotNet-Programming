@@ -1,0 +1,6 @@
+(form)	Form	Slideshow	
+picView	PictureBox		(form)
+btnPrevious	Button	Previous	(form)
+btnNext	Button	Next	(form)
+lblCaption	Label	1 of 3: Sunrise	(form)
+cboMode	ComboBox	CenterImage	(form)

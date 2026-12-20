@@ -1,0 +1,40 @@
+id: p2-26
+number: P2.26
+title: Binary search
+unit: 2
+topics:
+  - c403-u2-t04
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: Search for a value in a sorted array with binary search and print the part of the array that is examined in each step.
+objectives:
+  - Explain why binary search needs sorted data.
+  - Halve the search range in each pass.
+  - Compare the number of steps with linear search.
+approach:
+  - Start with low = 0 and high = last index.
+  - Examine the middle element.
+  - If it is smaller than the target, continue to the right; if larger, to the left.
+  - Stop when the element is found or low > high.
+explanation: >-
+  Each step removes about half of the remaining elements. An array with 1000 elements needs at most 10 steps. middle is
+  written as low + (high - low) / 2 because low + high could overflow for very large arrays.
+commonMistakes:
+  - Using binary search on unsorted data. It may miss a value that is present.
+  - Writing low = middle instead of low = middle + 1, which can create an endless loop.
+variations:
+  - Count the steps for every element of the array.
+  - Compare your result with Array.BinarySearch, which returns a negative number when the value is missing.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      61
+    expectedOutputFile: expected-output.txt
+  - input: |
+      40
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

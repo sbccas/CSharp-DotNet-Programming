@@ -1,0 +1,65 @@
+id: p2-45
+number: P2.45
+title: Student marks register
+unit: 2
+topics:
+  - c403-u2-t06
+  - c403-u2-t07
+  - c403-u2-t08
+  - c403-u2-t04
+difficulty: advanced
+projectType: console
+problem: >-
+  Combine the topics of Unit 2 in one program. Keep the marks of students in memory, add students, show one student, and
+  print a class report with average, highest marks and the number of students who passed (40 or more).
+objectives:
+  - Divide a program into methods with one task each.
+  - Store an array as the value of a dictionary entry.
+  - Validate all input in one place.
+approach:
+  - Use Dictionary<int, int[]> with the roll number as key and three marks as value.
+  - Write ReadInt to repeat a question until the number is in range.
+  - Write one method for each menu item.
+  - Main contains only the menu.
+explanation: >-
+  Each method can be tested and understood on its own, and Main reads like a table of contents. The dictionary prevents
+  two students with the same roll number. ReadInt is the only place that checks numbers, so the limits cannot be
+  forgotten in one of the menu items. The register is lost when the program ends; storing data permanently is the
+  subject of Unit 5.
+commonMistakes:
+  - Writing the whole program in Main.
+  - Dividing by the number of students without testing for an empty register.
+variations:
+  - Add a menu item that deletes a student.
+  - Print the report sorted by total marks.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      1
+      12
+      70
+      65
+      80
+      1
+      7
+      35
+      20
+      110
+      42
+      1
+      12
+      2
+      12
+      2
+      99
+      3
+      4
+    expectedOutputFile: expected-output.txt
+  - input: |
+      3
+      4
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

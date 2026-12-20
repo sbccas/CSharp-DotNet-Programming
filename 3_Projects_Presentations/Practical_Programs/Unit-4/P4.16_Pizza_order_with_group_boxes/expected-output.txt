@@ -1,0 +1,4 @@
+Start: Price: Rs 120
+Large order: Price: Rs 340
+Small still checked: False
+Thin still checked: False

@@ -1,0 +1,19 @@
+---
+/** Lab L08 demonstration pages. Injected by astro.config.mjs only when content-sources.json makes L08 visible. */
+import L08Simulator from '../../../components/labs/winforms/L08Simulator';
+import ScenarioPage from '../../../components/labs/winforms/ScenarioPage.astro';
+import { L08_TEXT, LAB_ID } from '../../../labs/l08/meta';
+import { L08 } from '../../../labs/winforms/l08';
+import { isLabBuilt } from '../../../lib/labs';
+
+export function getStaticPaths() {
+  if (!isLabBuilt(LAB_ID)) return [];
+  return L08_TEXT.map((s) => ({ params: { scenario: s.slug } }));
+}
+
+const { scenario } = Astro.params as { scenario: string };
+---
+
+<ScenarioPage labId={LAB_ID} texts={L08_TEXT} scenarios={L08} slug={scenario}>
+  <L08Simulator client:load slug={scenario} />
+</ScenarioPage>

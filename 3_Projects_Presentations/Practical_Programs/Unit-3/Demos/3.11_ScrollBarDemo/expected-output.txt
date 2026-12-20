@@ -1,0 +1,6 @@
+At start: R 0  G 0  B 0  (user scrolls: 0)
+Set by code: R 100  G 0  B 0  (user scrolls: 0)
+Right arrow key: R 101  G 0  B 0  (user scrolls: 2)
+End key reaches: 255
+Value 300 refused: ArgumentOutOfRangeException
+Panel red part: 255

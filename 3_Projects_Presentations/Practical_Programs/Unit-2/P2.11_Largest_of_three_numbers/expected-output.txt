@@ -1,0 +1,5 @@
+a = 12
+b = 45
+c = 30
+Largest (nested if):   45
+Largest (step by step): 45

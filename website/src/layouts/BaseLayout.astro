@@ -1,0 +1,92 @@
+---
+import BaseHead from '../components/layout/BaseHead.astro';
+import Breadcrumbs, { type Crumb } from '../components/layout/Breadcrumbs.astro';
+import Footer from '../components/layout/Footer.astro';
+import Header from '../components/layout/Header.astro';
+import { REVIEW_MODE } from '../config/build-mode.mjs';
+
+export interface Props {
+  title: string;
+  description: string;
+  /** Exclude from search engines, sitemap and site search. */
+  noindex?: boolean;
+  /** Include this page's main content in the Pagefind index. */
+  searchable?: boolean;
+  breadcrumbs?: Crumb[];
+  jsonLd?: Record<string, unknown>[];
+  ogType?: 'website' | 'article';
+}
+const { title, description, noindex: noindexProp = false, searchable: searchableProp, breadcrumbs, jsonLd = [], ogType } = Astro.props;
+// The local review build is never indexable or searchable.
+const noindex = noindexProp || REVIEW_MODE;
+const searchable = (searchableProp ?? !noindex) && !noindex;
+const site = Astro.site!;
+const crumbLd =
+  breadcrumbs && breadcrumbs.length
+    ? [
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [{ label: 'Home', href: '' }, ...breadcrumbs].map((c, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: c.label,
+            ...(c.href !== undefined ? { item: new URL(import.meta.env.BASE_URL + c.href, site).href } : {}),
+          })),
+        },
+      ]
+    : [];
+---
+
+<!doctype html>
+<html lang="en-IN" data-build-mode={REVIEW_MODE ? 'review' : 'production'}>
+  <head>
+    <BaseHead title={title} description={description} noindex={noindex} jsonLd={[...jsonLd, ...crumbLd]} ogType={ogType} />
+    <slot name="head" />
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <a href="#main" class="skip-link">
+      Skip to main content
+    </a>
+    <Header />
+    {REVIEW_MODE && (
+      <div role="note" class="border-b border-secondary/40 bg-secondary-soft" data-review-build>
+        <p class="container-wide py-2 text-sm text-ink">
+          <strong>Local review build.</strong> Draft and in-review lessons are shown for faculty review only. This build is not for
+          publication and is excluded from search engines.
+        </p>
+      </div>
+    )}
+    <slot name="banner" />
+    <main id="main" tabindex="-1" class="flex-1 focus:outline-none" data-pagefind-body={searchable ? '' : undefined}>
+      {breadcrumbs && (
+        <div class="container-wide pt-6" data-pagefind-ignore>
+          <Breadcrumbs items={breadcrumbs} />
+        </div>
+      )}
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      // A table wider than its column scrolls inside its own box, and can then be scrolled from the keyboard.
+      const boxes = [...document.querySelectorAll<HTMLTableElement>('.prose-lab table')].map((table) => {
+        const box = document.createElement('div');
+        box.className = 'table-scroll';
+        table.before(box);
+        box.append(table);
+        return box;
+      });
+      const mark = () => {
+        for (const box of boxes) {
+          if (box.scrollWidth > box.clientWidth + 1) box.tabIndex = 0;
+          else box.removeAttribute('tabindex');
+        }
+      };
+      // Watch the sizes: the widths settle only after the fonts load, and change with the window.
+      const watcher = new ResizeObserver(mark);
+      for (const box of boxes) {
+        watcher.observe(box);
+        watcher.observe(box.firstElementChild!);
+      }
+    </script>
+  </body>
+</html>

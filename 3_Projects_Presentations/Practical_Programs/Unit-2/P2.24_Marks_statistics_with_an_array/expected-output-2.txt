@@ -1,0 +1,12 @@
+Marks of student 1: 60
+Marks of student 2: 60
+Marks of student 3: 120
+Enter a whole number from 0 to 100.
+Marks of student 3: 60
+Marks of student 4: 60
+Marks of student 5: 60
+Total:         300
+Average:       60.00
+Highest:       60
+Lowest:        60
+Above average: 0

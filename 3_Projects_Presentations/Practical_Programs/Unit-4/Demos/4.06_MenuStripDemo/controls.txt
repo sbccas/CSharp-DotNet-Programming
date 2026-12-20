@@ -1,0 +1,7 @@
+(form)	Form	MenuStrip demo	
+txtNote	TextBox		(form)
+menu	MenuStrip		(form)
+mnuNew	ToolStripMenuItem	New	menu
+mnuExit	ToolStripMenuItem	Exit	menu
+mnuClear	ToolStripMenuItem	Clear	menu
+mnuWrap	ToolStripMenuItem	Word wrap	menu

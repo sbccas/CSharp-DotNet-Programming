@@ -1,0 +1,39 @@
+id: p3-25
+number: P3.25
+title: "Keypad with a shared event handler"
+unit: 3
+topics:
+  - c403-u3-t04
+  - c403-u3-t02
+difficulty: beginner
+projectType: winforms
+problem: "Build a number keypad whose ten buttons share one Click handler, with Delete and Clear."
+objectives:
+  - "Create controls in a loop."
+  - "Identify the clicked button from sender."
+requirements:
+  - "At most 10 digits are accepted."
+  - "Delete removes the last digit."
+  - "The box is read only."
+approach:
+  - "Lay out the form: a read only box, a grid of digit buttons and Delete and Clear buttons."
+  - "Digit buttons, Click: Append the caption of the sender."
+  - "btnDelete, btnClear, Click: Remove one digit or all of them."
+explanation: "MaxLength limits typing by the user but not assignment from code, so the handler checks the length itself. One handler and a loop replace ten copies of the same code."
+commonMistakes:
+  - "Relying on MaxLength for text set by code."
+  - "Using the loop variable inside a lambda without understanding which value it captures."
+variations:
+  - "Add a decimal point that can be used once."
+  - "Turn the keypad into a calculator."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/KeypadWithASharedEventHandler.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

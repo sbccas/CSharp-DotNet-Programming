@@ -1,0 +1,5 @@
+At start: Choose a course (index -1)
+Course 0: Now choose a semester, semesters: 6
+Semester: B.Sc. (I.T.), Semester 4
+Course 1: Now choose a semester, semesters: 4
+Typing an unknown value is ignored: M.Sc. (I.T.)

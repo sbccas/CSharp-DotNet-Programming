@@ -1,0 +1,5 @@
+All: 6 of 6 shown.
+Name has sha: 2 of 6 shown.
+and marks 70+: 1 of 6 shown.
+Marks 70+: 2 of 6 shown.
+Special characters: 0 of 6 shown.

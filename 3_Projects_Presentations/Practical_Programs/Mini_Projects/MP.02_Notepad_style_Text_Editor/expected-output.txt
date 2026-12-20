@@ -1,0 +1,11 @@
+Start: Untitled - Editor | Ready | 0 characters, 1 line
+Typed: Untitled * - Editor | Ready | 18 characters, 2 lines
+Saved: story.txt - Editor | Saved | 18 characters, 2 lines
+Asked: Save the changes?
+After Cancel: story.txt * - Editor | Saved | 7 characters, 1 line
+After Yes: Untitled - Editor | New document | 0 characters, 1 line
+File now holds: changed
+Opened: story.txt - Editor | Opened | 7 characters, 1 line
+Failed save: story.txt * - Editor | The file could not be saved. | 0 characters, 1 line
+Big file: The file is larger than 1 MB.
+After discarding: Untitled - Editor | New document | 0 characters, 1 line

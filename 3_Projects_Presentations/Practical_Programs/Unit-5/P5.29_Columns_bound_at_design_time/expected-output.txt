@@ -1,0 +1,8 @@
+Headers: Roll no, Student name, City
+101 | Asha Patel | Surat
+102 | Ravi Shah | Navsari
+103 | Neha Desai | Surat
+104 | Imran Khan | Bardoli
+105 | Meena Joshi |
+106 | Kiran Modi | Surat
+6 students in 3 designed columns.

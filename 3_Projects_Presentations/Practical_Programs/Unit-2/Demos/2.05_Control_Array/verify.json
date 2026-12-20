@@ -1,0 +1,5 @@
+{
+  "windowsForms": true,
+  "buildOnly": "App/ControlArrayDemo.csproj",
+  "project": "Harness/Harness.csproj"
+}

@@ -1,0 +1,37 @@
+id: p4-23
+number: P4.23
+title: "Several text files in tabs"
+unit: 4
+topics:
+  - c403-u4-t01
+  - c403-u4-t12
+difficulty: advanced
+projectType: winforms
+problem: "Open more than one text file at once and show each in its own tab."
+objectives:
+  - "Use Multiselect in OpenFileDialog."
+  - "Create one TabPage for each file."
+requirements:
+  - "The same file is not opened twice."
+  - "A file that cannot be read is reported and skipped."
+approach:
+  - "Lay out the form: an Open files button above a TabControl."
+  - "btnOpen, Click: Let the user choose several files and open each."
+explanation: "The full path is used as the page name, so ContainsKey can tell whether a file is already open. Each file is read inside its own try, so one bad file does not stop the others."
+commonMistakes:
+  - "Using the file name alone as the key, although two folders can hold the same name."
+  - "Reading FileName when several files were chosen."
+variations:
+  - "Close a tab with a context menu."
+  - "Show the number of lines of the current tab."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/SeveralTextFilesInTabs.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

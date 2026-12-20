@@ -1,0 +1,45 @@
+id: p2-02
+number: P2.02
+title: Implicit and explicit conversion
+unit: 2
+topics:
+  - c403-u2-t01
+difficulty: beginner
+projectType: console
+problem: >-
+  Read a price with a fractional part and show the result of an implicit conversion, a cast to int, Convert.ToInt32 and
+  Math.Round.
+objectives:
+  - Distinguish implicit and explicit conversion.
+  - Explain that a cast to int cuts off the fraction.
+  - Know that Convert.ToInt32 rounds a half to the nearest even number.
+approach:
+  - Read the price as text and convert it with double.TryParse.
+  - Stop with a message if the text is not a number or is outside the int range.
+  - Convert the value in four ways and print each result.
+explanation: >-
+  An int always fits in a double, so wholeRupees is converted back to double without a cast. The other direction can
+  lose information, so C# requires the cast (int). The cast removes the fraction. Convert.ToInt32 rounds, and when the
+  fraction is exactly .5 it chooses the even neighbour, so 2.5 becomes 2 while 3.5 becomes 4. Math.Round with
+  MidpointRounding.AwayFromZero gives the rounding usually taught in school.
+commonMistakes:
+  - Expecting (int)99.9 to give 100. A cast never rounds.
+  - Writing int x = price; without a cast. This does not compile.
+variations:
+  - Convert the price to paise (price * 100) and print it as a whole number.
+  - Try a negative price and explain the difference between the cast and Math.Floor.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      2.5
+    expectedOutputFile: expected-output.txt
+  - input: |
+      3.5
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      abc
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

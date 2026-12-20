@@ -1,0 +1,5 @@
+(form)	Form	Greeting	
+lblPrompt	Label	Your name	(form)
+txtName	TextBox		(form)
+btnGreet	Button	Greet	(form)
+lblResult	Label		(form)

@@ -1,0 +1,35 @@
+id: p2-29
+number: P2.29
+title: Matrix addition and transpose
+unit: 2
+topics:
+  - c403-u2-t04
+  - c403-u2-t07
+difficulty: intermediate
+projectType: console
+problem: Add two matrices with 2 rows and 3 columns, and display the transpose of the result.
+objectives:
+  - Declare and initialise a rectangular array.
+  - Use GetLength(0) for rows and GetLength(1) for columns.
+  - Exchange rows and columns in a new matrix.
+approach:
+  - Write Print for a matrix of any size.
+  - 'Add: sum[r, c] = a[r, c] + b[r, c].'
+  - 'Transpose: create a matrix with exchanged sizes and set t[c, r] = m[r, c].'
+explanation: >-
+  A rectangular array int[,] has the same number of columns in every row. GetLength(0) returns the number of rows and
+  GetLength(1) the number of columns, while Length would return the number of all elements. The transpose of a 2 x 3
+  matrix is a 3 x 2 matrix, so it needs a new array.
+commonMistakes:
+  - Using Length as the number of rows.
+  - Creating the transposed matrix with the same size, which causes an IndexOutOfRangeException.
+variations:
+  - Check whether a square matrix is symmetric.
+  - Print the sum of every row and every column.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

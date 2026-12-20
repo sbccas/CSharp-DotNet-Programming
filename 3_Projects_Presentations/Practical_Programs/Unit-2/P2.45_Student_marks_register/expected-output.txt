@@ -1,0 +1,34 @@
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 1
+Roll number: 12
+Marks 1: 70
+Marks 2: 65
+Marks 3: 80
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 1
+Roll number: 7
+Marks 1: 35
+Marks 2: 20
+Marks 3: 110
+Enter a whole number from 0 to 100.
+Marks 3: 42
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 1
+Roll number: 12
+This roll number is already registered.
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 2
+Roll number: 12
+Marks 70, 65, 80; average 71.67
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 2
+Roll number: 99
+Not registered.
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 3
+Students:      2
+Class average: 52.00
+Best average:  71.67
+Passed:        1
+1 Add student  2 Show student  3 Class report  4 Exit
+Choice: 4

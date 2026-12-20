@@ -1,0 +1,4 @@
+Selected at start: -1
+Chosen: 2 of 3: Python
+Duplicate: Type a new elective.
+Added: 4 of 4: Data mining

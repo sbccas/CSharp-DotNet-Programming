@@ -1,0 +1,38 @@
+id: p4-20
+number: P4.20
+title: "Add and close tabs"
+unit: 4
+topics:
+  - c403-u4-t12
+  - c403-u4-t06
+difficulty: advanced
+projectType: winforms
+problem: "Create numbered note tabs at run time and close the current one from a menu, keeping at least one."
+objectives:
+  - "Add and remove TabPage objects."
+  - "Dispose removed pages."
+requirements:
+  - "New notes are numbered in order."
+  - "The last tab cannot be closed."
+approach:
+  - "Lay out the form: a menu with New tab and Close tab above a TabControl with a text box on each page."
+  - "mnuNew, Click: Add a page with a text box and select it."
+  - "mnuClose, Click: Remove and dispose the selected page."
+explanation: "The counter only increases, so a new tab never repeats the name of an open one. Each removed page is disposed together with its text box."
+commonMistakes:
+  - "Numbering tabs by TabPages.Count and creating two tabs with the same name."
+  - "Losing text by closing without asking."
+variations:
+  - "Ask before closing a tab that has text."
+  - "Save each tab to a file."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/AddAndCloseTabs.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,6 @@
+Detail: Practical file for Database
+List width: 130
+List width after widening: 130
+Detail side grew by: 160
+Title after moving the splitter: List width: 200
+Distance after asking for 20: 80

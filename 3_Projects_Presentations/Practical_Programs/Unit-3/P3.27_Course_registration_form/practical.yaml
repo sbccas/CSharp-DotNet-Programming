@@ -1,0 +1,41 @@
+id: p3-27
+number: P3.27
+title: "Course registration form"
+unit: 3
+topics:
+  - c403-u3-t02
+  - c403-u3-t06
+  - c403-u3-t07
+  - c403-u3-t09
+difficulty: advanced
+projectType: winforms
+problem: "Collect a name, course, shift and hobbies with several control types and show a confirmation summary."
+objectives:
+  - "Combine text boxes, ComboBox, radio buttons and check boxes."
+  - "Reset a form completely."
+requirements:
+  - "Name and course are required."
+  - "At least the shift has a default."
+  - "Reset restores the starting state."
+approach:
+  - "Lay out the form: a name box, a course drop-down, two shift radio buttons, two hobby check boxes, Register and Reset buttons and a summary label."
+  - "btnRegister, Click: Validate and build the summary."
+  - "btnReset, Click: Restore the starting values."
+explanation: "Each control type has its own way to report a value: Text, SelectedItem and Checked. Reset sets every one of them back, including the selected index of the drop-down."
+commonMistakes:
+  - "Clearing the text boxes and forgetting the other controls."
+  - "Reading SelectedItem.ToString when nothing is selected."
+variations:
+  - "Keep registrations in a ListView."
+  - "Ask for confirmation before Reset."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/CourseRegistrationForm.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

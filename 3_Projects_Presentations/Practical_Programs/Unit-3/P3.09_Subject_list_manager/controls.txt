@@ -1,0 +1,7 @@
+(form)	Form	Subjects	
+txtSubject	TextBox		(form)
+btnAdd	Button	Add	(form)
+lstSubjects	ListBox		(form)
+btnRemove	Button	Remove	(form)
+btnClear	Button	Clear	(form)
+lblCount	Label	Subjects: 0	(form)

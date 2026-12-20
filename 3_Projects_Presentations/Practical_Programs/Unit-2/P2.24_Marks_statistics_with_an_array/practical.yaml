@@ -1,0 +1,52 @@
+id: p2-24
+number: P2.24
+title: Marks statistics with an array
+unit: 2
+topics:
+  - c403-u2-t04
+  - c403-u2-t08
+difficulty: beginner
+projectType: console
+problem: >-
+  Read the marks of five students into an array and display the total, the average, the highest and the lowest marks,
+  and the number of students above the average.
+objectives:
+  - Store input in an array with a for loop.
+  - Find the maximum and minimum of an array.
+  - Explain why a second loop is needed to compare with the average.
+approach:
+  - Read five marks; repeat the question for an invalid value.
+  - In one loop add the marks and update highest and lowest.
+  - Calculate the average.
+  - In a second loop count the marks above the average.
+explanation: >-
+  highest and lowest start with the first element, not with 0, so the program is also correct for other kinds of data.
+  The average is known only after all marks have been added, so the comparison with it needs a second pass. Without an
+  array the marks would no longer be available at that point.
+commonMistakes:
+  - Starting lowest with 0. The result is then always 0.
+  - Using i <= marks.Length as the loop condition.
+variations:
+  - Read the number of students first and create the array with this size.
+  - Print the roll number of the student with the highest marks.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      72
+      55
+      91
+      40
+      67
+    expectedOutputFile: expected-output.txt
+  - input: |
+      60
+      60
+      120
+      60
+      60
+      60
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

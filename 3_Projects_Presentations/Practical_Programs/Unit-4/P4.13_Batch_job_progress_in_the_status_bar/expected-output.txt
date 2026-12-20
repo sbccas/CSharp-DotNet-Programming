@@ -1,0 +1,3 @@
+Button while working: False
+Status: 4 of 4: list.txt
+Progress: 4

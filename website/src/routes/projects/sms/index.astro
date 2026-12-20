@@ -1,0 +1,66 @@
+---
+import { collectionApproved } from '../../../lib/approval';
+import { Code } from 'astro:components';
+import ActivityProgress from '../../../components/progress/ActivityProgress';
+import { REVIEW_MODE } from '../../../config/build-mode.mjs';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { withBase } from '../../../lib/base';
+import { CAPSTONE_PATH, capstoneDocs, capstoneSources } from '../../../lib/capstone';
+
+const docs = await capstoneDocs();
+const sources = capstoneSources();
+---
+
+<BaseLayout
+  title="Capstone: Student Management System"
+  description="A Windows Forms and SQL Server learning project for Course 403 C#.NET: students, courses, enrolments, marks, transactions and reports, with full source and documentation."
+  noindex={REVIEW_MODE}
+  breadcrumbs={[{ label: 'Practicals', href: 'practicals/' }, { label: 'Student Management System' }]}
+>
+  <article class="container-wide pt-6 pb-6" data-capstone>
+    <div class="max-w-[72ch]">
+      <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Student Management System</h1>
+      {REVIEW_MODE && !collectionApproved('projects') && (
+        <p class="mt-4 rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-draft-notice>
+          <strong>Draft learning project for faculty review.</strong> It is not production software and must not hold real student records.
+          Its grade bands, marks scheme and course codes are examples.
+        </p>
+      )}
+      <p class="mt-4 text-lg text-muted">
+        One program that brings the five units together: a Windows Forms application that keeps fictional students, courses, enrolments and
+        marks in SQL Server, with search, validation, stored procedures, transactions and CSV export.
+      </p>
+    </div>
+    <div class="prose-lab mt-8">
+      <h2 id="guides">Guides</h2>
+      <ul>
+        {docs.map((d) => (
+          <li>
+            <a href={withBase(`${CAPSTONE_PATH}${d.slug}/`)}>{d.title}</a>
+          </li>
+        ))}
+      </ul>
+      <h2 id="source">Source code and database scripts</h2>
+      {sources.map((f) => (
+        <details>
+          <summary>{f.name}</summary>
+          <Code
+            code={f.code}
+            lang={f.lang}
+            themes={{ light: 'github-light-default', dark: 'github-dark-default' }}
+            defaultColor={false}
+            tabindex="0"
+            aria-label={`Source of ${f.name}`}
+          />
+        </details>
+      ))}
+      <p class="text-sm" data-code-verification="verified-compat">
+        <strong>Code check:</strong> compiled and run with the .NET 8 SDK against SQL Server LocalDB 2019 as a compatibility check. Not yet
+        verified with .NET 10, the course reference version.
+      </p>
+    </div>
+    <div data-pagefind-ignore>
+      <ActivityProgress client:load id="cap-01" label="Capstone: Student Management System" kind="practical" />
+    </div>
+  </article>
+</BaseLayout>

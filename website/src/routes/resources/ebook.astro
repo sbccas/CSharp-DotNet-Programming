@@ -1,0 +1,333 @@
+---
+/**
+ * The student course book, assembled from the canonical content on one printable page.
+ * scripts/build-ebook.mjs turns it into a PDF. Injected only where the eBook entry is visible.
+ */
+import { everythingApproved } from '../../lib/approval';
+import { getCollection, render } from 'astro:content';
+import { REVIEW_MODE } from '../../config/build-mode.mjs';
+import { SITE } from '../../data/site';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getLessons } from '../../lib/lessons';
+import { getOopModules } from '../../lib/oop';
+import { getPracticals } from '../../lib/practicals';
+import { getGlossary, getResources } from '../../lib/resources';
+import { units } from '../../lib/syllabus';
+
+const front = (await getCollection('ebook'))[0]!;
+const Front = (await render(front)).Content;
+const lessons = await Promise.all(
+  (await getLessons()).map(async (l) => ({
+    id: l.data.id,
+    code: l.data.code,
+    title: l.data.title,
+    unit: l.data.unit,
+    body: l.body ?? '',
+    Content: (await render(l)).Content,
+  })),
+);
+const oop = await Promise.all(
+  (await getOopModules()).map(async (m) => ({ id: m.data.id, code: m.data.code, title: m.data.title, Content: (await render(m)).Content })),
+);
+const sheets = await Promise.all(
+  (await getResources())
+    .filter((r) => r.group === 'cheat-sheets')
+    .map(async (r) => ({ title: r.title, Content: (await render(r.entry)).Content })),
+);
+const practicals = await getPracticals();
+const glossary = await getGlossary();
+// Bibliography: every external link cited under a lesson's References heading, listed once.
+const sources = new Map<string, string>();
+for (const l of lessons) {
+  const refs = l.body.split(/^## References\s*$/m)[1] ?? '';
+  for (const m of refs.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)) sources.set(m[2]!, m[1]!);
+}
+const bibliography = [...sources].sort((a, b) => a[1].localeCompare(b[1], 'en'));
+---
+
+<BaseLayout
+  title={front.data.title}
+  description="The printable student course book for Course 403 C#.NET, assembled from the lessons, glossary and references."
+  noindex={REVIEW_MODE}
+  searchable={false}
+  breadcrumbs={[{ label: 'Study', href: 'resources/' }, { label: 'eBook' }]}
+>
+  <div class="ebook container-wide pt-6 pb-10" data-resource="ebook">
+    <section class="ebook-cover" data-ebook-cover>
+      <p class="text-sm font-semibold tracking-wide text-muted uppercase">{SITE.university}</p>
+      <p class="text-sm text-muted">
+        {SITE.program} · {SITE.semester}
+      </p>
+      <h1 class="ebook-title mt-6 font-bold text-ink">{front.data.title}</h1>
+      <p class="mt-3 text-xl text-ink">
+        Course {SITE.courseCode}: {SITE.courseName}
+      </p>
+      <p class="mt-8 text-base text-ink">{SITE.institution}</p>
+      <p class="text-sm text-muted">{SITE.institutionContext}</p>
+      <p class="mt-4 text-base text-ink">Academic Development &amp; Coordination: {SITE.coordinator}</p>
+      <p class="mt-1 text-sm text-muted">{everythingApproved ? front.data.edition : `Draft for faculty review, ${front.data.edition}`}</p>
+      <p class="mt-1 text-sm text-muted">{SITE.copyright}</p>
+      {REVIEW_MODE && !everythingApproved && (
+        <p
+          class="mx-auto mt-8 max-w-[52ch] rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink"
+          role="note"
+          data-draft-notice
+        >
+          <strong>Draft for faculty review. Not approved course material.</strong> The text was prepared with AI assistance.
+        </p>
+      )}
+    </section>
+
+    <section class="ebook-part prose-lab" data-ebook-about>
+      <h2 class="text-2xl font-semibold text-ink">About this book</h2>
+      <Front />
+    </section>
+
+    <section class="ebook-part" data-ebook-toc>
+      <h2 class="text-2xl font-semibold text-ink">Contents</h2>
+      <ol class="mt-3 space-y-1 text-sm">
+        <li>
+          <a href="#syllabus">
+            <span>Syllabus overview</span>
+            <span class="toc-page" data-page-for="syllabus" />
+          </a>
+        </li>
+        {units.map((u) => (
+          <li class="toc-unit">
+            <a href={`#unit-${u.number}`} class="font-semibold">
+              <span>
+                Unit {u.number}: {u.officialTitle}
+              </span>
+              <span class="toc-page" data-page-for={`unit-${u.number}`} />
+            </a>
+            <ul class="ml-4">
+              {lessons
+                .filter((l) => l.unit === u.number)
+                .map((l) => (
+                  <li>
+                    <a href={`#${l.id}`}>
+                      <span>
+                        {l.code} {l.title}
+                      </span>
+                      <span class="toc-page" data-page-for={l.id} />
+                    </a>
+                  </li>
+                ))}
+            </ul>
+          </li>
+        ))}
+        {[
+          ['oop', 'Supplementary: object-oriented programming'],
+          ['practicals', 'Practical references'],
+          ['revision', 'Revision summaries'],
+          ['glossary', 'Glossary'],
+          ['bibliography', 'Bibliography'],
+        ].map(([id, label]) => (
+          <li class="toc-unit">
+            <a href={`#${id}`} class="font-semibold">
+              <span>{label}</span>
+              <span class="toc-page" data-page-for={id} />
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="ebook-part" id="syllabus">
+      <h2 class="text-2xl font-semibold text-ink">Syllabus overview</h2>
+      {units.map((u) => (
+        <>
+          <h3 class="mt-3 font-semibold text-ink">
+            Unit {u.number}: {u.officialTitle}
+          </h3>
+          <p class="text-sm text-ink">{u.topics.map((t) => `${t.code} ${t.officialTitle}`).join('; ')}</p>
+        </>
+      ))}
+    </section>
+
+    {units.map((u) => (
+      <section>
+        <div id={`unit-${u.number}`} class="ebook-part ebook-divider" data-ebook-unit>
+          <p class="text-sm font-semibold tracking-wide text-muted uppercase">Unit {u.number}</p>
+          <h2 class="mt-2 text-3xl font-bold text-ink">{u.officialTitle}</h2>
+          <ul class="mt-6 space-y-1 text-sm text-ink">
+            {u.topics.map((t) => (
+              <li>
+                {t.code} {t.officialTitle}
+              </li>
+            ))}
+          </ul>
+        </div>
+        {lessons
+          .filter((l) => l.unit === u.number)
+          .map((l) => (
+            <article id={l.id} class="ebook-part prose-lab" data-ebook-lesson>
+              <l.Content />
+            </article>
+          ))}
+      </section>
+    ))}
+
+    <section id="oop" class="ebook-part">
+      <h2 class="text-3xl font-bold text-ink">Supplementary: object-oriented programming</h2>
+      <p class="text-sm text-muted">These notes support the course and are not a separate official syllabus topic.</p>
+      {oop.map((m) => (
+        <article id={m.id} class="prose-lab mt-6" data-ebook-oop>
+          <m.Content />
+        </article>
+      ))}
+    </section>
+
+    <section id="practicals" class="ebook-part">
+      <h2 class="text-3xl font-bold text-ink">Practical references</h2>
+      <p class="text-sm text-muted">Full programs and their outputs are on the course website and in the Practicals folder.</p>
+      <ul class="mt-3 space-y-1 text-sm">
+        {practicals.map((p) => (
+          <li data-ebook-practical>
+            <strong>{p.data.id.toUpperCase()}</strong> {p.data.title}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="revision" class="ebook-part">
+      <h2 class="text-3xl font-bold text-ink">Revision summaries</h2>
+      {sheets.map((s) => (
+        <article class="prose-lab mt-6">
+          <s.Content />
+        </article>
+      ))}
+    </section>
+
+    <section id="glossary" class="ebook-part">
+      <h2 class="text-3xl font-bold text-ink">Glossary</h2>
+      <dl class="mt-3 space-y-2 text-sm">
+        {glossary.map((t) => (
+          <div>
+            <dt class="font-semibold text-ink">{t.term}</dt>
+            <dd class="text-ink">{t.definition}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section id="bibliography" class="ebook-part">
+      <h2 class="text-3xl font-bold text-ink">Bibliography</h2>
+      <p class="text-sm text-muted">Sources cited by the lessons. No textbook is claimed as prescribed until it is verified.</p>
+      <ul class="mt-3 space-y-1 text-sm">
+        {bibliography.map(([url, title]) => (
+          <li data-ebook-source>
+            <a href={url}>{title}</a> <span class="break-all text-muted">{url}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  // Lessons repeat headings such as "Introduction". Give each one a unique address inside the book.
+  for (const article of document.querySelectorAll<HTMLElement>('[data-ebook-lesson], [data-ebook-oop]')) {
+    for (const heading of article.querySelectorAll<HTMLElement>('h2[id], h3[id], h4[id]')) {
+      const old = heading.id;
+      heading.id = `${article.id}-${old}`;
+      for (const link of article.querySelectorAll(`a[href="#${CSS.escape(old)}"]`)) link.setAttribute('href', `#${heading.id}`);
+    }
+  }
+</script>
+
+<style is:global>
+  /* The book is one long page: everything fits the column instead of scrolling inside it. */
+  .ebook .lesson-diagram svg {
+    min-width: 0;
+  }
+  .ebook pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  /* Table cells wrap between words. 'anywhere' let a narrow column shrink until words such as "performance" broke. */
+  .ebook th,
+  .ebook td {
+    overflow-wrap: break-word;
+  }
+  .ebook li,
+  .ebook p {
+    overflow-wrap: anywhere;
+  }
+  .ebook th code,
+  .ebook td code {
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  /* Running header and footer are CSS page margin boxes, so they use the book's own font and not Arial. */
+  @page {
+    @top-center {
+      content: 'Course 403 C#.NET';
+      font: 8px 'Inter Variable';
+      color: #444;
+    }
+    @bottom-center {
+      content: 'Page ' counter(page) ' of ' counter(pages);
+      font: 8px 'Inter Variable';
+      color: #444;
+    }
+  }
+  .ebook-cover,
+  .ebook-divider {
+    text-align: center;
+  }
+  .ebook-title {
+    font-size: 2.5rem;
+    line-height: 1.15;
+  }
+  .ebook [data-ebook-toc] a {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.3rem;
+  }
+  .ebook .toc-page {
+    min-width: 3ch;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  @media print {
+    body > header,
+    body > footer,
+    body > a,
+    nav[aria-label='Breadcrumb'],
+    [data-review-build] {
+      display: none;
+    }
+    /* White paper: the screen theme's tinted background would cost ink on every page. */
+    html,
+    body {
+      background: #fff !important;
+    }
+    .ebook .ebook-part {
+      break-before: page;
+    }
+    .ebook-cover {
+      padding-top: 45mm;
+    }
+    .ebook-divider {
+      padding-top: 55mm;
+    }
+    .ebook [data-ebook-toc] a {
+      padding-block: 0.1rem;
+    }
+    .ebook .toc-unit {
+      margin-top: 0.5rem;
+    }
+    .ebook h1,
+    .ebook h2,
+    .ebook h3 {
+      break-after: avoid;
+    }
+    .ebook table,
+    .ebook img,
+    .ebook svg {
+      break-inside: avoid;
+    }
+  }
+</style>

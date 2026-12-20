@@ -1,0 +1,6 @@
+(form)	Form	Connection object demo	
+btnOpen	Button	Open	(form)
+btnClose	Button	Close	(form)
+btnWrong	Button	Wrong server	(form)
+lstEvents	ListBox		(form)
+lblState	Label	Closed	(form)

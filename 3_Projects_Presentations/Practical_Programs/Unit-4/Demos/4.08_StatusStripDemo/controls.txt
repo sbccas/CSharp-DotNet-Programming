@@ -1,0 +1,6 @@
+(form)	Form	StatusStrip demo	
+txtNote	TextBox		(form)
+status	StatusStrip		(form)
+lblMessage	ToolStripStatusLabel	Ready	status
+prgLength	ToolStripProgressBar		status
+lblCount	ToolStripStatusLabel	0 characters, 1 line	status

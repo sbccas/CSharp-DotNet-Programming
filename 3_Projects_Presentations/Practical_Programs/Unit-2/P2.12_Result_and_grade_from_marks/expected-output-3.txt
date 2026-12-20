@@ -1,0 +1,2 @@
+Marks out of 100: 105
+Marks must be a whole number from 0 to 100.

@@ -1,0 +1,37 @@
+id: p5-08
+number: P5.08
+unit: 5
+projectType: winforms
+title: "Delete with confirmation"
+topics: [c403-u5-t04]
+difficulty: intermediate
+problem: "Delete a student only after the program has shown the name and the user has confirmed."
+objectives:
+  - "Look a record up before deleting it."
+  - "Confirm a destructive action with a message box."
+requirements:
+  - "The default answer of the confirmation is No."
+  - "A roll number that does not exist is reported without asking."
+approach:
+  - "Lay out a roll number box, a Delete button and a status label."
+  - "Find the name, ask, and delete only on Yes."
+explanation: "Showing the name protects against a mistyped number. Making No the default button means that pressing Enter by habit does not delete anything."
+commonMistakes:
+  - "Deleting without a WHERE clause."
+  - "Ignoring the answer of the message box."
+variations:
+  - "Keep deleted students in a second table."
+  - "Refuse to delete when related records exist."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DeleteRecord.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

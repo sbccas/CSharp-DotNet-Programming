@@ -1,0 +1,7 @@
+(form)	Form	TableLayoutPanel demo	
+table	TableLayoutPanel		(form)
+txtName	TextBox		table
+txtAddress	TextBox		table
+lblResult	Label		table
+btnSave	Button	Save	
+btnClear	Button	Clear	

@@ -1,0 +1,7 @@
+(form)	Form	Shapes	
+lstShapes	ListBox		(form)
+strip	ToolStrip		(form)
+tsbCircle	ToolStripButton	Circle	strip
+tsbSquare	ToolStripButton	Square	strip
+tsbTriangle	ToolStripButton	Triangle	strip
+tsbUndo	ToolStripButton	Undo	strip

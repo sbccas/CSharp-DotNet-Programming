@@ -1,0 +1,6 @@
+(form)	Form	Batch job	
+lstFiles	ListBox		(form)
+btnStart	Button	Start	(form)
+status	StatusStrip		(form)
+prgJob	ToolStripProgressBar		status
+lblState	ToolStripStatusLabel	Ready	status

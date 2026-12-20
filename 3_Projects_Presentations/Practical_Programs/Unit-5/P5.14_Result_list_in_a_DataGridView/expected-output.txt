@@ -1,0 +1,7 @@
+101 Asha Patel: Pass
+102 Ravi Shah: Pass
+103 Neha Desai: Pass
+104 Imran Khan: Absent
+105 Meena Joshi: Pass
+106 Kiran Modi: Fail
+4 of 6 passed (practice rule: 40 or more).

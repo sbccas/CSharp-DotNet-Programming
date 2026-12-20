@@ -1,0 +1,37 @@
+id: p2-39
+number: P2.39
+title: Print queue with Queue<T>
+unit: 2
+topics:
+  - c403-u2-t06
+difficulty: beginner
+projectType: console
+problem: >-
+  Simulate a printer in the computer lab. Print jobs wait in a queue and are printed in the order in which they arrived.
+  One more job arrives while the printer is working.
+objectives:
+  - Use Enqueue, Dequeue, Peek and Count of a Queue<T>.
+  - Recognise a first-in, first-out problem.
+  - Process a queue until it is empty.
+approach:
+  - Enqueue three jobs.
+  - Show the next job with Peek.
+  - While the queue is not empty, dequeue and print a job.
+  - After the first job, enqueue another one.
+explanation: >-
+  Enqueue adds at the end and Dequeue removes from the front, so nobody is overtaken. Peek only looks at the front
+  element and does not change Count. Testing Count > 0 before Dequeue avoids an InvalidOperationException. The while
+  loop also prints the job that arrived later because Count is tested again before each pass.
+commonMistakes:
+  - Using a for loop up to Count while Count changes inside the loop.
+  - Using Dequeue when you only want to look at the next job.
+variations:
+  - Give every job a number of pages and print the total.
+  - Serve urgent jobs from a second queue first.
+sourceFiles:
+  - Program.cs
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

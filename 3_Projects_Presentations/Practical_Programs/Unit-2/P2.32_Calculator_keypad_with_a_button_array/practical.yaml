@@ -1,0 +1,42 @@
+id: p2-32
+number: P2.32
+title: Calculator keypad with a button array
+unit: 2
+topics:
+  - c403-u2-t05
+  - c403-u2-t04
+difficulty: intermediate
+projectType: winforms
+problem: >-
+  Create a Windows Forms calculator for addition. The ten digit buttons are created in a loop, kept in an array and
+  share one Click event handler. Two more buttons add the number and clear the total.
+objectives:
+  - Create controls in a loop and place them in a grid.
+  - Connect several buttons to one event handler.
+  - Find out which button was clicked with sender and Tag.
+approach:
+  - Create ten buttons in a loop; store the digit in Tag.
+  - Calculate row and column of each button from its index.
+  - In the shared handler append the digit of the clicked button to the display.
+  - The + button adds the display to the total; C clears everything.
+explanation: >-
+  C# has no special "control array" feature as Visual Basic 6 had. An ordinary array of Button objects together with one
+  shared event handler does the same work. sender refers to the button that raised the event. Because the digit is
+  stored in Tag, the handler does not need ten if statements and does not depend on the button text.
+commonMistakes:
+  - Writing ten separate event handlers with the same code.
+  - Creating the buttons but forgetting Controls.Add, so that they never appear.
+variations:
+  - Add a subtraction button that shares a handler with the + button.
+  - Disable the digit buttons when the display has nine digits.
+sourceFiles:
+  - App/KeypadForm.cs
+  - App/Program.cs
+  - App/KeypadCalculator.csproj
+harness: Harness/Harness.csproj
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

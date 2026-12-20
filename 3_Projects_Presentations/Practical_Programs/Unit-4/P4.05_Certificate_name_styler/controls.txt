@@ -1,0 +1,5 @@
+(form)	Form	Certificate name	
+lblName	Label	Asha Patel	(form)
+btnFont	Button	Font...	(form)
+btnReset	Button	Reset	(form)
+lblFont	Label	Times New Roman, 18 pt	(form)

@@ -1,0 +1,4 @@
+Start: Times New Roman, 18 pt
+After Cancel: Times New Roman, 18 pt
+Chosen: Arial, 14 pt
+Reset: Times New Roman, 18 pt

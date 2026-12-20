@@ -1,0 +1,8 @@
+(form)	Form	TextBox demo	
+txtName	TextBox		(form)
+txtPass	TextBox		(form)
+txtAge	TextBox		(form)
+txtAddress	TextBox		(form)
+lblCount	Label	0 characters in name	(form)
+btnCheck	Button	Check	(form)
+lblResult	Label		(form)

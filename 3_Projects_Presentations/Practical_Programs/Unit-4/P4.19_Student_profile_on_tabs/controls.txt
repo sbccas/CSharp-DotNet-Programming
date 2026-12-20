@@ -1,0 +1,5 @@
+(form)	Form	Profile	
+tabs	TabControl		(form)
+txtName	TextBox		
+numSemester	NumericUpDown	1	
+lblSummary	Label		

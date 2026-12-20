@@ -1,0 +1,37 @@
+id: p5-12
+number: P5.12
+unit: 5
+projectType: winforms
+title: "Department report from a DataSet"
+topics: [c403-u5-t09, c403-u5-t06]
+difficulty: intermediate
+problem: "Show each department with its students in a tree, using data held in a DataSet."
+objectives:
+  - "Fill two tables of one DataSet."
+  - "Follow a DataRelation with GetChildRows."
+requirements:
+  - "The database connection is closed before the tree is built."
+  - "Departments appear in the order of their ids."
+approach:
+  - "Lay out a Build button, a TreeView and a status label."
+  - "Fill, relate the tables and add one node for each department and student."
+explanation: "A relation lets the program find the students of a department without another query and without nested loops with conditions."
+commonMistakes:
+  - "Running one query for every department."
+  - "Creating the same relation again on a DataSet that already has it."
+variations:
+  - "Show the average marks of each department."
+  - "Add a third table for marks."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DataSetReport.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

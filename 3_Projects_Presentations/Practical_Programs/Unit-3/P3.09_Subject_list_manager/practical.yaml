@@ -1,0 +1,41 @@
+id: p3-09
+number: P3.09
+title: "Subject list manager"
+unit: 3
+topics:
+  - c403-u3-t05
+  - c403-u3-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Maintain a list of subjects: add, remove the selected ones and clear the whole list."
+objectives:
+  - "Manage ListBox items."
+  - "Use multiple selection and enable buttons only when they can work."
+requirements:
+  - "Several items can be selected."
+  - "Remove is disabled while nothing is selected."
+  - "The count is always shown."
+approach:
+  - "Lay out the form: a text box with Add, a list box, Remove and Clear buttons and a count label."
+  - "btnAdd, Click: Add the trimmed text if it is not empty."
+  - "lstSubjects, SelectedIndexChanged: Enable Remove when something is selected."
+  - "btnRemove, Click: Remove the selected items from the end to the start."
+  - "btnClear, Click: Remove all items."
+explanation: "Removing from the highest selected index keeps the lower indexes valid. Removing from the start would shift the later items and delete the wrong ones."
+commonMistakes:
+  - "Removing with a forward loop."
+  - "Leaving Remove enabled with nothing selected."
+variations:
+  - "Prevent duplicate subjects."
+  - "Add Move up and Move down."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/SubjectListManager.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

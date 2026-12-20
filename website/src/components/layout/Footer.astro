@@ -1,0 +1,60 @@
+---
+import { everythingApproved } from '../../lib/approval';
+import { RELATED_PROJECTS, SITE } from '../../data/site';
+import { withBase } from '../../lib/base';
+---
+
+<footer class="mt-20 border-t border-line bg-surface">
+  <div class="container-wide grid gap-10 py-12 md:grid-cols-3">
+    <div>
+      <p class="font-semibold text-ink">{SITE.name}</p>
+      <p class="mt-2 text-sm text-muted">{SITE.tagline}</p>
+      <p class="mt-4 text-sm text-muted">
+        Learning material for VNSGU B.Sc. (I.T.) Semester IV, Course 403: C#.NET. {SITE.authorship}
+        {everythingApproved ? '' : ' Draft material is awaiting faculty review.'}
+      </p>
+    </div>
+    <nav aria-label="Course">
+      <p class="text-sm font-semibold text-ink">Course</p>
+      <ul class="mt-3 grid gap-2 text-sm">
+        <li>
+          <a href={withBase('syllabus/')}>Syllabus overview</a>
+        </li>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <li>
+            <a href={withBase(`unit-${n}/`)}>Unit {n}</a>
+          </li>
+        ))}
+        <li>
+          <a href={withBase('labs/')}>Interactive labs</a>
+        </li>
+        <li>
+          <a href={withBase('practicals/')}>Practical programs</a>
+        </li>
+      </ul>
+    </nav>
+    <nav aria-label="Related Learning Projects">
+      <p class="text-sm font-semibold text-ink">Related Learning Projects</p>
+      <ul class="mt-3 grid gap-2 text-sm">
+        {RELATED_PROJECTS.map((p) => (
+          <li>
+            <a href={p.href} rel="noopener">
+              {p.title}
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href={withBase('about/')}>About this project</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <div class="border-t border-line">
+    <p class="container-wide py-5 text-xs text-muted">
+      {SITE.copyright}, {SITE.institutionContext}. Academic Development &amp; Coordination: {SITE.coordinator}. Original software is MIT
+      licensed and original academic content is CC BY-SA 4.0; the SBCCAS name and branding are not licensed. See the{' '}
+      <a href={withBase('about/')}>About page</a> and the <a href={withBase('licences/')}>third-party notices</a>. C#, .NET and Visual
+      Studio are trademarks of Microsoft Corporation. This site is not affiliated with Microsoft.
+    </p>
+  </div>
+</footer>

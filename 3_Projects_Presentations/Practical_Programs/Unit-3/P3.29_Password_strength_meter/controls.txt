@@ -1,0 +1,5 @@
+(form)	Form	Password strength	
+txtPass	TextBox		(form)
+chkShow	CheckBox	Show	(form)
+prgStrength	ProgressBar		(form)
+lblVerdict	Label	Type a password.	(form)

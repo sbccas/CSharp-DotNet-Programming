@@ -1,0 +1,37 @@
+id: p5-03
+number: P5.03
+unit: 5
+projectType: winforms
+title: "Retrieve a single record"
+topics: [c403-u5-t04, c403-u5-t05, c403-u5-t02]
+difficulty: beginner
+problem: "Show the name, city and semester of the student whose roll number the user types."
+objectives:
+  - "Send a typed value as a parameter."
+  - "Handle the case in which no row is found."
+requirements:
+  - "Only a positive whole number is accepted."
+  - "A missing city is shown as not given."
+approach:
+  - "Lay out a roll number box, a Show button and a result label."
+  - "Validate, run a parameterised SELECT and call Read once."
+explanation: "Read returns false when the query found nothing, so the program can say so. CommandBehavior.SingleRow tells the provider that at most one row is expected."
+commonMistakes:
+  - "Reading columns without calling Read."
+  - "Calling GetString on a NULL city."
+variations:
+  - "Show the marks as well."
+  - "Search by name and report how many students match."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/SingleRecord.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

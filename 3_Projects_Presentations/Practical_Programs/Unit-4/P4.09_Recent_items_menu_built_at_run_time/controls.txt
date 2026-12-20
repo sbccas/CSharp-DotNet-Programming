@@ -1,0 +1,5 @@
+(form)	Form	Recent topics	
+txtTopic	TextBox		(form)
+btnAdd	Button	Add	(form)
+menu	MenuStrip		(form)
+mnuRecent	ToolStripMenuItem	Recent	menu

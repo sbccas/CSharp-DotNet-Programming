@@ -1,0 +1,43 @@
+id: p2-25
+number: P2.25
+title: Linear search
+unit: 2
+topics:
+  - c403-u2-t04
+  - c403-u2-t07
+difficulty: beginner
+projectType: console
+problem: >-
+  Search for a roll number in an unsorted array. Display its position and the number of comparisons, or a message if it
+  is not found.
+objectives:
+  - Write a linear search as a method.
+  - Return -1 for "not found".
+  - Compare the best and the worst case.
+approach:
+  - Compare the target with each element from the first to the last.
+  - Return the index as soon as an element is equal.
+  - Return -1 after the loop.
+  - Report the number of comparisons through an out parameter.
+explanation: >-
+  Linear search works with any array because it makes no assumption about the order. In the best case the first element
+  matches, and in the worst case every element is compared. -1 is a safe signal for "not found" because it can never be
+  a valid index.
+commonMistakes:
+  - Printing "not found" inside the loop for every element that differs.
+  - Returning 0 for not found, although 0 is the index of the first element.
+variations:
+  - Find all positions of a value that occurs several times.
+  - Compare your result with Array.IndexOf.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      118
+    expectedOutputFile: expected-output.txt
+  - input: |
+      999
+    expectedOutputFile: expected-output-2.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

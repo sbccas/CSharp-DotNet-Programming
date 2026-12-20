@@ -1,0 +1,5 @@
+At start: Count: 0, Subtract enabled: False
+Clicking a disabled button: Count: 0
+After Add twice: Count: 2, Subtract enabled: True
+After Subtract: Count: 1
+After Reset: Count: 0, Subtract enabled: False

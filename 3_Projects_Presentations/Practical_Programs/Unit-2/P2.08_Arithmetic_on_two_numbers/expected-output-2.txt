@@ -1,0 +1,6 @@
+First number:  8
+Second number: 0
+Sum:        8
+Difference: 8
+Product:    0
+Division by zero is not possible.

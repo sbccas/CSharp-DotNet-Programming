@@ -1,0 +1,47 @@
+id: p2-13
+number: P2.13
+title: Electricity bill with slabs
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t03
+difficulty: intermediate
+projectType: console
+problem: >-
+  Calculate an electricity bill. The first 100 units cost Rs. 3.50 each, the next 200 units Rs. 5.00 each and all
+  further units Rs. 7.25 each. A fixed charge of Rs. 60 is added. (The rates are invented for this exercise.)
+objectives:
+  - Calculate an amount in slabs.
+  - Use decimal for money.
+  - Keep rates in named constants.
+approach:
+  - Read the units and reject negative values.
+  - 'Up to 100 units: units * rate 1.'
+  - 'Up to 300 units: 100 * rate 1 plus the rest * rate 2.'
+  - 'Above 300 units: both full slabs plus the rest * rate 3.'
+  - Add the fixed charge and print the bill.
+explanation: >-
+  In a slab system each rate applies only to the units inside its own slab. A customer with 350 units pays three
+  different rates. The suffix m makes a literal decimal; decimal is the right type for money because 3.50 and 7.25 are
+  stored exactly.
+commonMistakes:
+  - Multiplying all units by the highest rate reached.
+  - Using double for money and then comparing amounts with ==.
+variations:
+  - Add a discount of 2 percent for payment before the due date.
+  - Store limits and rates in arrays and calculate the bill with a loop.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      350
+    expectedOutputFile: expected-output.txt
+  - input: |
+      100
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      0
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

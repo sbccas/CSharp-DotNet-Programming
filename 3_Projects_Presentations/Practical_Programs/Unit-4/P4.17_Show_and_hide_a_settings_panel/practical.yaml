@@ -1,0 +1,38 @@
+id: p4-17
+number: P4.17
+title: "Show and hide a settings panel"
+unit: 4
+topics:
+  - c403-u4-t10
+  - c403-u4-t13
+difficulty: beginner
+projectType: winforms
+problem: "Open and close a settings panel beside the work area and make the window grow to fit it."
+objectives:
+  - "Use Panel visibility and docking."
+  - "Disable a set of controls through their container."
+requirements:
+  - "The panel is hidden at start."
+  - "A check box inside enables the reminder settings group."
+approach:
+  - "Lay out the form: a work label, a Settings button and a panel docked to the right."
+  - "btnSettings, Click: Show or hide the panel and change the window width."
+  - "chkReminder, CheckedChanged: Enable or disable the group."
+explanation: "Disabling a group box disables every control in it, so one property controls the whole set. A docked panel keeps its width and follows the height of the window."
+commonMistakes:
+  - "Enabling and disabling each inner control separately."
+  - "Hiding the panel but leaving the window wide."
+variations:
+  - "Put the panel on the left."
+  - "Use a SplitContainer with a collapsed panel."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ShowAndHideASettingsPanel.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

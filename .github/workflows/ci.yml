@@ -1,0 +1,75 @@
+# Build and test only. This workflow has NO deployment job and does not
+# publish GitHub Pages. Deployment needs a separate, owner-approved workflow
+# (see docs/DECISION_LOG.md, D-021).
+name: CI (build and test)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify website
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Repository publication guard (tracked files)
+        run: npm run check:tracked
+
+      - name: Type check
+        run: npm run check
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Formatting
+        run: npm run format:check
+
+      - name: Unit tests (syllabus, content gate, contrast, helpers)
+        run: npm test
+
+      - name: Build (runs syllabus validation and content-source checks first, output guard after)
+        run: npm run build
+
+      - name: Internal link check
+        run: npm run links
+
+      - name: Publication safeguard regression test
+        run: npm run test:safeguards
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser smoke and accessibility tests
+        run: npm run test:e2e
+
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: website/playwright-report/
+          retention-days: 7

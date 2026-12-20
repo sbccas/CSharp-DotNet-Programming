@@ -1,0 +1,33 @@
+---
+import inventory from '../../licences/third-party.json';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const texts = import.meta.glob('../../licences/texts/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const textOf = (pkg: string) => texts[`../../licences/texts/${pkg.replace(/^@/, '').replace('/', '-')}.txt`];
+---
+
+<BaseLayout
+  title="Third-party notices"
+  description="Licences and copyright notices of the fonts, icons and software libraries delivered with this website."
+  breadcrumbs={[{ label: 'Third-party notices', href: 'licences/' }]}
+>
+  <article class="container-wide prose-lab pt-6">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Third-party notices</h1>
+    <p>
+      This website delivers the fonts, icons and software listed below. They belong to their authors and keep their own licences. The
+      project's MIT and CC BY-SA 4.0 licences do not apply to them.
+    </p>
+    {inventory.components.map((c) => (
+      <section data-licence={c.package}>
+        <h2>{c.name}</h2>
+        <p>
+          Package <code>{c.package}</code>, version {c.version}. Licence: {c.licence}. Delivered as: {c.shipped}.
+        </p>
+        <details>
+          <summary>Licence text</summary>
+          <pre tabindex="0" style="white-space: pre-wrap">{textOf(c.package)}</pre>
+        </details>
+      </section>
+    ))}
+  </article>
+</BaseLayout>

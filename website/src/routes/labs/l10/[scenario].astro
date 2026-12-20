@@ -1,0 +1,18 @@
+---
+/** Lab L10 scenario pages. Injected by astro.config.mjs only when content-sources.json makes L10 visible. */
+import L10Lab from '../../../components/labs/l10/L10Lab';
+import ScenarioPage from '../../../components/labs/winforms/ScenarioPage.astro';
+import { LAB_ID, SCENARIOS } from '../../../labs/l10/model';
+import { isLabBuilt } from '../../../lib/labs';
+
+export function getStaticPaths() {
+  if (!isLabBuilt(LAB_ID)) return [];
+  return SCENARIOS.map((s) => ({ params: { scenario: s.slug } }));
+}
+
+const { scenario } = Astro.params as { scenario: string };
+---
+
+<ScenarioPage labId={LAB_ID} texts={SCENARIOS} scenarios={SCENARIOS} slug={scenario} kind="step-by-step model of the operation">
+  <L10Lab client:load slug={scenario} />
+</ScenarioPage>

@@ -1,0 +1,220 @@
+---
+import { collectionApproved, labApproved } from '../lib/approval';
+import ContinueLearning from '../components/progress/ContinueLearning';
+import ExperienceBadge from '../components/ui/ExperienceBadge.astro';
+import { buildCatalog } from '../lib/catalog';
+import Section from '../components/ui/Section.astro';
+import UnitCard from '../components/ui/UnitCard.astro';
+import { labs } from '../data/labs';
+import { RELATED_PROJECTS, SITE } from '../data/site';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/base';
+import { course, OFFICIAL_TOTAL_TOPICS, units } from '../lib/syllabus';
+
+const courseLd = {
+  '@type': 'Course',
+  name: `${course.title} (Course ${course.code})`,
+  description: SITE.description,
+  courseCode: course.code,
+  educationalLevel: `${course.programme} Semester ${course.semester}`,
+  inLanguage: 'en',
+  provider: { '@type': 'CollegeOrUniversity', name: SITE.institution },
+  hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'blended' },
+};
+
+const catalog = await buildCatalog();
+
+const methodology = [
+  {
+    title: 'Understand the concept',
+    body: 'Each lesson starts with objectives, a plain-language explanation and an everyday analogy before any code.',
+  },
+  {
+    title: 'Visualize the logic',
+    body: 'Diagrams and browser-based labs show what the runtime does, step by step, so the model is clear before you type.',
+  },
+  { title: 'Read working code', body: 'Short, focused C# examples with the expected output and a line-by-line walkthrough.' },
+  { title: 'Avoid common mistakes', body: 'Typical errors, exam tips and notes on how modern .NET differs from older textbooks.' },
+  { title: 'Build applications', body: 'Practical programs for Visual Studio, from console basics to WinForms and ADO.NET database apps.' },
+  { title: 'Revise and practise', body: 'Practice questions and quick-revision summaries at the end of every lesson.' },
+];
+---
+
+<BaseLayout
+  title={SITE.name}
+  description={SITE.description}
+  jsonLd={[courseLd, { '@type': 'WebSite', name: SITE.name, url: new URL(import.meta.env.BASE_URL, Astro.site).href }]}
+>
+  <section class="relative overflow-hidden border-b border-line" style="background: var(--hero-grad)">
+    <img
+      src={withBase('hero-art.svg')}
+      alt=""
+      width="520"
+      height="420"
+      class="pointer-events-none absolute top-1/2 right-[max(1.5rem,calc((100vw-80rem)/2))] hidden w-[24rem] -translate-y-1/2 xl:block"
+    />
+    <div class="container-wide py-16 sm:py-24">
+      <p class="inline-flex flex-wrap items-center gap-2 rounded-full border border-line bg-surface/80 px-3 py-1 text-sm text-muted">
+        <span class="font-semibold text-primary">Course {course.code}</span>
+        <span aria-hidden="true">·</span>
+        <span>
+          {course.programme} Semester {course.semester === 4 ? 'IV' : course.semester}
+        </span>
+        <span aria-hidden="true">·</span>
+        <span>VNSGU</span>
+      </p>
+      <h1 class="mt-6 max-w-4xl text-4xl font-extrabold tracking-tight text-ink sm:text-5xl lg:text-6xl">
+        C# .NET <span class="text-primary">Learning Lab</span>
+      </h1>
+      <p class="mt-5 max-w-3xl text-xl font-medium text-ink sm:text-2xl">{SITE.tagline}</p>
+      <p class="mt-4 max-w-3xl text-lg text-muted">
+        A structured companion for {course.programme} students learning {course.title}: the .NET platform, the C# language, Windows Forms
+        and database programming with ADO.NET, organised exactly by the official syllabus.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href={withBase('syllabus/')}
+          class="inline-flex items-center rounded-card bg-primary px-5 py-3 font-semibold text-on-primary no-underline shadow-sm hover:bg-primary-strong"
+        >
+          Explore the syllabus
+        </a>
+        <a
+          href={withBase('unit-1/')}
+          class="inline-flex items-center rounded-card border border-line-strong bg-surface px-5 py-3 font-semibold text-ink no-underline hover:bg-surface-2"
+        >
+          Start with Unit 1
+        </a>
+      </div>
+      <p class="mt-6 text-sm text-muted">
+        {collectionApproved('lessons')
+          ? 'Status: the lessons are approved by faculty.'
+          : 'Status: lessons are drafted and awaiting faculty review. Each lesson opens here only after faculty approve it.'}
+      </p>
+      {catalog.lessons.length > 0 && (
+        <div class="mt-6 max-w-3xl" data-pagefind-ignore>
+          <ContinueLearning client:load catalog={catalog} />
+        </div>
+      )}
+    </div>
+  </section>
+
+  <Section id="course" eyebrow="About the course" title={`${course.title}: Course ${course.code}`}>
+    <div class="grid gap-8 lg:grid-cols-[2fr_1fr]">
+      <div class="prose-lab">
+        <p>
+          {course.purpose}. {course.objective}
+        </p>
+        <p>
+          The syllabus has five units and {OFFICIAL_TOTAL_TOPICS} official topics. You will start with how .NET runs your code, move on to
+          C# programming, then build Windows Forms interfaces and connect them to a database.
+        </p>
+        <h3>Course outcomes</h3>
+        <ul>
+          {course.courseOutcomes.map((co) => (
+            <li>
+              <strong>{co.id}:</strong> {co.text}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <dl class="grid h-fit grid-cols-2 gap-px overflow-hidden rounded-card border border-line bg-line text-sm">
+        {[
+          ['University', 'VNSGU, Surat'],
+          ['Programme', course.programme],
+          ['Semester', 'IV'],
+          ['Course code', course.code],
+          ['Credits', String(course.credits)],
+          ['Hours per week', String(course.teachingHoursPerWeek)],
+          ['Units', '5'],
+          ['Official topics', String(OFFICIAL_TOTAL_TOPICS)],
+        ].map(([k, v]) => (
+          <div class="bg-surface p-4">
+            <dt class="text-muted">{k}</dt>
+            <dd class="mt-1 font-semibold text-ink">{v}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </Section>
+
+  <Section
+    id="units"
+    eyebrow="Syllabus"
+    title="Five units, 64 official topics"
+    intro="Every unit follows the official order and titles. Open a unit to see its topics and their current status."
+  >
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+      {units.map((u) => (
+        <UnitCard unit={u} />
+      ))}
+    </div>
+  </Section>
+
+  <div class="border-y border-line bg-surface">
+    <Section id="method" eyebrow="How you will learn" title="A consistent path through every topic">
+      <ol class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {methodology.map((m, i) => (
+          <li class="rounded-card border border-line bg-bg p-5">
+            <span class="inline-flex size-8 items-center justify-center rounded-full bg-primary-soft font-semibold text-primary">
+              {i + 1}
+            </span>
+            <h3 class="mt-3 font-semibold text-ink">{m.title}</h3>
+            <p class="mt-1.5 text-sm text-muted">{m.body}</p>
+          </li>
+        ))}
+      </ol>
+    </Section>
+  </div>
+
+  <Section
+    id="labs"
+    eyebrow="Interactive labs"
+    title="Ten browser labs"
+    intro="Labs run entirely in the browser and show how .NET and C# behave. A lab opens here only after faculty approve it."
+  >
+    <ul class="grid gap-3 md:grid-cols-2">
+      {labs.map((l) => (
+        <li class="flex items-start gap-4 rounded-card border border-line bg-surface p-4">
+          <span class="font-mono text-sm font-semibold text-primary">{l.id}</span>
+          <div class="flex-1">
+            <p class="font-semibold text-ink">{l.title}</p>
+            <p class="text-sm text-muted">
+              Unit {l.unit}
+              {labApproved(l.id) ? '' : ' · Awaiting faculty review'}
+            </p>
+          </div>
+          <span class="flex gap-1">
+            {l.experiences.map((e) => (
+              <ExperienceBadge kind={e} />
+            ))}
+          </span>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6">
+      <a href={withBase('labs/')}>See all labs and the topics they support</a>
+    </p>
+  </Section>
+
+  <Section
+    id="practicals"
+    eyebrow="Practical programs"
+    title="Build real applications in Visual Studio"
+    intro="Practical programs follow the units: console programs for C# fundamentals, then WinForms applications, then database applications with ADO.NET. The practical list is awaiting faculty confirmation."
+  >
+    <a href={withBase('practicals/')}>How practicals will be organised</a>
+  </Section>
+
+  <Section id="related" eyebrow="Keep learning" title="Related Learning Projects">
+    <ul class="grid gap-4 md:grid-cols-3">
+      {RELATED_PROJECTS.map((p) => (
+        <li class="rounded-card border border-line bg-surface p-5">
+          <a href={p.href} rel="noopener" class="font-semibold">
+            {p.title}
+          </a>
+          <p class="mt-1.5 text-sm text-muted">{p.note}</p>
+        </li>
+      ))}
+    </ul>
+  </Section>
+</BaseLayout>

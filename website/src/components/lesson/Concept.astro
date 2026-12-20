@@ -1,0 +1,9 @@
+---
+/** A titled concept explanation section (prose). */
+const { title, id } = Astro.props as { title: string; id?: string };
+---
+
+<section id={id} class="lesson-section" aria-labelledby={id ? `${id}-h` : undefined}>
+  <h2 id={id ? `${id}-h` : undefined}>{title}</h2>
+  <slot />
+</section>

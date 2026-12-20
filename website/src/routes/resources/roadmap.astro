@@ -1,0 +1,119 @@
+---
+/** Course roadmap: recommended order and prerequisites, using only content that exists in this build. */
+import { collectionApproved } from '../../lib/approval';
+import StageProgress from '../../components/resources/StageProgress';
+import { REVIEW_MODE } from '../../config/build-mode.mjs';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../lib/base';
+import { capstoneDocs, CAPSTONE_PATH } from '../../lib/capstone';
+import { buildCatalog } from '../../lib/catalog';
+import { getResources } from '../../lib/resources';
+
+const catalog = await buildCatalog();
+const capstone = (await capstoneDocs()).length > 0;
+const revision = (await getResources()).filter((r) => r.group === 'exam-preparation');
+const unit = (n: number) => ({
+  lessons: catalog.lessons.filter((l) => l.unit === n).map((l) => l.id),
+  activities: catalog.practicals.filter((p) => p.id.startsWith(`p${n}-`)).map((p) => p.id),
+});
+const lab = (...ids: string[]) => catalog.labs.filter((l) => ids.includes(l.id));
+const quiz = (n: number) => catalog.quizzes.filter((q) => q.unit === n).map((q) => ({ label: 'Practice quiz', href: q.href }));
+const unitLink = (n: number) => ({ label: `Unit ${n} lessons`, href: withBase(`unit-${n}/`) });
+const practicalsLink = { label: 'Solved programs', href: withBase('practicals/') };
+const stages = [
+  { title: 'Unit 1: foundation', needs: 'Basic computer use.', ...unit(1), labs: lab('L01'), links: [unitLink(1), ...quiz(1)] },
+  {
+    title: 'Unit 2: programming',
+    needs: 'Unit 1.',
+    ...unit(2),
+    labs: lab('L02', 'L03', 'L04', 'L05', 'L06', 'L07'),
+    links: [unitLink(2), ...quiz(2), practicalsLink],
+  },
+  {
+    title: 'Supplementary: object-oriented programming',
+    needs: 'Unit 2. Helps with forms and database classes.',
+    lessons: [],
+    activities: catalog.supplementary.map((s) => s.id),
+    labs: [],
+    links: catalog.supplementary.length ? [{ label: 'OOP modules', href: withBase('oop/') }] : [],
+  },
+  { title: 'Unit 3: controls', needs: 'Unit 2.', ...unit(3), labs: lab('L08'), links: [unitLink(3), ...quiz(3), practicalsLink] },
+  { title: 'Unit 4: interface design', needs: 'Unit 3.', ...unit(4), labs: lab('L09'), links: [unitLink(4), ...quiz(4), practicalsLink] },
+  {
+    title: 'Unit 5: database programming',
+    needs: 'Units 2 to 4.',
+    ...unit(5),
+    labs: lab('L10'),
+    links: [unitLink(5), ...quiz(5), practicalsLink],
+  },
+  {
+    title: 'Integrated mini projects',
+    needs: 'Units 3 and 4.',
+    lessons: [],
+    activities: catalog.practicals.filter((p) => p.id.startsWith('mp-')).map((p) => p.id),
+    labs: [],
+    links: [practicalsLink],
+  },
+  {
+    title: 'Student Management System',
+    needs: 'Unit 5.',
+    lessons: [],
+    activities: [],
+    labs: [],
+    links: capstone ? [{ label: 'Project guide', href: withBase(CAPSTONE_PATH) }] : [],
+  },
+  {
+    title: 'Final revision',
+    needs: 'All units.',
+    lessons: [],
+    activities: revision.map((r) => `exam-${String(r.order).padStart(2, '0')}`),
+    labs: [],
+    links: [
+      { label: 'Examination preparation', href: withBase('resources/exam-preparation/') },
+      ...(catalog.quizzes.length ? [{ label: 'Quiz Centre', href: withBase('quiz/') }] : []),
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Learning roadmap"
+  description="The recommended order of study for Course 403 C#.NET, with prerequisites and links to lessons, labs, programs and projects."
+  noindex={REVIEW_MODE}
+  breadcrumbs={[{ label: 'Study', href: 'resources/' }, { label: 'Learning roadmap' }]}
+>
+  <div class="container-wide space-y-4 pt-6 pb-10" data-resource="roadmap">
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Learning roadmap</h1>
+    <p class="max-w-[72ch] text-muted">A recommended order. Nothing is locked: you may open any part at any time.</p>
+    {REVIEW_MODE && !collectionApproved('resources') && (
+      <p class="max-w-[72ch] rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-draft-notice>
+        <strong>Draft for faculty review.</strong> The order is a suggestion.
+      </p>
+    )}
+    <ol class="space-y-3">
+      {stages.map((s, i) => (
+        <li class="rounded-card border border-line bg-surface p-4" data-stage={i + 1}>
+          <h2 class="text-lg font-semibold text-ink">
+            {i + 1}. {s.title}
+          </h2>
+          <p class="text-sm text-muted">Before this: {s.needs}</p>
+          <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+            {s.links.map((l) => (
+              <li>
+                <a href={l.href}>{l.label}</a>
+              </li>
+            ))}
+            {s.labs.map((l) => (
+              <li>
+                <a href={l.href}>
+                  Lab {l.id} {l.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <StageProgress client:load lessons={s.lessons} activities={s.activities} labs={s.labs.map((l) => l.id)} />
+        </li>
+      ))}
+    </ol>
+  </div>
+</BaseLayout>

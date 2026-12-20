@@ -1,0 +1,6 @@
+(form)	Form	Design-time data binding demo	
+dgvStudents	DataGridView		(form)
+txtName	TextBox	Asha Patel	(form)
+btnPrevious	Button	Previous	(form)
+btnNext	Button	Next	(form)
+lblPosition	Label	Record 1 of 6	(form)

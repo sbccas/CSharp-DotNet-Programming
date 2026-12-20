@@ -1,0 +1,4 @@
+Units used: 350
+Energy charge: Rs. 1712.50
+Fixed charge:  Rs. 60.00
+Total bill:    Rs. 1772.50

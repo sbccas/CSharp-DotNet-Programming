@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-labelledby="s1-class-objects-title s1-class-objects-desc">
+<title id="s1-class-objects-title">One class, two objects and three variables</title>
+<desc id="s1-class-objects-desc">On the left, the class Student lists Name, Marks, HasPassed and Print. In the middle are two objects created from it: one with Name Asha and Marks 72, the other with Name Ravi and Marks 40. On the right are three variables. The variable first refers to the first object. The variables second and other both refer to the second object.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="s1-class-objects-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="300" fill="var(--surface,#ffffff)"/>
+<rect class="dg-primary" x="20" y="80" width="190" height="150" rx="10"/>
+<text class="dg-t dg-b" x="115" y="106" text-anchor="middle">class Student</text>
+<text class="dg-t dg-s dg-m" x="40" y="136" text-anchor="start">Name</text>
+<text class="dg-t dg-s dg-m" x="40" y="158" text-anchor="start">Marks</text>
+<text class="dg-t dg-s dg-m" x="40" y="180" text-anchor="start">HasPassed()</text>
+<text class="dg-t dg-s dg-m" x="40" y="202" text-anchor="start">Print()</text>
+<rect class="dg-secondary" x="300" y="40" width="190" height="90" rx="10"/>
+<text class="dg-t dg-b" x="395" y="72.5" text-anchor="middle">object 1</text>
+<text class="dg-t dg-s dg-m" x="395" y="90.5" text-anchor="middle">Name = "Asha"</text>
+<text class="dg-t dg-s dg-m" x="395" y="108.5" text-anchor="middle">Marks = 72</text>
+<rect class="dg-secondary" x="300" y="180" width="190" height="90" rx="10"/>
+<text class="dg-t dg-b" x="395" y="212.5" text-anchor="middle">object 2</text>
+<text class="dg-t dg-s dg-m" x="395" y="230.5" text-anchor="middle">Name = "Ravi"</text>
+<text class="dg-t dg-s dg-m" x="395" y="248.5" text-anchor="middle">Marks = 40</text>
+<path class="dg-line" d="M212 130 L296 90" marker-end="url(#s1-class-objects-arrow)"/>
+<path class="dg-line" d="M212 180 L296 220" marker-end="url(#s1-class-objects-arrow)"/>
+<text class="dg-t dg-s dg-m" x="254" y="86" text-anchor="middle">new</text>
+<text class="dg-t dg-s dg-m" x="254" y="234" text-anchor="middle">new</text>
+<rect class="dg-plain" x="620" y="62" width="120" height="46" rx="10"/>
+<text class="dg-t dg-b dg-m" x="680" y="90.5" text-anchor="middle">first</text>
+<rect class="dg-plain" x="620" y="164" width="120" height="46" rx="10"/>
+<text class="dg-t dg-b dg-m" x="680" y="192.5" text-anchor="middle">second</text>
+<rect class="dg-plain" x="620" y="236" width="120" height="46" rx="10"/>
+<text class="dg-t dg-b dg-m" x="680" y="264.5" text-anchor="middle">other</text>
+<path class="dg-line" d="M618 85 L494 85" marker-end="url(#s1-class-objects-arrow)"/>
+<path class="dg-line" d="M618 187 L494 212" marker-end="url(#s1-class-objects-arrow)"/>
+<path class="dg-line" d="M618 259 L494 240" marker-end="url(#s1-class-objects-arrow)"/>
+<text class="dg-t dg-s" x="115" y="24" text-anchor="middle">description</text>
+<text class="dg-t dg-s" x="395" y="24" text-anchor="middle">objects with their own data</text>
+<text class="dg-t dg-s" x="680" y="24" text-anchor="middle">variables (references)</text>
+</svg>

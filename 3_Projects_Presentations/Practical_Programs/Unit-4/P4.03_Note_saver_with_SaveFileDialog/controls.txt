@@ -1,0 +1,4 @@
+(form)	Form	Note saver	
+txtNote	TextBox		(form)
+btnSave	Button	Save...	(form)
+lblStatus	Label		(form)

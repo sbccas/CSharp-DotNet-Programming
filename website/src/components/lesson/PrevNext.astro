@@ -1,0 +1,29 @@
+---
+import { withBase } from '../../lib/base';
+interface Link {
+  title: string;
+  href: string;
+}
+const { prev, next } = Astro.props as { prev?: Link; next?: Link };
+---
+
+<nav aria-label="Lesson navigation" class="not-prose mt-14 grid gap-3 border-t border-line pt-8 sm:grid-cols-2" data-pagefind-ignore>
+  {prev ? (
+    <a href={withBase(prev.href)} rel="prev" class="rounded-card border border-line bg-surface p-4 no-underline hover:border-primary">
+      <span class="block text-xs text-muted">Previous</span>
+      <span class="font-semibold text-ink">{prev.title}</span>
+    </a>
+  ) : (
+    <span />
+  )}
+  {next && (
+    <a
+      href={withBase(next.href)}
+      rel="next"
+      class="rounded-card border border-line bg-surface p-4 text-right no-underline hover:border-primary"
+    >
+      <span class="block text-xs text-muted">Next</span>
+      <span class="font-semibold text-ink">{next.title}</span>
+    </a>
+  )}
+</nav>

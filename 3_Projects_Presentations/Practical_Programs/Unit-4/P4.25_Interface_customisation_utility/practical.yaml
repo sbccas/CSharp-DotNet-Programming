@@ -1,0 +1,39 @@
+id: p4-25
+number: P4.25
+title: "Interface customisation utility"
+unit: 4
+topics:
+  - c403-u4-t03
+  - c403-u4-t04
+  - c403-u4-t02
+difficulty: advanced
+projectType: winforms
+problem: "Let the user choose the font and background colour of a preview, save the choice to a settings file and load it again."
+objectives:
+  - "Combine FontDialog and ColorDialog."
+  - "Save and read simple settings with validation."
+requirements:
+  - "Settings are stored as three lines: font name, size and colour."
+  - "A damaged settings file is rejected and the screen is unchanged."
+approach:
+  - "Lay out the form: a preview label and Font, Colour, Save and Load buttons."
+  - "btnFont, btnColour, Click: Show the dialog and apply after OK."
+  - "btnSave, btnLoad, Click: Choose a file, then write or read the settings."
+explanation: "The number is written with the invariant culture so that a file saved on one computer can be read on another with a different decimal sign. Every value is checked before the screen changes."
+commonMistakes:
+  - "Writing numbers with the local culture and failing to read them elsewhere."
+  - "Applying half of a damaged file."
+variations:
+  - "Save the text colour too."
+  - "Load the settings when the program starts."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/InterfaceCustomisationUtility.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

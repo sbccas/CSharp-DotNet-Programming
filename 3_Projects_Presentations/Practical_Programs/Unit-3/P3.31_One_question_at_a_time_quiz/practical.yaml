@@ -1,0 +1,38 @@
+id: p3-31
+number: P3.31
+title: "One question at a time quiz"
+unit: 3
+topics:
+  - c403-u3-t09
+  - c403-u3-t03
+difficulty: advanced
+projectType: winforms
+problem: "Show a short quiz one question at a time with radio button options and report the score."
+objectives:
+  - "Keep the questions in an array."
+  - "Reuse the same controls for every question."
+requirements:
+  - "An answer must be chosen before moving on."
+  - "The score is shown after the last question."
+  - "Restart begins again."
+approach:
+  - "Lay out the form: a question label, three radio buttons, a Next button and a status label."
+  - "btnNext, Click: Check that an option is chosen, score it and show the next question."
+explanation: "The questions are data and the controls are reused, so adding a question means adding one line to the array. Array.FindIndex returns minus one when no option is checked."
+commonMistakes:
+  - "Making a new form for every question."
+  - "Leaving the previous answer checked on the next question."
+variations:
+  - "Add a Back button and allow answers to be changed."
+  - "Read the questions from a text file."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/OneQuestionAtATimeQuiz.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

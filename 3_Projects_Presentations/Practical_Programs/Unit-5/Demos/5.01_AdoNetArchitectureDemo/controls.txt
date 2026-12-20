@@ -1,0 +1,5 @@
+(form)	Form	ADO.NET architecture demo	
+btnConnected	Button	Connected	(form)
+btnDisconnected	Button	Disconnected	(form)
+lstOutput	ListBox		(form)
+lblState	Label	Choose a way of reading the data.	(form)

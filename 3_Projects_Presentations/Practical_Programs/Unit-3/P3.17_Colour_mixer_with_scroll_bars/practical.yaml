@@ -1,0 +1,37 @@
+id: p3-17
+number: P3.17
+title: "Colour mixer with scroll bars"
+unit: 3
+topics:
+  - c403-u3-t11
+  - c403-u3-t13
+difficulty: intermediate
+projectType: winforms
+problem: "Mix a colour from red, green and blue scroll bars and show it in a panel with its values."
+objectives:
+  - "Use HScrollBar values from 0 to 255."
+  - "Update a preview from one shared handler."
+requirements:
+  - "The scroll bar maximum allows the value 255 to be reached by the user."
+  - "The panel and the label always agree."
+approach:
+  - "Lay out the form: three horizontal scroll bars with labels, a preview panel and a value label."
+  - "hsbRed, hsbGreen, hsbBlue, ValueChanged: Build the colour and show it."
+explanation: "A scroll bar thumb has a size equal to LargeChange, so the largest value the user can reach is Maximum minus LargeChange plus one. The format X2 writes a byte as two hexadecimal digits."
+commonMistakes:
+  - "Setting Maximum to 255 and finding that the user stops at 246."
+  - "Updating the panel in only one of the three handlers."
+variations:
+  - "Add text boxes to type the values."
+  - "Copy the hexadecimal code to the clipboard."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ColourMixerWithScrollBars.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,180 @@
+# Unit 1 SELF-ASSESSMENT PRACTICE answers (draft) - Course 403 C#.NET
+# Classification: self-assessment practice. This is NOT the faculty answer key and NOT examination material.
+# The restricted faculty answer key stays in ../_private/ (git-ignored, never copied into any build).
+# Prepared on 2026-12-10 (Phase 1d) for the 44 original practice MCQs in ../mcq.yaml; answers and
+# explanations are unapproved academic drafts pending faculty review (P-15).
+# Publication status: NOT approved. Kept out of Git (.gitignore) and used only by the local review
+# build until the project owner decides on publication (P-18, Phase 1e).
+# answer = 0-based option index (a list for multiple-answer questions).
+unit: 1
+classification: self-assessment-practice
+status: draft
+approvedForPublication: false
+questionBank: 5_QuestionBank/Unit-1/mcq.yaml
+answers:
+- id: u1-q001
+  answer: 1
+  explanation: .NET 5 (2020) dropped the word Core; the number 4 was skipped to avoid confusion with .NET Framework
+    4.x.
+- id: u1-q002
+  answer: 1
+  explanation: The .NET Framework is Windows-only; .NET Core and modern .NET are cross-platform.
+- id: u1-q003
+  answer: 3
+  explanation: LTS (even-numbered) releases get 3 years; STS (odd-numbered) releases get 2 years.
+- id: u1-q004
+  answer: 0
+  explanation: The SDK contains compilers and tools; the runtime only runs compiled programs.
+- id: u1-q005
+  answer: 2
+  explanation: The JIT compiler inside the CLR (CoreCLR) produces native code at run time.
+- id: u1-q006
+  answer: 0
+  explanation: Windows Forms and WPF are Windows-only; console and ASP.NET Core apps are cross-platform.
+- id: u1-q007
+  answer: 3
+  explanation: Self-contained apps carry their own runtime, so the target computer needs no .NET installation.
+- id: u1-q008
+  answer: 0
+  explanation: Modern .NET uses CoreCLR.
+- id: u1-q009
+  answer: 0
+  explanation: Managed code runs under the CLR, which provides GC, type safety and other services.
+- id: u1-q010
+  answer: 3
+  explanation: Methods are JIT-compiled on first call; the native code is reused afterwards.
+- id: u1-q011
+  answer: 2
+  verify: '2'
+  verifyCode: |
+    Console.WriteLine(GC.MaxGeneration);
+  explanation: GC.MaxGeneration returns 2, so there are generations 0, 1 and 2.
+- id: u1-q012
+  answer: 2
+  verify: output
+  verifyCode: |
+    int[] a = { 1, 2, 3 }; try { Console.WriteLine(a[3]); } catch (IndexOutOfRangeException) { Console.WriteLine("Error"); }
+  explanation: Index 3 is outside the bounds of a 3-element array; the CLR throws IndexOutOfRangeException, which
+    is caught.
+- id: u1-q013
+  answer: 2
+  verify: output
+  verifyCode: |
+    Console.WriteLine(typeof(int).FullName);
+  explanation: int = System.Int32 (32-bit signed integer).
+- id: u1-q014
+  answer: 2
+  verify: output
+  verifyCode: |
+    foreach (var t in new[] { typeof(int), typeof(bool), typeof(string) }) if (!t.IsValueType) Console.Write(t.Name.ToLower());
+  explanation: string (System.String) is a reference type; the others are value types.
+- id: u1-q015
+  answer: 3
+  verify: output
+  verifyCode: |
+    Console.WriteLine(typeof(int).BaseType!.BaseType!.FullName);
+  explanation: Every class and struct derives directly or indirectly from System.Object; interfaces have no base class.
+- id: u1-q016
+  answer:
+  - 0
+  - 1
+  - 3
+  explanation: double, enums and DateTime (a struct) are value types; arrays and interfaces are reference types.
+- id: u1-q017
+  answer: 0
+  explanation: The CLS is the shared subset of CTS rules for cross-language use.
+- id: u1-q018
+  answer: 1
+  explanation: Unsigned types other than byte (uint, ulong, ushort) are not CLS-compliant.
+- id: u1-q019
+  answer: 2
+  verify: 'warning:CS3001'
+  verifyCode: |
+    [assembly: System.CLSCompliant(true)]
+    Console.WriteLine();
+    public class A { public void M(uint x) { } }
+  explanation: The C# compiler reports warning CS3001; the program still builds.
+- id: u1-q020
+  answer: 1
+  explanation: CLS rules apply only to members visible outside the assembly (public, protected).
+- id: u1-q021
+  answer: 1
+  explanation: MSIL was standardised as Common Intermediate Language (CIL) in ECMA-335.
+- id: u1-q022
+  answer: 1
+  explanation: ECMA-335 defines the CLI, including CIL.
+- id: u1-q023
+  answer: 2
+  explanation: ldarg.0 loads argument 0; in a static method that is the first parameter.
+- id: u1-q024
+  answer: 2
+  explanation: Debug builds keep extra instructions such as nop so breakpoints map to source lines.
+- id: u1-q025
+  answer: 0
+  explanation: The manifest holds the assembly identity and references.
+- id: u1-q026
+  answer: 1
+  explanation: The code is in StudentApp.dll; StudentApp.exe is a small app host.
+- id: u1-q027
+  answer: 1
+  explanation: The GAC belongs to the .NET Framework; modern .NET does not use it.
+- id: u1-q028
+  answer: 3
+  explanation: Metadata and the manifest travel inside the assembly.
+- id: u1-q029
+  answer: 0
+  explanation: Namespaces organise types and give them unique full names.
+- id: u1-q030
+  answer: 2
+  verify: 'ok'
+  verifyCode: |
+    using Exams = College.Exams;
+    Console.WriteLine(typeof(Exams.Result).Name == "Result" ? "ok" : "no");
+    namespace College.Exams { public class Result { } }
+  explanation: The alias syntax is using Alias = Namespace;
+- id: u1-q031
+  answer: 1
+  explanation: using imports only the named namespace, not nested namespaces.
+- id: u1-q032
+  answer: 2
+  explanation: Namespaces are logical; assemblies are physical. One assembly can hold many namespaces.
+- id: u1-q033
+  answer: 0
+  explanation: A class library has no entry point and is referenced by other projects.
+- id: u1-q034
+  answer: 1
+  verify: 'internal'
+  verifyCode: |
+    Console.WriteLine(typeof(A).IsNotPublic ? "internal" : "public");
+    class A { }
+  explanation: 'The default for top-level types is internal: visible only within its own assembly.'
+- id: u1-q035
+  answer: 3
+  explanation: A ProjectReference refers to another project in the solution.
+- id: u1-q036
+  answer: 0
+  explanation: .NET Standard 2.0 is supported by .NET Framework 4.6.1 or later (4.7.2 or later recommended) and by modern .NET.
+- id: u1-q037
+  answer: 1
+  explanation: Solution Explorer shows the solution tree.
+- id: u1-q038
+  answer: 1
+  explanation: Ctrl+F5 = Start Without Debugging; F5 = Start Debugging.
+- id: u1-q039
+  answer: 1
+  explanation: F10 = Step Over, F11 = Step Into, F9 = breakpoint, F12 = Go To Definition.
+- id: u1-q040
+  answer: 3
+  explanation: A solution is a container for related projects.
+- id: u1-q041
+  answer: 0
+  explanation: appsettings.json uses JSON.
+- id: u1-q042
+  answer: 3
+  explanation: Microsoft.Extensions.Configuration.Json adds the AddJsonFile extension method.
+- id: u1-q043
+  answer: 0
+  explanation: Missing keys return null.
+- id: u1-q044
+  answer: 3
+  explanation: Secrets must not be in source-controlled configuration files.

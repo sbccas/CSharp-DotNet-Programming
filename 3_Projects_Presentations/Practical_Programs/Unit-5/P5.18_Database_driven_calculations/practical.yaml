@@ -1,0 +1,37 @@
+id: p5-18
+number: P5.18
+unit: 5
+projectType: winforms
+title: "Database-driven calculations"
+topics: [c403-u5-t04, c403-u5-t05]
+difficulty: intermediate
+problem: "Show the number of students and the average marks of each department, calculated by the database."
+objectives:
+  - "Use GROUP BY with COUNT and AVG."
+  - "Read the results with a DataReader."
+requirements:
+  - "A department without students is still listed."
+  - "An average over no marks is shown as a dash."
+approach:
+  - "Lay out a Calculate button and a ListView."
+  - "Run one grouped query and add a line for each row."
+explanation: "The database counts and averages faster than a loop in the program and sends only the answers. COUNT(Marks) counts only the values that are not NULL."
+commonMistakes:
+  - "Using an inner join and losing departments with no students."
+  - "Using COUNT(*) with a LEFT JOIN and counting one student for an empty department."
+variations:
+  - "Add the highest marks of each department."
+  - "Show only departments above a chosen average with HAVING."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DatabaseCalculations.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

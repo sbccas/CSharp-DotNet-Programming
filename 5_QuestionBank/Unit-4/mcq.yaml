@@ -1,0 +1,1200 @@
+# Unit 4 practice MCQs (draft) - Course 403 C#.NET
+# Original practice questions written for this course. They are NOT previous-year university questions.
+# Answers are deliberately absent: the answer key is kept in _private/ (git-ignored, never published).
+# Schema: docs/CONTENT_GUIDELINES.md section 7. Validated by website/scripts/validate-notes.mjs.
+unit: 4
+status: draft
+# Revision 2 (2026-12-13): application questions added at the end. No earlier question changed.
+revision: 2
+containsAnswers: false
+questions:
+  - id: u4-q001
+    topic: c403-u4-t01
+    type: single
+    difficulty: easy
+    question: "Which method displays an OpenFileDialog?"
+    options:
+      - "Show()"
+      - "ShowDialog()"
+      - "Open()"
+      - "Display()"
+  - id: u4-q002
+    topic: c403-u4-t01
+    type: single
+    difficulty: easy
+    question: "Which property gives the full path of the chosen file?"
+    options:
+      - "SafeFileName"
+      - "InitialDirectory"
+      - "Title"
+      - "FileName"
+  - id: u4-q003
+    topic: c403-u4-t01
+    type: single
+    difficulty: moderate
+    question: "Which is a correct Filter value?"
+    options:
+      - "*.txt"
+      - "Text files|*.txt"
+      - "Text files (*.txt)"
+      - ".txt|Text"
+  - id: u4-q004
+    topic: c403-u4-t01
+    type: single
+    difficulty: moderate
+    question: "Which property allows more than one file to be chosen?"
+    options:
+      - "MultiSelectMode"
+      - "FileNames"
+      - "AllowMany"
+      - "Multiselect"
+  - id: u4-q005
+    topic: c403-u4-t01
+    type: true-false
+    difficulty: easy
+    question: "OpenFileDialog reads the contents of the chosen file automatically."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q006
+    topic: c403-u4-t01
+    type: single
+    difficulty: moderate
+    question: "Which DialogResult means the user confirmed the choice?"
+    options:
+      - "DialogResult.Yes"
+      - "DialogResult.OK"
+      - "DialogResult.Accept"
+      - "DialogResult.Ignore"
+  - id: u4-q007
+    topic: c403-u4-t01
+    type: single
+    difficulty: moderate
+    question: "Which property sets the folder shown first?"
+    options:
+      - "RootFolder"
+      - "CurrentFolder"
+      - "InitialDirectory"
+      - "StartPath"
+  - id: u4-q008
+    topic: c403-u4-t02
+    type: single
+    difficulty: easy
+    question: "Which dialog asks where to save a file?"
+    options:
+      - "OpenFileDialog"
+      - "FolderDialog"
+      - "PrintDialog"
+      - "SaveFileDialog"
+  - id: u4-q009
+    topic: c403-u4-t02
+    type: single
+    difficulty: moderate
+    question: "Which property asks before replacing an existing file?"
+    options:
+      - "OverwritePrompt"
+      - "CreatePrompt"
+      - "CheckFileExists"
+      - "AddExtension"
+  - id: u4-q010
+    topic: c403-u4-t02
+    type: single
+    difficulty: moderate
+    question: "Which property adds .txt when no extension is typed?"
+    options:
+      - "Filter"
+      - "DefaultExt"
+      - "Title"
+      - "FileName"
+  - id: u4-q011
+    topic: c403-u4-t02
+    type: true-false
+    difficulty: moderate
+    question: "SaveFileDialog creates the file on disk when OK is pressed."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q012
+    topic: c403-u4-t02
+    type: single
+    difficulty: easy
+    question: "Which method writes a whole string to a file?"
+    options:
+      - "File.ReadAllText"
+      - "File.Open"
+      - "File.WriteAllText"
+      - "File.Exists"
+  - id: u4-q013
+    topic: c403-u4-t02
+    type: single
+    difficulty: moderate
+    question: "Which exception type covers most disk writing failures?"
+    options:
+      - "FormatException"
+      - "IOException"
+      - "NullReferenceException"
+      - "DivideByZeroException"
+  - id: u4-q014
+    topic: c403-u4-t02
+    type: single
+    difficulty: moderate
+    question: "What should happen when the user presses Cancel?"
+    options:
+      - "An empty file is written"
+      - "Nothing is written"
+      - "The old file is deleted"
+      - "The program closes"
+  - id: u4-q015
+    topic: c403-u4-t03
+    type: single
+    difficulty: easy
+    question: "Which dialog lets the user choose a font?"
+    options:
+      - "ColorDialog"
+      - "FontDialog"
+      - "PrintDialog"
+      - "OpenFileDialog"
+  - id: u4-q016
+    topic: c403-u4-t03
+    type: single
+    difficulty: easy
+    question: "Which property returns the chosen font?"
+    options:
+      - "FontName"
+      - "SelectedFont"
+      - "Font"
+      - "Style"
+  - id: u4-q017
+    topic: c403-u4-t03
+    type: single
+    difficulty: moderate
+    question: "Which property adds a colour list to the FontDialog?"
+    options:
+      - "ShowApply"
+      - "FullOpen"
+      - "ShowColor"
+      - "ShowEffects"
+  - id: u4-q018
+    topic: c403-u4-t03
+    type: single
+    difficulty: moderate
+    question: "Which pair limits the sizes offered?"
+    options:
+      - "Minimum and Maximum"
+      - "SmallSize and LargeSize"
+      - "MinSize and MaxSize"
+      - "FontMin and FontMax"
+  - id: u4-q019
+    topic: c403-u4-t03
+    type: true-false
+    difficulty: moderate
+    skill: analysis
+    question: "The Size of an existing Font object can be changed by assignment."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q020
+    topic: c403-u4-t03
+    type: single
+    difficulty: moderate
+    question: "Which event allows an Apply button in the dialog to act?"
+    options:
+      - "Click"
+      - "Changed"
+      - "Apply"
+      - "OK"
+  - id: u4-q021
+    topic: c403-u4-t03
+    type: single
+    difficulty: easy
+    question: "Which result shows that a font was accepted?"
+    options:
+      - "DialogResult.OK"
+      - "DialogResult.No"
+      - "DialogResult.Cancel"
+      - "DialogResult.Retry"
+  - id: u4-q022
+    topic: c403-u4-t04
+    type: single
+    difficulty: easy
+    question: "Which dialog lets the user pick a colour?"
+    options:
+      - "FontDialog"
+      - "ColorDialog"
+      - "PaintDialog"
+      - "BrushDialog"
+  - id: u4-q023
+    topic: c403-u4-t04
+    type: single
+    difficulty: easy
+    question: "Which property holds the chosen colour?"
+    options:
+      - "Color"
+      - "BackColor"
+      - "SelectedColor"
+      - "ForeColor"
+  - id: u4-q024
+    topic: c403-u4-t04
+    type: single
+    difficulty: moderate
+    question: "Which property shows the custom colour area when the dialog opens?"
+    options:
+      - "AllowFullOpen"
+      - "FullOpen"
+      - "AnyColor"
+      - "SolidColorOnly"
+  - id: u4-q025
+    topic: c403-u4-t04
+    type: single
+    difficulty: moderate
+    question: "Which method builds a Color from red, green and blue values?"
+    options:
+      - "Color.FromName"
+      - "new Color"
+      - "Color.FromArgb"
+      - "Color.Parse"
+  - id: u4-q026
+    topic: c403-u4-t04
+    type: true-false
+    difficulty: easy
+    question: "Color is a structure in the System.Drawing namespace."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q027
+    topic: c403-u4-t04
+    type: single
+    difficulty: moderate
+    question: "Which property of ColorDialog keeps user defined colours?"
+    options:
+      - "CustomColors"
+      - "SavedColors"
+      - "Palette"
+      - "UserColors"
+  - id: u4-q028
+    topic: c403-u4-t04
+    type: single
+    difficulty: moderate
+    question: "Which control property receives a chosen text colour?"
+    options:
+      - "BackColor"
+      - "Color"
+      - "TextColor"
+      - "ForeColor"
+  - id: u4-q029
+    topic: c403-u4-t05
+    type: single
+    difficulty: easy
+    question: "Which component represents the thing to be printed?"
+    options:
+      - "PrintDialog"
+      - "PrintPreviewControl"
+      - "PageSettings"
+      - "PrintDocument"
+  - id: u4-q030
+    topic: c403-u4-t05
+    type: single
+    difficulty: moderate
+    question: "Which event draws each page?"
+    options:
+      - "BeginPrint"
+      - "PrintPage"
+      - "EndPrint"
+      - "Paint"
+  - id: u4-q031
+    topic: c403-u4-t05
+    type: single
+    difficulty: moderate
+    question: "Which property asks for one more page?"
+    options:
+      - "e.Cancel"
+      - "e.PageCount"
+      - "e.HasMorePages"
+      - "e.Next"
+  - id: u4-q032
+    topic: c403-u4-t05
+    type: single
+    difficulty: easy
+    question: "What is the job of PrintDialog?"
+    options:
+      - "To choose the printer and print options"
+      - "To draw the page"
+      - "To set margins only"
+      - "To save the file"
+  - id: u4-q033
+    topic: c403-u4-t05
+    type: single
+    difficulty: moderate
+    question: "Which dialog shows the pages on screen before printing?"
+    options:
+      - "PageSetupDialog"
+      - "PrintPreviewDialog"
+      - "PrintDialog"
+      - "FontDialog"
+  - id: u4-q034
+    topic: c403-u4-t05
+    type: true-false
+    difficulty: moderate
+    skill: analysis
+    question: "Pressing OK in a PrintDialog prints by itself."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q035
+    topic: c403-u4-t05
+    type: single
+    difficulty: moderate
+    question: "Which method draws text on the printed page?"
+    options:
+      - "Graphics.DrawString"
+      - "Console.WriteLine"
+      - "Graphics.Write"
+      - "Page.AddText"
+  - id: u4-q036
+    topic: c403-u4-t06
+    type: single
+    difficulty: easy
+    question: "Which control creates the menu bar of a form?"
+    options:
+      - "MenuStrip"
+      - "ToolStrip"
+      - "StatusStrip"
+      - "ContextMenuStrip"
+  - id: u4-q037
+    topic: c403-u4-t06
+    type: single
+    difficulty: easy
+    question: "Which class represents a menu entry?"
+    options:
+      - "ToolStripMenuItem"
+      - "MenuButton"
+      - "ListViewItem"
+      - "ToolStripLabel"
+  - id: u4-q038
+    topic: c403-u4-t06
+    type: single
+    difficulty: moderate
+    question: "Which property holds the entries of a submenu?"
+    options:
+      - "DropDownItems"
+      - "Items"
+      - "SubItems"
+      - "Children"
+  - id: u4-q039
+    topic: c403-u4-t06
+    type: single
+    difficulty: moderate
+    question: "Which property gives Ctrl+S to a menu item?"
+    options:
+      - "Text"
+      - "AccessibleName"
+      - "ShortcutKeys"
+      - "Tag"
+  - id: u4-q040
+    topic: c403-u4-t06
+    type: single
+    difficulty: easy
+    question: "Which character in the Text defines the access key?"
+    options:
+      - "&"
+      - "$"
+      - "^"
+      - "+"
+  - id: u4-q041
+    topic: c403-u4-t06
+    type: single
+    difficulty: moderate
+    question: "Which control appears on a right click?"
+    options:
+      - "MenuStrip"
+      - "ContextMenuStrip"
+      - "ToolTip"
+      - "StatusStrip"
+  - id: u4-q042
+    topic: c403-u4-t06
+    type: true-false
+    difficulty: moderate
+    question: "A menu item can show a check mark."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q043
+    topic: c403-u4-t07
+    type: single
+    difficulty: easy
+    question: "Which control provides a toolbar?"
+    options:
+      - "MenuStrip"
+      - "StatusStrip"
+      - "Panel"
+      - "ToolStrip"
+  - id: u4-q044
+    topic: c403-u4-t07
+    type: single
+    difficulty: easy
+    question: "Which item on a ToolStrip behaves like a button?"
+    options:
+      - "ToolStripButton"
+      - "ToolStripLabel"
+      - "ToolStripSeparator"
+      - "ToolStripSpring"
+  - id: u4-q045
+    topic: c403-u4-t07
+    type: single
+    difficulty: moderate
+    question: "Which property gives a hint when the mouse rests on a tool button?"
+    options:
+      - "Text"
+      - "ToolTipText"
+      - "HelpText"
+      - "Hint"
+  - id: u4-q046
+    topic: c403-u4-t07
+    type: single
+    difficulty: moderate
+    question: "Which property chooses text, image or both?"
+    options:
+      - "View"
+      - "Appearance"
+      - "Layout"
+      - "DisplayStyle"
+  - id: u4-q047
+    topic: c403-u4-t07
+    type: single
+    difficulty: moderate
+    question: "Which item lets the user type on the toolbar?"
+    options:
+      - "ToolStripButton"
+      - "ToolStripLabel"
+      - "ToolStripEdit"
+      - "ToolStripTextBox"
+  - id: u4-q048
+    topic: c403-u4-t07
+    type: true-false
+    difficulty: easy
+    question: "A ToolStrip is usually docked at the top of the form."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q049
+    topic: c403-u4-t07
+    type: single
+    difficulty: moderate
+    question: "Which collection holds the items of a ToolStrip?"
+    options:
+      - "Controls"
+      - "Items"
+      - "Buttons"
+      - "DropDown"
+  - id: u4-q050
+    topic: c403-u4-t08
+    type: single
+    difficulty: easy
+    question: "Which control shows state at the bottom of a window?"
+    options:
+      - "ToolStrip"
+      - "StatusStrip"
+      - "MenuStrip"
+      - "GroupBox"
+  - id: u4-q051
+    topic: c403-u4-t08
+    type: single
+    difficulty: easy
+    question: "Which item shows text there?"
+    options:
+      - "ToolStripStatusLabel"
+      - "Label"
+      - "ToolStripMenuItem"
+      - "StatusLabelItem"
+  - id: u4-q052
+    topic: c403-u4-t08
+    type: single
+    difficulty: moderate
+    question: "Which property makes a status label fill the free space?"
+    options:
+      - "Spring"
+      - "AutoSize"
+      - "Dock"
+      - "Stretch"
+  - id: u4-q053
+    topic: c403-u4-t08
+    type: single
+    difficulty: moderate
+    question: "Which item shows the progress of work?"
+    options:
+      - "ToolStripButton"
+      - "ProgressDialog"
+      - "ToolStripProgressBar"
+      - "ToolStripTrackBar"
+  - id: u4-q054
+    topic: c403-u4-t08
+    type: true-false
+    difficulty: moderate
+    question: "A ToolStripStatusLabel can be updated from a TextBox TextChanged handler."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q055
+    topic: c403-u4-t08
+    type: single
+    difficulty: moderate
+    question: "Which property shows the grip used to resize the window?"
+    options:
+      - "Grip"
+      - "Resizable"
+      - "SizingGrip"
+      - "Handle"
+  - id: u4-q056
+    topic: c403-u4-t08
+    type: single
+    difficulty: easy
+    question: "Which of these is NOT a normal use of a status bar?"
+    options:
+      - "Showing the line number"
+      - "Showing progress"
+      - "Showing a short message"
+      - "Asking the user a question"
+  - id: u4-q057
+    topic: c403-u4-t09
+    type: single
+    difficulty: easy
+    question: "How does a FlowLayoutPanel place its controls?"
+    options:
+      - "One after another in the flow direction"
+      - "At fixed coordinates"
+      - "In equal table cells"
+      - "In tabs"
+  - id: u4-q058
+    topic: c403-u4-t09
+    type: single
+    difficulty: moderate
+    question: "Which FlowDirection places controls in a column?"
+    options:
+      - "LeftToRight"
+      - "RightToLeft"
+      - "TopDown"
+      - "Center"
+  - id: u4-q059
+    topic: c403-u4-t09
+    type: single
+    difficulty: moderate
+    question: "Which property allows continuing on a new line?"
+    options:
+      - "AutoScroll"
+      - "AutoSize"
+      - "WrapContents"
+      - "Multiline"
+  - id: u4-q060
+    topic: c403-u4-t09
+    type: true-false
+    difficulty: moderate
+    skill: analysis
+    question: "Setting the Location of a child moves it inside a FlowLayoutPanel."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q061
+    topic: c403-u4-t09
+    type: single
+    difficulty: moderate
+    question: "Which method forces a new line after a control?"
+    options:
+      - "SetFlowBreak"
+      - "SetColumnSpan"
+      - "BringToFront"
+      - "SetRow"
+  - id: u4-q062
+    topic: c403-u4-t09
+    type: single
+    difficulty: easy
+    question: "Which property adds scroll bars when controls overflow?"
+    options:
+      - "WrapContents"
+      - "Anchor"
+      - "AutoScroll"
+      - "Padding"
+  - id: u4-q063
+    topic: c403-u4-t09
+    type: single
+    difficulty: moderate
+    question: "Which property of a child adds space around it?"
+    options:
+      - "Padding"
+      - "Margin"
+      - "Size"
+      - "Dock"
+  - id: u4-q064
+    topic: c403-u4-t10
+    type: single
+    difficulty: easy
+    question: "Which container shows a caption on its border?"
+    options:
+      - "GroupBox"
+      - "Panel"
+      - "FlowLayoutPanel"
+      - "SplitContainer"
+  - id: u4-q065
+    topic: c403-u4-t10
+    type: single
+    difficulty: easy
+    question: "Which container can scroll its contents?"
+    options:
+      - "GroupBox"
+      - "Label"
+      - "Button"
+      - "Panel"
+  - id: u4-q066
+    topic: c403-u4-t10
+    type: single
+    difficulty: moderate
+    question: "How are two independent sets of radio buttons made?"
+    options:
+      - "Give them different names"
+      - "Use different colours"
+      - "Put each set in its own container"
+      - "Set Tag values"
+  - id: u4-q067
+    topic: c403-u4-t10
+    type: true-false
+    difficulty: easy
+    question: "Moving a GroupBox at design time moves the controls inside it."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q068
+    topic: c403-u4-t10
+    type: single
+    difficulty: moderate
+    question: "Which collection holds the controls inside a container?"
+    options:
+      - "Items"
+      - "Children"
+      - "Controls"
+      - "Nodes"
+  - id: u4-q069
+    topic: c403-u4-t10
+    type: single
+    difficulty: moderate
+    question: "Which property docks a panel to the left edge?"
+    options:
+      - "Anchor = Left"
+      - "Align = Left"
+      - "Dock = Left"
+      - "Location = Left"
+  - id: u4-q070
+    topic: c403-u4-t10
+    type: single
+    difficulty: moderate
+    question: "Which property removes a whole section from view?"
+    options:
+      - "Enabled"
+      - "TabStop"
+      - "Text"
+      - "Visible"
+  - id: u4-q071
+    topic: c403-u4-t11
+    type: single
+    difficulty: easy
+    question: "What does a SplitContainer provide?"
+    options:
+      - "Tabs"
+      - "A grid"
+      - "A menu"
+      - "Two panels with a movable divider"
+  - id: u4-q072
+    topic: c403-u4-t11
+    type: single
+    difficulty: moderate
+    question: "Which property places the panels one above the other?"
+    options:
+      - "Orientation = Horizontal"
+      - "FlowDirection"
+      - "Dock"
+      - "Anchor"
+  - id: u4-q073
+    topic: c403-u4-t11
+    type: single
+    difficulty: moderate
+    question: "Which property gives the position of the divider?"
+    options:
+      - "SplitterWidth"
+      - "Panel1MinSize"
+      - "SplitterDistance"
+      - "FixedPanel"
+  - id: u4-q074
+    topic: c403-u4-t11
+    type: single
+    difficulty: moderate
+    question: "Which property stops the user from moving the divider?"
+    options:
+      - "IsSplitterFixed"
+      - "Enabled"
+      - "Locked"
+      - "FixedSplitter"
+  - id: u4-q075
+    topic: c403-u4-t11
+    type: single
+    difficulty: moderate
+    question: "Which property keeps one panel's size when the form is resized?"
+    options:
+      - "FixedPanel"
+      - "Panel1Collapsed"
+      - "Dock"
+      - "AutoSize"
+  - id: u4-q076
+    topic: c403-u4-t11
+    type: true-false
+    difficulty: moderate
+    question: "A panel of a SplitContainer can be hidden with Panel1Collapsed."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q077
+    topic: c403-u4-t11
+    type: single
+    difficulty: easy
+    question: "Where should controls of the left side be added?"
+    options:
+      - "split.Controls"
+      - "split.Panel1.Controls"
+      - "split.Items"
+      - "split.LeftControls"
+  - id: u4-q078
+    topic: c403-u4-t12
+    type: single
+    difficulty: easy
+    question: "Which control shows one of several pages chosen by tabs?"
+    options:
+      - "SplitContainer"
+      - "MenuStrip"
+      - "GroupBox"
+      - "TabControl"
+  - id: u4-q079
+    topic: c403-u4-t12
+    type: single
+    difficulty: easy
+    question: "Which collection holds the pages?"
+    options:
+      - "Tabs"
+      - "Items"
+      - "Pages"
+      - "TabPages"
+  - id: u4-q080
+    topic: c403-u4-t12
+    type: single
+    difficulty: moderate
+    question: "Which property gives the page now shown?"
+    options:
+      - "SelectedTab"
+      - "ActiveControl"
+      - "CurrentPage"
+      - "Focused"
+  - id: u4-q081
+    topic: c403-u4-t12
+    type: single
+    difficulty: moderate
+    question: "Which event is raised after another page is selected?"
+    options:
+      - "SelectedIndexChanged"
+      - "TabStopChanged"
+      - "PageLoad"
+      - "Enter only"
+  - id: u4-q082
+    topic: c403-u4-t12
+    type: single
+    difficulty: moderate
+    question: "Which event can refuse a change of page?"
+    options:
+      - "Selected"
+      - "SelectedIndexChanged"
+      - "Selecting"
+      - "Click"
+  - id: u4-q083
+    topic: c403-u4-t12
+    type: true-false
+    difficulty: moderate
+    skill: analysis
+    question: "Values typed on a page are lost when another page is opened."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q084
+    topic: c403-u4-t12
+    type: single
+    difficulty: moderate
+    question: "Which property places the tabs at the bottom?"
+    options:
+      - "Appearance"
+      - "Alignment"
+      - "Dock"
+      - "SizeMode"
+  - id: u4-q085
+    topic: c403-u4-t13
+    type: single
+    difficulty: easy
+    question: "How does a TableLayoutPanel arrange controls?"
+    options:
+      - "In one flow"
+      - "In rows and columns"
+      - "In tabs"
+      - "At free positions"
+  - id: u4-q086
+    topic: c403-u4-t13
+    type: single
+    difficulty: moderate
+    question: "Which SizeType shares space in proportion?"
+    options:
+      - "Absolute"
+      - "Percent"
+      - "AutoSize"
+      - "Fixed"
+  - id: u4-q087
+    topic: c403-u4-t13
+    type: single
+    difficulty: moderate
+    question: "Which call places a button in column 1, row 0?"
+    options:
+      - "table.Controls.Add(button, 0, 1)"
+      - "table.Add(button)"
+      - "table.Controls.Add(button, 1, 0)"
+      - "table.SetCell(button, 1)"
+  - id: u4-q088
+    topic: c403-u4-t13
+    type: single
+    difficulty: moderate
+    question: "Which method makes a control cover two columns?"
+    options:
+      - "SetColumnSpan"
+      - "SetRowSpan"
+      - "SetFlowBreak"
+      - "SetColumn"
+  - id: u4-q089
+    topic: c403-u4-t13
+    type: true-false
+    difficulty: moderate
+    question: "A control in a cell can fill it with Dock = Fill."
+    options:
+      - "True"
+      - "False"
+  - id: u4-q090
+    topic: c403-u4-t13
+    type: single
+    difficulty: easy
+    question: "Which collections hold the size settings?"
+    options:
+      - "ColumnStyles and RowStyles"
+      - "Columns and Rows"
+      - "Widths and Heights"
+      - "Cells"
+  - id: u4-q091
+    topic: c403-u4-t13
+    type: single
+    difficulty: moderate
+    question: "What is the advantage for a resizable form?"
+    options:
+      - "Controls never move"
+      - "Text is translated"
+      - "Events run faster"
+      - "Cells resize and controls follow"
+  - id: u4-q092
+    topic: c403-u4-t01
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A program reads openFileDialog.FileName right after calling ShowDialog and crashes when the user presses Cancel. What is the correction?"
+    options:
+      - "Set Multiselect to true"
+      - "Read the file only when ShowDialog returns DialogResult.OK"
+      - "Give the dialog a longer Title"
+      - "Call ShowDialog twice"
+  - id: u4-q093
+    topic: c403-u4-t01
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |
+      var dialog = new OpenFileDialog { Filter = "Text files|*.txt|All files|*.*" };
+      Console.WriteLine(dialog.Filter.Split('|').Length / 2);
+    options:
+      - "1"
+      - "3"
+      - "2"
+      - "0"
+  - id: u4-q094
+    topic: c403-u4-t02
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A user saves over an important file by mistake. Which setting of SaveFileDialog asks for confirmation first?"
+    options:
+      - "OverwritePrompt = true"
+      - "CheckFileExists = false"
+      - "RestoreDirectory = false"
+      - "AddExtension = false"
+  - id: u4-q095
+    topic: c403-u4-t02
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "Where should the code that writes the text of an editor to disk be placed?"
+    options:
+      - "Inside the Filter string"
+      - "Before the dialog is shown"
+      - "In the form's Paint event"
+      - "After SaveFileDialog returns OK, inside try and catch"
+  - id: u4-q096
+    topic: c403-u4-t03
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A user presses Cancel in a FontDialog but the text font still changes. Which line is most likely responsible?"
+    options:
+      - "The dialog has ShowColor = true"
+      - "The text box is multiline"
+      - "The font was bold"
+      - "The code assigns dialog.Font without testing the DialogResult"
+  - id: u4-q097
+    topic: c403-u4-t04
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A program uses the chosen colour for the text but the background is dark and the text cannot be read. What is a good design response?"
+    options:
+      - "Remove all colour settings from Windows"
+      - "Offer only readable combinations or check the contrast before applying"
+      - "Always use the same colour for both"
+      - "Hide the text box"
+  - id: u4-q098
+    topic: c403-u4-t05
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A report prints only its first page although it is longer. What is missing in the PrintPage handler?"
+    options:
+      - "Setting e.HasMorePages to true while lines remain"
+      - "Calling PrintDialog again"
+      - "A larger form"
+      - "A second PrintDocument for each line"
+  - id: u4-q099
+    topic: c403-u4-t05
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "The second time the same report is printed, it starts from the middle. What is the likely cause?"
+    options:
+      - "The printer is colour"
+      - "PrintPreviewDialog was used"
+      - "The line counter was not reset in BeginPrint"
+      - "The font is too small"
+  - id: u4-q100
+    topic: c403-u4-t06
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |
+      var file = new ToolStripMenuItem("File");
+      file.DropDownItems.Add("Open");
+      file.DropDownItems.Add(new ToolStripSeparator());
+      file.DropDownItems.Add("Exit");
+      int items = file.DropDownItems.OfType<ToolStripMenuItem>().Count();
+      Console.WriteLine($"{file.Text}: {items}");
+    options:
+      - "File: 3"
+      - "File: 2"
+      - "File: 1"
+      - "Exit: 2"
+  - id: u4-q101
+    topic: c403-u4-t06
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A context menu item Delete must be unavailable when no list item is selected. Where is this best decided?"
+    options:
+      - "In the Opening event of the ContextMenuStrip"
+      - "In the FormClosed event"
+      - "In the designer only, once"
+      - "In the Tick of a Timer every millisecond"
+  - id: u4-q102
+    topic: c403-u4-t06
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "Users want Ctrl+P to print without opening the menu. What is set?"
+    options:
+      - "The Text to Ctrl+P only"
+      - "The TabIndex of the menu"
+      - "ShortcutKeys of the Print menu item"
+      - "The form's Icon"
+  - id: u4-q103
+    topic: c403-u4-t07
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "Which items are good candidates for a toolbar?"
+    options:
+      - "Every menu item without exception"
+      - "Only actions that are disabled"
+      - "The settings changed once a year"
+      - "The few actions used most often"
+  - id: u4-q104
+    topic: c403-u4-t07
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A tool button shows only an image and new users do not know what it does. What should be added?"
+    options:
+      - "ToolTipText, and a meaningful accessible name"
+      - "A second identical button"
+      - "A Timer that blinks it"
+      - "A larger status bar"
+  - id: u4-q105
+    topic: c403-u4-t08
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A long operation runs and the user thinks the program has stopped. Which is the most helpful?"
+    options:
+      - "Change the form's colour at the end"
+      - "Show nothing until finished"
+      - "Show a message and a progress item in the StatusStrip"
+      - "Disable the whole computer"
+  - id: u4-q106
+    topic: c403-u4-t08
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A status label must stay at the right edge while another takes the free space. What is set on the middle or left label?"
+    options:
+      - "AutoScroll = true"
+      - "Spring = true"
+      - "Dock = Fill on the form"
+      - "Multiline = true"
+  - id: u4-q107
+    topic: c403-u4-t09
+    type: output
+    difficulty: challenging
+    skill: application
+    question: "What does this code print?"
+    code: |
+      var panel = new FlowLayoutPanel { Width = 400, Height = 100 };
+      var first = new Button();
+      var second = new Button { Location = new Point(0, 0) };
+      panel.Controls.Add(first);
+      panel.Controls.Add(second);
+      panel.PerformLayout();
+      Console.WriteLine(second.Left > first.Left);
+    options:
+      - "False"
+      - "0"
+      - "An error"
+      - "True"
+  - id: u4-q108
+    topic: c403-u4-t09
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A list of tags of unknown number must wrap to new lines as the form narrows. Which container fits?"
+    options:
+      - "TableLayoutPanel with one fixed cell"
+      - "SplitContainer"
+      - "TabControl with one page"
+      - "FlowLayoutPanel with WrapContents = true"
+  - id: u4-q109
+    topic: c403-u4-t10
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |
+      var form = new Form();
+      var box = new GroupBox { Enabled = false };
+      var button = new Button();
+      box.Controls.Add(button);
+      form.Controls.Add(box);
+      form.Show();
+      Console.WriteLine($"{box.Enabled} {button.Enabled}");
+      form.Close();
+    options:
+      - "True True"
+      - "False False"
+      - "True False"
+      - "False True"
+  - id: u4-q110
+    topic: c403-u4-t10
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A form must hide all the delivery fields unless Home delivery is chosen. What is the simplest way?"
+    options:
+      - "Set Visible on each field in many places"
+      - "Move the fields off the screen"
+      - "Put them in one Panel and set its Visible property"
+      - "Delete and recreate them"
+  - id: u4-q111
+    topic: c403-u4-t11
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "An application shows a folder list on the left and details on the right, and users should drag the border between them. Which fits?"
+    options:
+      - "SplitContainer"
+      - "GroupBox"
+      - "TabControl"
+      - "StatusStrip"
+  - id: u4-q112
+    topic: c403-u4-t11
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "When the window is widened, the left list should keep its width and only the details should grow. What is set?"
+    options:
+      - "IsSplitterFixed = false only"
+      - "FixedPanel = Panel1"
+      - "Orientation = Horizontal"
+      - "Panel2Collapsed = true"
+  - id: u4-q113
+    topic: c403-u4-t12
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A settings screen has three unrelated groups and limited space. Which is a suitable design?"
+    options:
+      - "A TabControl with one page for each group"
+      - "Three overlapping forms always open"
+      - "One very long label"
+      - "A single ComboBox"
+  - id: u4-q114
+    topic: c403-u4-t12
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "Data on the first tab must be valid before the user may open the second. Where is this checked?"
+    options:
+      - "In FormClosed"
+      - "In the Paint event of the second page"
+      - "In the Load event of the form only"
+      - "In the Deselecting or Selecting event, cancelling when invalid"
+  - id: u4-q115
+    topic: c403-u4-t13
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "Label and text box pairs must stay aligned and stretch when the form is resized. Which is best?"
+    options:
+      - "Absolute Location for every control"
+      - "A FlowLayoutPanel with no wrapping"
+      - "TableLayoutPanel with an AutoSize column and a Percent column, and anchored or docked text boxes"
+      - "A PictureBox behind the controls"
+  - id: u4-q116
+    topic: c403-u4-t13
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A button placed in a table cell stays small although the cell is large. What makes it fill the cell?"
+    options:
+      - "Set Dock = Fill on the button"
+      - "Set TabIndex to 1"
+      - "Set the table's Text"
+      - "Add a second button"

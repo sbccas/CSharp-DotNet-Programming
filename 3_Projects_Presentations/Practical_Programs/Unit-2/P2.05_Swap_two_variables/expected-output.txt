@@ -1,0 +1,4 @@
+Enter two whole numbers with a space between them: 10 25
+Before:           first = 10, second = 25
+After the swap:   first = 25, second = 10
+Swapped back:     first = 10, second = 25

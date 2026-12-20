@@ -1,0 +1,17 @@
+<Project>
+  <!--
+    Shared build settings for the Lab L01 capture projects. Release, deterministic output and no
+    machine paths in the binaries (PathMap), so the captured IL and metadata are reproducible.
+  -->
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <PathMap>$(MSBuildProjectDirectory)=/_/</PathMap>
+    <!-- A portable PDB is produced only to read the compiler's sequence points (IL offset to source line). -->
+    <DebugType>portable</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+</Project>

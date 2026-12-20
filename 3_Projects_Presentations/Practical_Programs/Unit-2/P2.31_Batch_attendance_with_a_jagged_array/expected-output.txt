@@ -1,0 +1,4 @@
+Batch 1: 28 25 30 22  average 26.25
+Batch 2: 30 29  average 29.50
+Batch 3: 18 24 27 26 20  average 23.00
+Best attendance: batch 2

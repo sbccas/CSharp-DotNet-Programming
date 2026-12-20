@@ -1,0 +1,16 @@
+(form)	Form	FlowLayoutPanel demo	
+flow	FlowLayoutPanel		(form)
+seat1	Button	Seat 1	flow
+seat2	Button	Seat 2	flow
+seat3	Button	Seat 3	flow
+seat4	Button	Seat 4	flow
+seat5	Button	Seat 5	flow
+seat6	Button	Seat 6	flow
+seat7	Button	Seat 7	flow
+seat8	Button	Seat 8	flow
+seat9	Button	Seat 9	flow
+seat10	Button	Seat 10	flow
+seat11	Button	Seat 11	flow
+seat12	Button	Seat 12	flow
+lblPicked	Label	Seats picked: 0	(form)
+chkDown	CheckBox	Fill top to bottom	(form)

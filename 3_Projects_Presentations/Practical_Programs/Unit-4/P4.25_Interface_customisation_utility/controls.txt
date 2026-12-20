@@ -1,0 +1,7 @@
+(form)	Form	Customise	
+btnFont	Button	Font...	(form)
+btnColour	Button	Colour...	(form)
+btnSave	Button	Save...	(form)
+btnLoad	Button	Load...	(form)
+lblPreview	Label	Preview text	(form)
+lblStatus	Label		(form)

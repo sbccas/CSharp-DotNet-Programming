@@ -1,0 +1,6 @@
+Status: Open. Windows authentication: True.
+Status: Already open.
+Status: Closed
+Status: The server could not be reached. The program continues.
+StateChange: Closed to Open
+StateChange: Open to Closed

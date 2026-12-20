@@ -1,0 +1,47 @@
+---
+import { assessmentsApproved } from '../../lib/approval';
+import QuizCentre from '../../components/quiz/QuizCentre';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { builtAssessments, loadAssessment } from '../../lib/assessments';
+import { withBase } from '../../lib/base';
+import { lessonLinksByTopic } from '../../lib/lessons';
+import { getUnit } from '../../lib/syllabus';
+
+// Injected only where at least one practice assessment is visible (astro.config.mjs).
+const links = await lessonLinksByTopic();
+const units = builtAssessments().map((a) => {
+  const loaded = loadAssessment(a.id);
+  const unit = getUnit(a.unit)!;
+  return {
+    number: a.unit,
+    title: unit.officialTitle,
+    href: withBase(`quiz/${a.slug}/`),
+    questions: loaded.questions,
+    answers: loaded.answers,
+    topics: unit.topics.map((t) => ({
+      id: t.id,
+      code: t.code,
+      title: t.officialTitle,
+      lessonHref: links.get(t.id) ? withBase(links.get(t.id)!.href) : null,
+    })),
+  };
+});
+---
+
+<BaseLayout
+  title="Quiz Centre"
+  description="Self-assessment practice across all units of Course 403 C#.NET: unit, topic, mixed, weak-topic and timed practice."
+  noindex
+  breadcrumbs={[{ label: 'Quiz Centre' }]}
+>
+  <div class="container-wide space-y-4 pt-6 pb-10" data-quiz-centre-page>
+    <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Quiz Centre</h1>
+    <div class="rounded-card border border-warning/40 bg-warning-soft p-3 text-sm text-ink" role="note" data-quiz-classification>
+      <strong>Self-assessment practice{assessmentsApproved ? '' : ', draft'}.</strong> These are not university examination questions and a
+      score is not an academic mark.
+      {assessmentsApproved ? '' : 'The answers are drafts not yet reviewed by the subject faculty. '}On a static website the answers can be
+      seen in the browser's developer tools.
+    </div>
+    <QuizCentre client:load units={units} />
+  </div>
+</BaseLayout>

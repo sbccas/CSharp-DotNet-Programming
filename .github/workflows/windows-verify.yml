@@ -1,0 +1,114 @@
+# .NET 10 and Windows verification of the C# examples, practicals, Windows Forms programs, labs and
+# database programs. Build and test only: no deployment, no publication.
+#
+# Manual start only (Actions tab, "Run workflow"), because Windows runner minutes are costly on a
+# private repository. The reports it writes are attached to the run as an artifact; nothing is committed.
+#
+# What a pass means: the programs compile and run with a .NET 10 SDK on the Windows Server image of the
+# runner, and the database programs run against SQL Server LocalDB on that image. It is not testing on
+# Windows 11, with SQL Server Express, with the Visual Studio designer, or by a person.
+name: Windows verification (.NET 10)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: .NET 10 on Windows
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      # An instance used only by this job; the runner is discarded afterwards.
+      C403_TEST_SERVER: (localdb)\CS403Lab
+      DOTNET_NOLOGO: '1'
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+    defaults:
+      run:
+        working-directory: website
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+
+      - name: Install the .NET 10 SDK and the SDK pinned for Lab L01
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+          global-json-file: website/lab-sources/l01/global.json
+
+      # The scripts build in folders under %TEMP%. Without this file the newest SDK on the runner image would be
+      # used there, which may be newer than .NET 10. Lab L01 keeps its own, exact pin.
+      - name: Build with a .NET 10 SDK only
+        run: |
+          $pin = '{ "sdk": { "version": "10.0.100", "rollForward": "latestFeature" } }'
+          Set-Content -Path (Join-Path $env:TEMP 'global.json') -Value $pin
+          Set-Content -Path ../global.json -Value $pin
+          $used = dotnet --version
+          if (-not $used.StartsWith('10.')) { throw "Expected a .NET 10 SDK, got $used" }
+
+      - name: Record the environment
+        run: |
+          dotnet --version
+          dotnet --list-sdks
+          sqllocaldb versions
+
+      - name: Start a LocalDB instance for the checks
+        run: |
+          sqllocaldb create CS403Lab
+          sqllocaldb start CS403Lab
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lecture-note examples and demonstrations
+        run: npm run verify:code:strict
+
+      - name: Solved practicals
+        if: '!cancelled()'
+        run: npm run verify:practicals -- --strict
+
+      - name: Windows Forms projects
+        if: '!cancelled()'
+        run: npm run verify:winforms -- --strict
+
+      - name: Database programs and capstone
+        if: '!cancelled()'
+        run: npm run verify:winforms -- --db --strict
+
+      - name: Windows Forms lab models (L08, L09)
+        if: '!cancelled()'
+        run: npm run verify:winforms:lab -- --strict
+
+      - name: Execution labs (L02 to L07)
+        if: '!cancelled()'
+        run: npm run verify:lab:exec -- --strict
+
+      - name: ADO.NET lab model (L10)
+        if: '!cancelled()'
+        run: npm run verify:l10 -- --strict
+
+      - name: Lab L01 captured evidence
+        if: '!cancelled()'
+        run: npm run verify:lab:strict
+
+      # The answer files are never committed, so these report SKIPPED here (never a pass).
+      - name: Question bank code (skipped without the private answer files)
+        if: '!cancelled()'
+        run: |
+          foreach ($unit in 1..5) { npm run verify:questions -- --unit=$unit; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE } }
+
+      - name: Attach the verification reports
+        if: '!cancelled()'
+        uses: actions/upload-artifact@v7
+        with:
+          name: verification-reports
+          path: docs/verification/
+          retention-days: 30

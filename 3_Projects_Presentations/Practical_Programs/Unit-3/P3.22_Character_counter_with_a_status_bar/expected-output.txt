@@ -1,0 +1,3 @@
+Start: 0 characters, 0 words | OK
+Typed: 30 characters, 4 words
+Long: 51 characters, 1 words | Too long

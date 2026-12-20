@@ -1,0 +1,4 @@
+(form)	Form	Batch insert	
+txtLines	TextBox		(form)
+btnImport	Button	Import all	(form)
+lblStatus	Label		(form)

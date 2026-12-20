@@ -1,0 +1,6 @@
+(form)	Form	Stopwatch	
+lblTime	Label	00:00.0	(form)
+lstLaps	ListBox		(form)
+btnStartStop	Button	Start	(form)
+btnLap	Button	Lap	(form)
+btnReset	Button	Reset	(form)

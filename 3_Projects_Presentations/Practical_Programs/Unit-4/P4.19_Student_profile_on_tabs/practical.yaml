@@ -1,0 +1,37 @@
+id: p4-19
+number: P4.19
+title: "Student profile on tabs"
+unit: 4
+topics:
+  - c403-u4-t12
+  - c403-u4-t04
+difficulty: intermediate
+projectType: winforms
+problem: "Enter personal and academic details on two tabs and show a summary on a third."
+objectives:
+  - "Arrange a long form on TabPages."
+  - "Build the summary when its tab is opened."
+requirements:
+  - "The summary reflects the latest values."
+  - "Semester is chosen with NumericUpDown from 1 to 6."
+approach:
+  - "Lay out the form: a TabControl with Personal, Academic and Summary pages."
+  - "tabs, SelectedIndexChanged: Build the summary when the third page is shown."
+explanation: "The summary is written when its page is opened, so it always uses the values typed on the other pages. Controls on a hidden page keep their values."
+commonMistakes:
+  - "Building the summary once when the form loads."
+  - "Putting all controls on the TabControl itself."
+variations:
+  - "Add Next and Back buttons."
+  - "Refuse the summary until a name is entered."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/StudentProfileOnTabs.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

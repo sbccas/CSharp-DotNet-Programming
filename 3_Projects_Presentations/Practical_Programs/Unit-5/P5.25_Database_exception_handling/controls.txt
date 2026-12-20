@@ -1,0 +1,4 @@
+(form)	Form	Database errors	
+cboCase	ComboBox	Duplicate key	(form)
+btnTry	Button	Try it	(form)
+lblStatus	Label		(form)

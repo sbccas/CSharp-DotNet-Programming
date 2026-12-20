@@ -1,0 +1,8 @@
+Roll no. 1: 72
+Roll no. 2: absent
+Roll no. 3: 65
+Roll no. 4: 0
+Roll no. 5: absent
+Roll no. 6: 88
+Present: 4, absent: 2
+Average of present students: 56.25

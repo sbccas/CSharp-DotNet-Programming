@@ -1,0 +1,1247 @@
+# Unit 3 practice MCQs (draft) - Course 403 C#.NET
+# Original practice questions written for this course. They are NOT previous-year university questions.
+# Answers are deliberately absent: the answer key is kept in _private/ (git-ignored, never published).
+# Schema: docs/CONTENT_GUIDELINES.md section 7. Validated by website/scripts/validate-notes.mjs.
+unit: 3
+status: draft
+# Revision 2 (2026-12-13): application questions added at the end. No earlier question changed.
+revision: 2
+containsAnswers: false
+questions:
+  - id: u3-q001
+    topic: c403-u3-t01
+    type: single
+    difficulty: easy
+    question: "Which property sets the text shown in the title bar of a form?"
+    options:
+      - "Name"
+      - "Text"
+      - "Title"
+      - "Caption"
+  - id: u3-q002
+    topic: c403-u3-t01
+    type: single
+    difficulty: moderate
+    question: "Which event is raised before a form closes and allows the closing to be cancelled?"
+    options:
+      - "FormClosing"
+      - "FormClosed"
+      - "Deactivate"
+      - "Leave"
+  - id: u3-q003
+    topic: c403-u3-t01
+    type: single
+    difficulty: easy
+    question: "Which method displays a form modally?"
+    options:
+      - "ShowDialog()"
+      - "Show()"
+      - "Activate()"
+      - "Focus()"
+  - id: u3-q004
+    topic: c403-u3-t01
+    type: true-false
+    difficulty: easy
+    question: "The Load event of a form is raised before the form is first displayed."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q005
+    topic: c403-u3-t01
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |-
+      var f = new Form { Text = "Exam" };
+      f.Width = 300;
+      Console.WriteLine($"{f.Text} {f.Width}");
+    options:
+      - "Form1 300"
+      - "Exam 0"
+      - "Exam 300"
+      - "Exam"
+  - id: u3-q006
+    topic: c403-u3-t02
+    type: single
+    difficulty: easy
+    question: "Which property limits the number of characters a user can type?"
+    options:
+      - "Length"
+      - "MaxLength"
+      - "Size"
+      - "TextLength"
+  - id: u3-q007
+    topic: c403-u3-t02
+    type: single
+    difficulty: easy
+    question: "Which event is raised whenever the content of a TextBox changes?"
+    options:
+      - "KeyDown"
+      - "TextChanged"
+      - "Enter"
+      - "Click"
+  - id: u3-q008
+    topic: c403-u3-t02
+    type: single
+    difficulty: moderate
+    question: "Which method adds text to the end of a multiline TextBox?"
+    options:
+      - "Add"
+      - "Insert"
+      - "AppendText"
+      - "Concat"
+  - id: u3-q009
+    topic: c403-u3-t02
+    type: multiple
+    difficulty: moderate
+    question: "Which properties stop the user from changing the text but still allow it to be selected and copied?"
+    options:
+      - "Enabled = false"
+      - "Visible = false"
+      - "MaxLength = 0"
+      - "ReadOnly = true"
+  - id: u3-q010
+    topic: c403-u3-t02
+    type: output
+    difficulty: challenging
+    skill: application
+    question: "What does this code print?"
+    code: |-
+      var box = new System.Windows.Forms.TextBox { MaxLength = 3 };
+      box.Text = "ABCDE";
+      Console.WriteLine(box.Text);
+    options:
+      - "ABC"
+      - "ABCDE"
+      - "AB"
+      - "DE"
+  - id: u3-q011
+    topic: c403-u3-t03
+    type: single
+    difficulty: easy
+    question: "Which control is mainly used to show text that the user cannot edit?"
+    options:
+      - "TextBox"
+      - "Label"
+      - "Button"
+      - "ListBox"
+  - id: u3-q012
+    topic: c403-u3-t03
+    type: single
+    difficulty: moderate
+    question: "Which property aligns the text inside a Label whose AutoSize is false?"
+    options:
+      - "TextAlign"
+      - "Anchor"
+      - "Dock"
+      - "ImageAlign"
+  - id: u3-q013
+    topic: c403-u3-t03
+    type: true-false
+    difficulty: easy
+    question: "A Label raises a Click event."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q014
+    topic: c403-u3-t03
+    type: single
+    difficulty: moderate
+    question: "Which character in a Label text defines a keyboard mnemonic?"
+    options:
+      - "&"
+      - "#"
+      - "_"
+      - "*"
+  - id: u3-q015
+    topic: c403-u3-t03
+    type: single
+    difficulty: easy
+    question: "Which property removes the need to size a Label by hand?"
+    options:
+      - "Dock"
+      - "Padding"
+      - "Margin"
+      - "AutoSize"
+  - id: u3-q016
+    topic: c403-u3-t04
+    type: single
+    difficulty: easy
+    question: "Which event is most commonly handled for a Button?"
+    options:
+      - "Click"
+      - "Load"
+      - "TextChanged"
+      - "Scroll"
+  - id: u3-q017
+    topic: c403-u3-t04
+    type: single
+    difficulty: moderate
+    question: "Which form property names the button activated by the Esc key?"
+    options:
+      - "AcceptButton"
+      - "CancelButton"
+      - "HelpButton"
+      - "ControlBox"
+  - id: u3-q018
+    topic: c403-u3-t04
+    type: single
+    difficulty: moderate
+    question: "Which parameter of an event handler refers to the control that raised the event?"
+    options:
+      - "e"
+      - "this"
+      - "args"
+      - "sender"
+  - id: u3-q019
+    topic: c403-u3-t04
+    type: true-false
+    difficulty: moderate
+    question: "One method can handle the Click events of several buttons."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q020
+    topic: c403-u3-t04
+    type: single
+    difficulty: easy
+    question: "Which property disables a button so it cannot be clicked?"
+    options:
+      - "Enabled"
+      - "Visible"
+      - "TabStop"
+      - "Locked"
+  - id: u3-q021
+    topic: c403-u3-t05
+    type: single
+    difficulty: easy
+    question: "Which collection holds the entries of a ListBox?"
+    options:
+      - "Lines"
+      - "Rows"
+      - "Items"
+      - "Controls"
+  - id: u3-q022
+    topic: c403-u3-t05
+    type: single
+    difficulty: moderate
+    question: "What is the value of SelectedIndex when nothing is selected?"
+    options:
+      - "0"
+      - "null"
+      - "1"
+      - "-1"
+  - id: u3-q023
+    topic: c403-u3-t05
+    type: single
+    difficulty: moderate
+    question: "Which property allows several items to be selected with Ctrl and Shift?"
+    options:
+      - "Sorted = true"
+      - "MultiColumn = true"
+      - "SelectionMode = MultiExtended"
+      - "IntegralHeight = false"
+  - id: u3-q024
+    topic: c403-u3-t05
+    type: single
+    difficulty: easy
+    question: "Which method adds several items at once?"
+    options:
+      - "Items.Add"
+      - "Items.Insert"
+      - "Items.Append"
+      - "Items.AddRange"
+  - id: u3-q025
+    topic: c403-u3-t05
+    type: output
+    difficulty: easy
+    skill: application
+    question: "What does this code print?"
+    code: |-
+      var l = new ListBox();
+      l.Items.Add("x");
+      l.Items.Add("y");
+      l.Items.RemoveAt(0);
+      Console.WriteLine($"{l.Items.Count} {l.Items[0]}");
+    options:
+      - "1 y"
+      - "2 x"
+      - "1 x"
+      - "0 y"
+  - id: u3-q026
+    topic: c403-u3-t06
+    type: single
+    difficulty: easy
+    question: "A ComboBox combines which two controls?"
+    options:
+      - "A text box and a list"
+      - "A button and a label"
+      - "Two list boxes"
+      - "A check box and a list"
+  - id: u3-q027
+    topic: c403-u3-t06
+    type: single
+    difficulty: moderate
+    question: "Which DropDownStyle prevents typing new text?"
+    options:
+      - "DropDown"
+      - "Simple"
+      - "Fixed"
+      - "DropDownList"
+  - id: u3-q028
+    topic: c403-u3-t06
+    type: single
+    difficulty: moderate
+    question: "Which event reports that another item was chosen?"
+    options:
+      - "Click"
+      - "DropDown"
+      - "SelectedIndexChanged"
+      - "Enter"
+  - id: u3-q029
+    topic: c403-u3-t06
+    type: true-false
+    difficulty: moderate
+    question: "With DropDownStyle = DropDown, the Text of a ComboBox can differ from every item."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q030
+    topic: c403-u3-t06
+    type: single
+    difficulty: easy
+    question: "Which property returns the chosen object?"
+    options:
+      - "SelectedText"
+      - "Value"
+      - "SelectedItem"
+      - "Current"
+  - id: u3-q031
+    topic: c403-u3-t07
+    type: single
+    difficulty: easy
+    question: "Which property tells whether a CheckBox is ticked?"
+    options:
+      - "Selected"
+      - "Value"
+      - "Checked"
+      - "Active"
+  - id: u3-q032
+    topic: c403-u3-t07
+    type: single
+    difficulty: moderate
+    question: "Which property gives a CheckBox a third, indeterminate state?"
+    options:
+      - "AutoCheck"
+      - "ThreeState"
+      - "Appearance"
+      - "FlatStyle"
+  - id: u3-q033
+    topic: c403-u3-t07
+    type: true-false
+    difficulty: easy
+    question: "Several check boxes in one group box can be ticked at the same time."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q034
+    topic: c403-u3-t07
+    type: single
+    difficulty: easy
+    question: "Which event is raised when a CheckBox is ticked or cleared?"
+    options:
+      - "TextChanged"
+      - "CheckedChanged"
+      - "SelectedIndexChanged"
+      - "Toggle"
+  - id: u3-q035
+    topic: c403-u3-t07
+    type: single
+    difficulty: moderate
+    question: "Which type does the CheckState property have?"
+    options:
+      - "bool"
+      - "CheckState enumeration"
+      - "int"
+      - "string"
+  - id: u3-q036
+    topic: c403-u3-t08
+    type: single
+    difficulty: easy
+    question: "Which property assigns the picture to a PictureBox?"
+    options:
+      - "Picture"
+      - "Image"
+      - "Source"
+      - "Icon"
+  - id: u3-q037
+    topic: c403-u3-t08
+    type: single
+    difficulty: moderate
+    question: "Which SizeMode fits the picture into the box without distortion?"
+    options:
+      - "StretchImage"
+      - "AutoSize"
+      - "Zoom"
+      - "Normal"
+  - id: u3-q038
+    topic: c403-u3-t08
+    type: single
+    difficulty: moderate
+    question: "Which exception does Image.FromStream raise for data that is not a picture?"
+    options:
+      - "FileNotFoundException"
+      - "FormatException"
+      - "ArgumentException"
+      - "InvalidCastException"
+  - id: u3-q039
+    topic: c403-u3-t08
+    type: true-false
+    difficulty: moderate
+    question: "Image.FromFile keeps the file locked until the image is disposed."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q040
+    topic: c403-u3-t08
+    type: single
+    difficulty: easy
+    question: "Which SizeMode resizes the control to the picture?"
+    options:
+      - "Zoom"
+      - "CenterImage"
+      - "Normal"
+      - "AutoSize"
+  - id: u3-q041
+    topic: c403-u3-t09
+    type: single
+    difficulty: easy
+    question: "How many radio buttons of one group can be selected at a time?"
+    options:
+      - "Two"
+      - "All"
+      - "One"
+      - "None can be selected"
+  - id: u3-q042
+    topic: c403-u3-t09
+    type: single
+    difficulty: moderate
+    question: "Which container is commonly used to make a titled group of radio buttons?"
+    options:
+      - "ListBox"
+      - "GroupBox"
+      - "Label"
+      - "PictureBox"
+  - id: u3-q043
+    topic: c403-u3-t09
+    type: single
+    difficulty: easy
+    question: "Which property selects a radio button from code?"
+    options:
+      - "Selected"
+      - "Checked"
+      - "Pressed"
+      - "Value"
+  - id: u3-q044
+    topic: c403-u3-t09
+    type: true-false
+    difficulty: moderate
+    skill: analysis
+    question: "Checking one radio button raises CheckedChanged on the one that becomes unchecked too."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q045
+    topic: c403-u3-t09
+    type: single
+    difficulty: moderate
+    question: "Where do radio buttons placed directly on a form belong?"
+    options:
+      - "A group for each button"
+      - "One group of the form"
+      - "No group"
+      - "The group of the nearest label"
+  - id: u3-q046
+    topic: c403-u3-t10
+    type: single
+    difficulty: easy
+    question: "Which control displays text as a hyperlink?"
+    options:
+      - "Label"
+      - "LinkLabel"
+      - "Button"
+      - "TextBox"
+  - id: u3-q047
+    topic: c403-u3-t10
+    type: single
+    difficulty: moderate
+    question: "Which property marks a link as already used?"
+    options:
+      - "LinkColor"
+      - "Visited"
+      - "LinkVisited"
+      - "LinkArea"
+  - id: u3-q048
+    topic: c403-u3-t10
+    type: single
+    difficulty: moderate
+    question: "Which property limits the clickable part of the text?"
+    options:
+      - "Region"
+      - "Bounds"
+      - "LinkArea"
+      - "TextAlign"
+  - id: u3-q049
+    topic: c403-u3-t10
+    type: true-false
+    difficulty: easy
+    question: "A LinkLabel opens a web page without any code."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q050
+    topic: c403-u3-t10
+    type: single
+    difficulty: moderate
+    question: "Which class is used to open an address in the default browser?"
+    options:
+      - "File"
+      - "Process"
+      - "Uri"
+      - "Console"
+  - id: u3-q051
+    topic: c403-u3-t11
+    type: single
+    difficulty: easy
+    question: "Which two scroll bar controls exist?"
+    options:
+      - "HScrollBar and VScrollBar"
+      - "TrackBar and ProgressBar"
+      - "ScrollViewer and Slider"
+      - "LeftBar and TopBar"
+  - id: u3-q052
+    topic: c403-u3-t11
+    type: single
+    difficulty: easy
+    question: "Which property holds the present position of a scroll bar?"
+    options:
+      - "Position"
+      - "Value"
+      - "Index"
+      - "Offset"
+  - id: u3-q053
+    topic: c403-u3-t11
+    type: single
+    difficulty: moderate
+    skill: analysis
+    question: "With Maximum = 100 and LargeChange = 10, what is the largest value the user can reach?"
+    options:
+      - "100"
+      - "91"
+      - "90"
+      - "110"
+  - id: u3-q054
+    topic: c403-u3-t11
+    type: single
+    difficulty: moderate
+    question: "Which property is used for a click on an arrow of the bar?"
+    options:
+      - "LargeChange"
+      - "SmallChange"
+      - "Minimum"
+      - "Step"
+  - id: u3-q055
+    topic: c403-u3-t11
+    type: true-false
+    difficulty: moderate
+    skill: analysis
+    question: "Setting Value from code raises the Scroll event."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q056
+    topic: c403-u3-t12
+    type: single
+    difficulty: easy
+    question: "Which event of a Timer is raised at each interval?"
+    options:
+      - "Elapsed"
+      - "Tick"
+      - "Interval"
+      - "Changed"
+  - id: u3-q057
+    topic: c403-u3-t12
+    type: single
+    difficulty: easy
+    question: "What does Interval = 1000 mean?"
+    options:
+      - "One millisecond"
+      - "1000 seconds"
+      - "1000 ticks in all"
+      - "One second"
+  - id: u3-q058
+    topic: c403-u3-t12
+    type: single
+    difficulty: moderate
+    question: "Which pair of calls turns a Timer on and off?"
+    options:
+      - "Run and End"
+      - "Open and Close"
+      - "Show and Hide"
+      - "Start and Stop"
+  - id: u3-q059
+    topic: c403-u3-t12
+    type: true-false
+    difficulty: moderate
+    question: "A Timer is a visible control on the form."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q060
+    topic: c403-u3-t12
+    type: single
+    difficulty: moderate
+    question: "Which method should be called when the timer is no longer needed?"
+    options:
+      - "Delete"
+      - "Free"
+      - "Dispose"
+      - "Remove"
+  - id: u3-q061
+    topic: c403-u3-t13
+    type: single
+    difficulty: easy
+    question: "What is the main purpose of a Panel?"
+    options:
+      - "To draw text"
+      - "To show a list"
+      - "To group controls"
+      - "To run a timer"
+  - id: u3-q062
+    topic: c403-u3-t13
+    type: single
+    difficulty: moderate
+    question: "Which property adds scroll bars when the children do not fit?"
+    options:
+      - "AutoSize"
+      - "ScrollBars"
+      - "Overflow"
+      - "AutoScroll"
+  - id: u3-q063
+    topic: c403-u3-t13
+    type: single
+    difficulty: easy
+    question: "Which property hides a panel with all its children?"
+    options:
+      - "Enabled"
+      - "Dock"
+      - "Visible"
+      - "Opacity"
+  - id: u3-q064
+    topic: c403-u3-t13
+    type: true-false
+    difficulty: easy
+    question: "A Panel can show a title like a GroupBox."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q065
+    topic: c403-u3-t13
+    type: single
+    difficulty: moderate
+    question: "Which property gives a panel a visible border?"
+    options:
+      - "FlatStyle"
+      - "FormBorderStyle"
+      - "Outline"
+      - "BorderStyle"
+  - id: u3-q066
+    topic: c403-u3-t14
+    type: single
+    difficulty: moderate
+    question: "Which View value shows columns?"
+    options:
+      - "Tile"
+      - "List"
+      - "LargeIcon"
+      - "Details"
+  - id: u3-q067
+    topic: c403-u3-t14
+    type: single
+    difficulty: easy
+    question: "Which object represents one row of a ListView?"
+    options:
+      - "ListBox"
+      - "TreeNode"
+      - "ListViewItem"
+      - "DataRow"
+  - id: u3-q068
+    topic: c403-u3-t14
+    type: single
+    difficulty: moderate
+    question: "Which property selects the whole row on a click in Details view?"
+    options:
+      - "MultiSelect"
+      - "GridLines"
+      - "FullRowSelect"
+      - "HideSelection"
+  - id: u3-q069
+    topic: c403-u3-t14
+    type: single
+    difficulty: moderate
+    question: "Which collection gives the selected rows?"
+    options:
+      - "CheckedItems"
+      - "Items"
+      - "Groups"
+      - "SelectedItems"
+  - id: u3-q070
+    topic: c403-u3-t14
+    type: single
+    difficulty: easy
+    question: "Which collection defines the column headers?"
+    options:
+      - "Headers"
+      - "Columns"
+      - "Fields"
+      - "Titles"
+  - id: u3-q071
+    topic: c403-u3-t15
+    type: single
+    difficulty: easy
+    question: "Which control shows data as an expandable hierarchy?"
+    options:
+      - "TreeView"
+      - "ListView"
+      - "ComboBox"
+      - "Panel"
+  - id: u3-q072
+    topic: c403-u3-t15
+    type: single
+    difficulty: easy
+    question: "Which class represents one entry of a TreeView?"
+    options:
+      - "ListViewItem"
+      - "MenuItem"
+      - "TreeNode"
+      - "Branch"
+  - id: u3-q073
+    topic: c403-u3-t15
+    type: single
+    difficulty: moderate
+    question: "Which event is raised after the selected node changes?"
+    options:
+      - "AfterCheck"
+      - "AfterSelect"
+      - "NodeMouseHover"
+      - "BeforeExpand"
+  - id: u3-q074
+    topic: c403-u3-t15
+    type: single
+    difficulty: moderate
+    question: "Which method opens all child nodes of a node?"
+    options:
+      - "Open"
+      - "Show"
+      - "Unfold"
+      - "ExpandAll"
+  - id: u3-q075
+    topic: c403-u3-t15
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |-
+      var t = new TreeView();
+      var a = t.Nodes.Add("A");
+      a.Nodes.Add("B");
+      a.Nodes.Add("C");
+      Console.WriteLine($"{t.Nodes.Count} {a.Nodes.Count}");
+    options:
+      - "3 0"
+      - "2 1"
+      - "1 2"
+      - "1 3"
+  - id: u3-q076
+    topic: c403-u3-t16
+    type: single
+    difficulty: moderate
+    question: "Which modern control provides a toolbar in .NET 8 Windows Forms?"
+    options:
+      - "ToolBar"
+      - "StatusStrip"
+      - "ToolStrip"
+      - "ToolTip"
+  - id: u3-q077
+    topic: c403-u3-t16
+    type: single
+    difficulty: easy
+    question: "Which item type is a clickable button on a ToolStrip?"
+    options:
+      - "Button"
+      - "ToolStripLabel"
+      - "MenuItem"
+      - "ToolStripButton"
+  - id: u3-q078
+    topic: c403-u3-t16
+    type: single
+    difficulty: moderate
+    question: "Which item draws a dividing line between tool buttons?"
+    options:
+      - "ToolStripLabel"
+      - "ToolStripSeparator"
+      - "Splitter"
+      - "ToolStripSpring"
+  - id: u3-q079
+    topic: c403-u3-t16
+    type: true-false
+    difficulty: moderate
+    question: "A ToolStrip button can show only an image."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q080
+    topic: c403-u3-t16
+    type: single
+    difficulty: moderate
+    question: "Which property makes a tool button stay pressed when clicked?"
+    options:
+      - "CheckOnClick"
+      - "AutoToolTip"
+      - "Enabled"
+      - "Spring"
+  - id: u3-q081
+    topic: c403-u3-t17
+    type: single
+    difficulty: moderate
+    question: "Which modern control provides a status bar?"
+    options:
+      - "StatusBar"
+      - "ToolStripContainer"
+      - "StatusStrip"
+      - "ProgressBar"
+  - id: u3-q082
+    topic: c403-u3-t17
+    type: single
+    difficulty: easy
+    question: "Which item shows text in a StatusStrip?"
+    options:
+      - "Label"
+      - "ToolStripButton"
+      - "StatusPanel"
+      - "ToolStripStatusLabel"
+  - id: u3-q083
+    topic: c403-u3-t17
+    type: single
+    difficulty: moderate
+    question: "Which property lets a status label take the remaining width?"
+    options:
+      - "Stretch"
+      - "Dock"
+      - "AutoFill"
+      - "Spring"
+  - id: u3-q084
+    topic: c403-u3-t17
+    type: single
+    difficulty: easy
+    question: "Where is a StatusStrip normally docked?"
+    options:
+      - "Top"
+      - "Left"
+      - "Bottom"
+      - "Fill"
+  - id: u3-q085
+    topic: c403-u3-t17
+    type: single
+    difficulty: moderate
+    question: "Which item shows progress inside a StatusStrip?"
+    options:
+      - "ToolStripSlider"
+      - "ProgressPanel"
+      - "ToolStripProgressBar"
+      - "ToolStripMeter"
+  - id: u3-q086
+    topic: c403-u3-t18
+    type: single
+    difficulty: easy
+    question: "What is a user control?"
+    options:
+      - "A control the user draws with the mouse"
+      - "A reusable control composed of other controls"
+      - "A dialog box"
+      - "A menu"
+  - id: u3-q087
+    topic: c403-u3-t18
+    type: single
+    difficulty: moderate
+    question: "How does a form learn that something happened inside a user control?"
+    options:
+      - "By polling with a Timer only"
+      - "By reading private fields"
+      - "By restarting the form"
+      - "By handling an event the user control raises"
+  - id: u3-q088
+    topic: c403-u3-t18
+    type: single
+    difficulty: moderate
+    question: "How is the data of a user control normally offered to the form?"
+    options:
+      - "Through public properties"
+      - "Through private fields"
+      - "Through global variables"
+      - "Through the title bar"
+  - id: u3-q089
+    topic: c403-u3-t18
+    type: true-false
+    difficulty: challenging
+    question: "A project must be built before a new user control appears in the Visual Studio Toolbox."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q090
+    topic: c403-u3-t18
+    type: single
+    difficulty: moderate
+    question: "From which class does UserControl derive indirectly, giving it Controls and Size?"
+    options:
+      - "Form"
+      - "Component only"
+      - "Panel only"
+      - "Control"
+  - id: u3-q091
+    topic: c403-u3-t19
+    type: single
+    difficulty: easy
+    question: "Which class shows a standard message window?"
+    options:
+      - "DialogBox"
+      - "Console"
+      - "AlertForm"
+      - "MessageBox"
+  - id: u3-q092
+    topic: c403-u3-t19
+    type: single
+    difficulty: moderate
+    question: "Which value does Show return when the Yes button is pressed?"
+    options:
+      - "true"
+      - "DialogResult.OK"
+      - "DialogResult.Yes"
+      - "1"
+  - id: u3-q093
+    topic: c403-u3-t19
+    type: single
+    difficulty: moderate
+    question: "Which argument chooses the Yes and No buttons?"
+    options:
+      - "MessageBoxIcon.Question"
+      - "DialogResult.YesNo"
+      - "MessageBoxButtons.YesNo"
+      - "MessageBoxOptions.RtlReading"
+  - id: u3-q094
+    topic: c403-u3-t19
+    type: true-false
+    difficulty: moderate
+    question: "C# has a built-in InputBox class in System.Windows.Forms."
+    options:
+      - "True"
+      - "False"
+  - id: u3-q095
+    topic: c403-u3-t19
+    type: single
+    difficulty: easy
+    question: "Which argument chooses the warning picture of a message box?"
+    options:
+      - "MessageBoxIcon"
+      - "MessageBoxButtons"
+      - "DialogResult"
+      - "FormBorderStyle"
+  - id: u3-q096
+    topic: c403-u3-t01
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A form must not close while a text box has unsaved text, unless the user agrees. Where is this handled?"
+    options:
+      - "In FormClosed, after the form has gone"
+      - "In Load, by disabling the close button text"
+      - "In the TextChanged event of the form title"
+      - "In FormClosing, setting e.Cancel to true when the user refuses"
+  - id: u3-q097
+    topic: c403-u3-t01
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A second form is shown with Show() and the code on the next line reads the value the user will type there. What goes wrong?"
+    options:
+      - "The line runs at once, before the user has typed anything"
+      - "The second form cannot have text boxes"
+      - "The program always throws an exception"
+      - "The value is read twice"
+  - id: u3-q098
+    topic: c403-u3-t02
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |
+      int count = 0;
+      var box = new TextBox();
+      box.TextChanged += (s, e) => count++;
+      box.Text = "a";
+      box.Text = "a";
+      box.Text = "ab";
+      Console.WriteLine(count);
+    options:
+      - "0"
+      - "1"
+      - "2"
+      - "3"
+  - id: u3-q099
+    topic: c403-u3-t02
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A program adds a long log line by line and the box must stay at the newest line. Which approach is best?"
+    options:
+      - "Set Text to the old text plus the new line each time"
+      - "Use AppendText on a multiline text box"
+      - "Create a new text box for every line"
+      - "Use a Label and increase its height"
+  - id: u3-q100
+    topic: c403-u3-t04
+    type: output
+    difficulty: moderate
+    skill: application
+    question: "What does this code print?"
+    code: |
+      void Report(object? sender, EventArgs e) => Console.Write(((Button)sender!).Text + " ");
+      var form = new Form();
+      var save = new Button { Text = "Save" };
+      var cancel = new Button { Text = "Cancel" };
+      save.Click += Report;
+      cancel.Click += Report;
+      form.Controls.AddRange(new Control[] { save, cancel });
+      form.Show();
+      save.PerformClick();
+      cancel.PerformClick();
+      Console.WriteLine();
+      form.Close();
+    options:
+      - "Save Save"
+      - "Cancel Cancel"
+      - "Cancel Save"
+      - "Save Cancel"
+  - id: u3-q101
+    topic: c403-u3-t04
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A dialog must close with the Enter key meaning Save and the Esc key meaning Cancel. What is set?"
+    options:
+      - "The TabIndex of both buttons to zero"
+      - "A Timer that watches the keyboard"
+      - "The form's AcceptButton and CancelButton properties"
+      - "The Text of the form"
+  - id: u3-q102
+    topic: c403-u3-t05
+    type: output
+    difficulty: challenging
+    skill: application
+    question: "What does this code print?"
+    code: |
+      var list = new ListBox();
+      list.Items.AddRange(new object[] { "Apple", "Banana", "Mango" });
+      list.Items.RemoveAt(0);
+      Console.WriteLine($"{list.Items.Count} {list.Items[1]}");
+    options:
+      - "3 Mango"
+      - "2 Mango"
+      - "2 Apple"
+      - "1 Banana"
+  - id: u3-q103
+    topic: c403-u3-t05
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A loop must remove every selected item from a ListBox. Why is it safer to loop from the last index to the first?"
+    options:
+      - "Removing an item shifts the later items, not the earlier ones"
+      - "The first item cannot be removed"
+      - "Indices start at one when reversed"
+      - "The list is sorted only backwards"
+  - id: u3-q104
+    topic: c403-u3-t06
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "Users must choose one of five fixed departments and must not invent a new one. Which setting fits?"
+    options:
+      - "ComboBox with DropDownStyle = DropDown"
+      - "ComboBox with DropDownStyle = DropDownList"
+      - "A multiline TextBox"
+      - "A LinkLabel with five links"
+  - id: u3-q105
+    topic: c403-u3-t07
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A customer may choose any number of toppings for a pizza and exactly one size. Which controls fit?"
+    options:
+      - "RadioButtons for toppings and CheckBoxes for size"
+      - "One ComboBox for both"
+      - "A ListBox for size with multiple selection"
+      - "CheckBoxes for toppings and RadioButtons for size"
+  - id: u3-q106
+    topic: c403-u3-t08
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A program loads a picture with Image.FromFile and later needs to delete that file, but deleting fails. What is the reason?"
+    options:
+      - "PictureBox files can never be deleted"
+      - "The SizeMode is wrong"
+      - "The loaded Image keeps the file locked until it is disposed"
+      - "The file name has an extension"
+  - id: u3-q107
+    topic: c403-u3-t09
+    type: output
+    difficulty: challenging
+    skill: application
+    question: "What does this code print?"
+    code: |
+      var form = new Form();
+      var a = new RadioButton();
+      var b = new RadioButton();
+      form.Controls.Add(a);
+      form.Controls.Add(b);
+      a.Checked = true;
+      b.Checked = true;
+      Console.WriteLine($"{a.Checked} {b.Checked}");
+    options:
+      - "False True"
+      - "True True"
+      - "True False"
+      - "False False"
+  - id: u3-q108
+    topic: c403-u3-t09
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A form needs a choice of gender and a separate choice of payment method, all with radio buttons. What must be done?"
+    options:
+      - "Put each set in its own container"
+      - "Give each button a different colour"
+      - "Use one set and read two values"
+      - "Set TabStop to false on all"
+  - id: u3-q109
+    topic: c403-u3-t11
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A scroll bar has Minimum 0, Maximum 100 and LargeChange 10, but the program needs the user to reach 100. What should be changed?"
+    options:
+      - "Set LargeChange to 100"
+      - "Set Maximum to 109"
+      - "Set SmallChange to 10"
+      - "Set Minimum to 9"
+  - id: u3-q110
+    topic: c403-u3-t12
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A Timer handler shows a message box every second, and message boxes pile up. What is the usual correction?"
+    options:
+      - "Raise Interval to zero"
+      - "Add a second timer"
+      - "Stop the timer before showing the message and start it again afterwards"
+      - "Show the box from Load instead of Tick"
+  - id: u3-q111
+    topic: c403-u3-t13
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "Twenty option rows do not fit on a form of fixed size. Which change keeps them all reachable?"
+    options:
+      - "Set the form's Text to Scroll"
+      - "Make each control invisible"
+      - "Use a Timer to move them"
+      - "Place them in a Panel with AutoScroll = true"
+  - id: u3-q112
+    topic: c403-u3-t14
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "A screen must show the name, roll number and marks of each student in columns with headings. Which choice fits?"
+    options:
+      - "A ListBox with three separate lists"
+      - "A ComboBox"
+      - "A ListView in Details view or a DataGridView"
+      - "A PictureBox"
+  - id: u3-q113
+    topic: c403-u3-t15
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "College, then courses, then subjects must be shown, and each level can be opened or closed. Which control is the best fit?"
+    options:
+      - "ListBox"
+      - "RadioButton"
+      - "HScrollBar"
+      - "TreeView"
+  - id: u3-q114
+    topic: c403-u3-t16
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "The same Save action appears on a menu and on a toolbar button. What is the best design?"
+    options:
+      - "Both call the same method"
+      - "Copy the code into both handlers"
+      - "Disable the menu item"
+      - "Let the toolbar click the form's title"
+  - id: u3-q115
+    topic: c403-u3-t18
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "Three forms need the same name and address entry fields with the same checks. What is the best approach?"
+    options:
+      - "Copy and paste the controls into each form"
+      - "Build a user control once and use it on each form"
+      - "Put all fields on the first form only"
+      - "Use three timers"
+  - id: u3-q116
+    topic: c403-u3-t18
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "A user control must tell its form that the address was saved. Which design is preferred?"
+    options:
+      - "The control raises an event that the form handles"
+      - "The control searches for the form by name and edits it"
+      - "The form polls the control with a Timer"
+      - "The control closes the form"
+  - id: u3-q117
+    topic: c403-u3-t19
+    type: single
+    difficulty: moderate
+    skill: application
+    question: "Code calls MessageBox.Show with Yes and No buttons and deletes the record without using the result. What is wrong?"
+    options:
+      - "The message box cannot have two buttons"
+      - "The record is deleted even when the user chooses No"
+      - "Yes and No always mean OK"
+      - "The dialog is never shown"
+  - id: u3-q118
+    topic: c403-u3-t19
+    type: single
+    difficulty: challenging
+    skill: application
+    question: "Which is the better way to report that a mark typed in a box is not a number?"
+    options:
+      - "Let the program stop with the exception"
+      - "Silently store zero"
+      - "Close the form"
+      - "Test it with TryParse and show a helpful message near the field"

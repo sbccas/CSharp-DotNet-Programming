@@ -1,0 +1,9 @@
+Status: 5 supported file(s)
+Files: broken.png, large.txt, marks.csv, scene.png, welcome.txt
+broken.png: This is not a valid picture.; shows nothing
+large.txt: Too large to preview.; shows nothing
+marks.csv: Text preview; shows text
+scene.png: Picture 160 x 100; shows picture
+welcome.txt: Text preview; shows text
+Picture file can be deleted while the viewer is open: True
+Missing folder: The folder could not be read.

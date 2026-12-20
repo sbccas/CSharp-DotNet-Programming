@@ -1,0 +1,7 @@
+At start: Selected: (none)   Items: 3
+Remove with no selection: Select a subject first
+Index 1 selected: Selected: DBMS   Items: 3
+After Remove: Selected: (none)   Items: 2
+After Add: Selected: Networks   Items: 3
+Duplicate: Enter a new, non-empty subject
+Items: C#.NET, Java, Networks

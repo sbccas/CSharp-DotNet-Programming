@@ -1,0 +1,37 @@
+id: p5-20
+number: P5.20
+unit: 5
+projectType: winforms
+title: "Input validation before saving"
+topics: [c403-u5-t04]
+difficulty: intermediate
+problem: "Check every input, mark the wrong boxes with an ErrorProvider and save only valid data."
+objectives:
+  - "Validate types and ranges before touching the database."
+  - "Show database rule failures beside the right control."
+requirements:
+  - "All problems are shown together."
+  - "The database constraints remain the final check."
+approach:
+  - "Write one Validate method that collects the problems."
+  - "Insert only when it succeeds and handle a duplicate key."
+explanation: "Validation in the form gives quick, clear messages. Constraints in the database protect the data even if a program forgets a check."
+commonMistakes:
+  - "Stopping at the first problem, so the user fixes errors one at a time."
+  - "Trusting the form and leaving the table without constraints."
+variations:
+  - "Validate each box in its Validating event."
+  - "Disable Save until the inputs are valid."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ValidatedEntry.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

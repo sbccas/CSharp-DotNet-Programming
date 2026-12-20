@@ -1,0 +1,58 @@
+---
+/** One study document (Markdown in 6_eBooks_ExtraResources), printable. */
+import { collectionApproved } from '../../../lib/approval';
+import { render } from 'astro:content';
+import ActivityProgress from '../../../components/progress/ActivityProgress';
+import { REVIEW_MODE } from '../../../config/build-mode.mjs';
+import { SITE } from '../../../data/site';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getResources, GROUPS, type Resource } from '../../../lib/resources';
+
+export async function getStaticPaths() {
+  return (await getResources()).map((doc) => ({ params: { group: doc.group, doc: doc.slug }, props: { doc } }));
+}
+
+const { doc } = Astro.props as { doc: Resource };
+const { Content } = await render(doc.entry);
+---
+
+<BaseLayout
+  title={doc.title}
+  description={`${doc.title}. ${doc.summary} Course 403 C#.NET.`}
+  noindex={REVIEW_MODE}
+  breadcrumbs={[
+    { label: 'Study', href: 'resources/' },
+    { label: GROUPS[doc.group].title, href: `resources/${doc.group}/` },
+    { label: doc.title },
+  ]}
+>
+  <article class="container-wide pt-6 pb-10" data-resource={doc.group}>
+    <div class="flex flex-wrap items-center gap-3 print:hidden">
+      {REVIEW_MODE && !collectionApproved('resources') && (
+        <p class="rounded-card border border-warning/40 bg-warning-soft px-3 py-2 text-sm text-ink" role="note" data-draft-notice>
+          <strong>Draft for faculty review.</strong>
+        </p>
+      )}
+      <button type="button" class="rounded-chip border border-line bg-surface px-3 py-2 text-sm font-medium text-ink" data-print>
+        Print
+      </button>
+    </div>
+    {/* The note's own "# Title" line is removed by the Markdown plugins, so the page supplies the heading. */}
+    <h1 class="mt-4 text-3xl font-bold tracking-tight text-ink sm:text-4xl">{doc.title}</h1>
+    <div class="prose-lab mt-6">
+      <Content />
+    </div>
+    <p class="mt-8 border-t border-line pt-3 text-xs text-muted" data-attribution>
+      {SITE.copyright}, {SITE.institutionContext}. Academic Development &amp; Coordination: {SITE.coordinator}. CC BY-SA 4.0.
+    </p>
+    {doc.group === 'exam-preparation' && (
+      <div class="print:hidden">
+        <ActivityProgress client:load id={`exam-${String(doc.order).padStart(2, '0')}`} label={doc.title} kind="exam" />
+      </div>
+    )}
+  </article>
+</BaseLayout>
+
+<script>
+  document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
+</script>

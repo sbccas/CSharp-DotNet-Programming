@@ -1,0 +1,8 @@
+(form)	Form	Fee payment	
+radCash	RadioButton	Cash	(form)
+radCheque	RadioButton	Cheque	(form)
+radUpi	RadioButton	UPI	(form)
+lblReference	Label	Transaction id	(form)
+txtReference	TextBox		(form)
+btnConfirm	Button	Confirm	(form)
+lblResult	Label		(form)

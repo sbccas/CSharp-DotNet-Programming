@@ -1,0 +1,4 @@
+Path: Computer Science > BCA
+On a course: Select a department and type a course.
+Added: Computer Science > MSc IT
+Courses in department: 2

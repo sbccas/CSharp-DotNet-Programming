@@ -1,0 +1,10 @@
+(form)	Form	Menu calculator	
+txtFirst	TextBox		(form)
+txtSecond	TextBox		(form)
+lblResult	Label		(form)
+menu	MenuStrip		(form)
+mnuExit	ToolStripMenuItem	Exit	menu
+mnuAdd	ToolStripMenuItem	Add	menu
+mnuSubtract	ToolStripMenuItem	Subtract	menu
+mnuMultiply	ToolStripMenuItem	Multiply	menu
+mnuDivide	ToolStripMenuItem	Divide	menu

@@ -1,0 +1,5 @@
+(form)	Form	Electives	
+cboElective	ComboBox		(form)
+txtNew	TextBox		(form)
+btnAdd	Button	Add	(form)
+lblResult	Label		(form)

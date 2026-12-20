@@ -1,0 +1,2 @@
+Table of: x
+Please enter a whole number from -1000 to 1000.

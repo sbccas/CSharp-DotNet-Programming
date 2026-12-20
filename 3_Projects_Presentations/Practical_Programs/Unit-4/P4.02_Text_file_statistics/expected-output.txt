@@ -1,0 +1,4 @@
+Dialog: Choose a text file
+After Cancel: No file opened.
+sample.txt: Lines 2, words 5, characters 24
+Missing: The file could not be read.

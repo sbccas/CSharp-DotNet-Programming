@@ -1,0 +1,11 @@
+---
+/** Typical errors and how to avoid them. */
+const { title = 'Common mistakes' } = Astro.props as { title?: string };
+---
+
+<aside class="lesson-box lesson-box--danger not-prose" aria-label={title}>
+  <p class="lesson-box__title">{title}</p>
+  <div class="lesson-box__body">
+    <slot />
+  </div>
+</aside>

@@ -1,0 +1,53 @@
+id: p2-10
+number: P2.10
+title: Scholarship eligibility
+unit: 2
+topics:
+  - c403-u2-t08
+  - c403-u2-t02
+difficulty: beginner
+projectType: console
+problem: >-
+  A student is eligible for a scholarship with at least 75 percent marks and at least 80 percent attendance, or with a
+  state-level sports award and at least 60 percent marks. Read the data and print the decision. (The rules are invented
+  for this exercise.)
+objectives:
+  - Translate a rule in words into a logical expression.
+  - Use parentheses with && and ||.
+  - Store a condition in a bool variable.
+approach:
+  - Read marks, attendance and the answer to the sports question.
+  - Compute byStudy and bySports as two bool values.
+  - Eligible if byStudy || bySports.
+  - Print the decision and the reason.
+explanation: >-
+  Splitting the rule into two named bool variables makes it easy to check against the problem statement. && needs both
+  conditions, || needs at least one. C# evaluates them from left to right and stops as soon as the result is known
+  (short-circuit evaluation).
+commonMistakes:
+  - Writing marks >= 75 && <= 100. Each comparison needs two operands.
+  - Using = instead of == or using & and | without a reason.
+variations:
+  - Add a family income limit to the rule.
+  - Print which condition failed when the student is not eligible.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      78
+      85
+      no
+    expectedOutputFile: expected-output.txt
+  - input: |
+      65
+      50
+      yes
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      65
+      95
+      no
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

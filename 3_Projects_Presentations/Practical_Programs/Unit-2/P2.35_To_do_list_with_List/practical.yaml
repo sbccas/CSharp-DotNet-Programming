@@ -1,0 +1,48 @@
+id: p2-35
+number: P2.35
+title: To-do list with List<T>
+unit: 2
+topics:
+  - c403-u2-t06
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: Write a menu-driven to-do list in which the user can add a task, remove a task by its number and display all tasks.
+objectives:
+  - Use Add, RemoveAt, Count and the index of a List<T>.
+  - Convert the number shown to the user into an index.
+  - Prevent an ArgumentOutOfRangeException.
+approach:
+  - Show the menu in a loop.
+  - 'A: read a text and add it if it is not empty.'
+  - 'R: read the task number and check that it is between 1 and Count.'
+  - 'S: display all tasks with numbers.'
+  - 'X: leave the loop.'
+explanation: >-
+  A List<T> grows automatically, so the number of tasks does not have to be known. Users count from 1 and indexes start
+  at 0, so the program calls RemoveAt(number - 1). After RemoveAt all later elements move one place forward.
+commonMistakes:
+  - Removing elements inside a foreach loop over the same list. This throws an InvalidOperationException.
+  - Forgetting the difference between task number and index.
+variations:
+  - Mark a task as done instead of removing it.
+  - Insert an urgent task at the beginning with Insert(0, ...).
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      A
+      Buy notebook
+      A
+      Submit assignment
+      S
+      R
+      5
+      R
+      1
+      S
+      X
+    expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,4 @@
+Loaded. 3 department(s).
+Saved 2 row(s). 4 department(s).
+A department that still has students cannot be deleted.
+In database: 1 | Information Technology; 2 | Computer Applications; 3 | Commerce and Management; 4 | Science

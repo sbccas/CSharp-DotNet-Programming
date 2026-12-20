@@ -1,0 +1,11 @@
+---
+/** How current .NET differs from older material. */
+const { title = 'Modern .NET note' } = Astro.props as { title?: string };
+---
+
+<aside class="lesson-box lesson-box--secondary not-prose" aria-label={title}>
+  <p class="lesson-box__title">{title}</p>
+  <div class="lesson-box__body">
+    <slot />
+  </div>
+</aside>

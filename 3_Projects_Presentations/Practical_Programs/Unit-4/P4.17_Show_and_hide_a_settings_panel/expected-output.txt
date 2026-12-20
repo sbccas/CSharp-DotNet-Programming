@@ -1,0 +1,5 @@
+Width: 220
+Open: True, width 390
+Minutes enabled: False
+Minutes enabled: True
+Closed: False, width 220

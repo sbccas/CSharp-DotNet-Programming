@@ -1,0 +1,16 @@
+dist/
+.astro/
+node_modules/
+package-lock.json
+playwright-report/
+test-results/
+public/
+src/dev-samples/*.mdx
+playwright-report-review/
+dist-review/
+bin/
+obj/
+src/labs/l01/captured/
+src/labs/l06/captured/
+src/labs/l07/captured/
+tests/fixtures/lab-exec/

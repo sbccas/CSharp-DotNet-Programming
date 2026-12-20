@@ -1,0 +1,37 @@
+id: p4-02
+number: P4.02
+title: "Text file statistics"
+unit: 4
+topics:
+  - c403-u4-t01
+  - c403-u4-t08
+difficulty: intermediate
+projectType: winforms
+problem: "Open a text file with OpenFileDialog and show its number of lines, words and characters."
+objectives:
+  - "Set a filter and title on OpenFileDialog."
+  - "Read a file only after OK and handle read errors."
+requirements:
+  - "Cancel leaves the display unchanged."
+  - "A missing or unreadable file shows a message."
+approach:
+  - "Lay out the form: an Open button, a path label and a statistics label."
+  - "btnOpen, Click: Show the dialog and load the chosen file."
+explanation: "The dialog only returns a path. Reading is done by the File class, inside try, because a file can be removed or locked after it was chosen. The automated check calls the reading method with a temporary file."
+commonMistakes:
+  - "Reading FileName after Cancel."
+  - "Catching every exception and hiding real programming errors."
+variations:
+  - "Count how often a chosen word occurs."
+  - "Accept a file dropped on the form."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/TextFileStatistics.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,82 @@
+# C# .NET Learning Lab - repository publication control (layer 1 of 2)
+# Anything matched here must never be committed. See docs/LICENSING.md.
+
+# --- Operating system and cloud-sync metadata ---
+desktop.ini
+Thumbs.db
+ehthumbs.db
+.DS_Store
+*.lnk
+~$*
+
+# --- Website build output and dependencies (website/ is the app root) ---
+node_modules/
+website/dist/
+website/dist-review/
+website/.astro/
+.vite/
+*.log
+npm-debug.log*
+.eslintcache
+coverage/
+playwright-report/
+playwright-report-review/
+test-results/
+
+# --- .NET / Visual Studio build output ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.nupkg
+
+# --- Secrets and local configuration ---
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.pfx
+*.publishsettings
+connectionstrings.local.*
+
+# --- Databases (sample databases are provided as .sql scripts, never as data files) ---
+*.mdf
+*.ldf
+*.accdb
+*.mdb
+*.bak
+
+# --- Restricted academic material (never commit) ---
+# Folders named _private anywhere: faculty-only documents, answer keys, student data
+**/_private/
+**/answer-keys/
+*.answers.*
+local-reports/
+student-data/
+# Third-party books and documents without redistribution rights
+6_eBooks_ExtraResources/third-party/
+
+# --- Pending publication review (owner decisions D-007, D-018) ---
+# Official VNSGU syllabus PDF: kept locally for reference; redistribution permission pending (P-07).
+# syllabus.json is the tracked, verified source for navigation.
+1_Syllabus/Syllabus 403 CSharp Dot NET.pdf
+
+# Not Course 403 material (BCA e-library QR link). Kept in the local copy and the
+# Google Drive archive; review before it may enter the public repository.
+7_Previous_Year_Papers/BCA Old Papers QR.pdf
+
+# --- Self-assessment practice answers (Phase 1d, D-030) ---
+# A separate practice dataset (answers and explanations for the practice MCQs), distinct from the
+# restricted faculty answer key in _private/. It is an unapproved academic draft: it is used only by
+# the local review build and stays out of Git until the owner decides on its publication (P-18).
+5_QuestionBank/**/practice/*
+!5_QuestionBank/Unit-1/practice/mcq-practice-answers.yaml
+!5_QuestionBank/Unit-2/practice/mcq-practice-answers.yaml
+!5_QuestionBank/Unit-3/practice/mcq-practice-answers.yaml
+!5_QuestionBank/Unit-4/practice/mcq-practice-answers.yaml
+!5_QuestionBank/Unit-5/practice/mcq-practice-answers.yaml
+
+# Generated course book (recreate with: npm run build:review && npm run ebook)
+6_eBooks_ExtraResources/eBook/output/

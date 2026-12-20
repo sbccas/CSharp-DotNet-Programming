@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 110" width="760" height="110" role="img" aria-labelledby="d4-10-title d4-10-desc">
+<title id="d4-10-title">Two independent groups</title>
+<desc id="d4-10-desc">Each GroupBox keeps its own radio selection and the summary reads both.</desc>
+<style>
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:15px}
+.dg-b{font-weight:700}
+.dg-s{font-size:12.5px;fill:var(--text-muted,#4f5472)}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="d4-10-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="110" fill="var(--surface,#ffffff)"/>
+<rect class="dg-secondary" x="20" y="16" width="217" height="68" rx="10"/>
+<text class="dg-t dg-b" x="129" y="45" text-anchor="middle">GroupBox Course</text>
+<text class="dg-t dg-s" x="129" y="66" text-anchor="middle">one choice</text>
+<rect class="dg-secondary" x="271" y="16" width="217" height="68" rx="10"/>
+<text class="dg-t dg-b" x="380" y="45" text-anchor="middle">GroupBox Shift</text>
+<text class="dg-t dg-s" x="380" y="66" text-anchor="middle">one choice</text>
+<path class="dg-line" d="M492 50 L519 50" marker-end="url(#d4-10-arrow)"/>
+<rect class="dg-secondary" x="523" y="16" width="217" height="68" rx="10"/>
+<text class="dg-t dg-b" x="631" y="45" text-anchor="middle">Summary</text>
+<text class="dg-t dg-s" x="631" y="66" text-anchor="middle">Panel</text>
+</svg>

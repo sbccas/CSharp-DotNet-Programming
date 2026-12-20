@@ -1,0 +1,39 @@
+id: p3-07
+number: P3.07
+title: "Fee payment mode with radio buttons"
+unit: 3
+topics:
+  - c403-u3-t09
+  - c403-u3-t13
+difficulty: beginner
+projectType: winforms
+problem: "Choose a payment mode with radio buttons and show the extra field that the chosen mode needs."
+objectives:
+  - "Group radio buttons in a container."
+  - "Show and hide controls from the choice."
+requirements:
+  - "Cheque needs a cheque number; UPI needs a transaction id; cash needs nothing."
+  - "The Confirm button reports the choice."
+  - "No real payment is made."
+approach:
+  - "Lay out the form: three radio buttons, one reference box with its label and a Confirm button."
+  - "radCash, radCheque, radUpi, CheckedChanged: Show the reference box with the right caption."
+  - "btnConfirm, Click: Check the reference when it is needed and report."
+explanation: "One method describes how the form should look for the current choice and every radio button calls it. This keeps the screen consistent whichever button changed."
+commonMistakes:
+  - "Leaving the old reference in the box after changing the mode."
+  - "Testing Visible to decide the mode instead of Checked."
+variations:
+  - "Add an amount box."
+  - "Add card payment with four digits."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/FeePaymentModeWithRadioButtons.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="d2-06-collection-choice-title d2-06-collection-choice-desc">
+<title id="d2-06-collection-choice-title">Choosing a generic collection</title>
+<desc id="d2-06-collection-choice-desc">Decision chart read from top to bottom. If values are found by a key, use Dictionary. Otherwise, if items are taken in arrival order, use Queue. Otherwise, if the newest item is taken first, use Stack. Otherwise, if duplicates must not be stored, use HashSet. Otherwise use List.</desc>
+<style>
+.dg-box{fill:var(--surface-2,#eef0f7);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-plain{fill:var(--surface,#ffffff);stroke:var(--border-strong,#b9bed3);stroke-width:1.5}
+.dg-primary{fill:var(--primary-soft,#efe9ff);stroke:var(--primary,#5b2fd1);stroke-width:1.5}
+.dg-secondary{fill:var(--secondary-soft,#e8eafb);stroke:var(--secondary,#3949ab);stroke-width:1.5}
+.dg-accent{fill:var(--accent-soft,#e3f6f8);stroke:var(--accent,#0b7285);stroke-width:1.5}
+.dg-warn{fill:var(--warning-soft,#fdf1dc);stroke:var(--warning,#8a4f00);stroke-width:1.5}
+.dg-ok{fill:var(--success-soft,#e4f4ea);stroke:var(--success,#1b6e42);stroke-width:1.5}
+.dg-dash{fill:none;stroke:var(--border-strong,#b9bed3);stroke-width:1.5;stroke-dasharray:6 5}
+.dg-t{fill:var(--text,#14162b);font-family:'Inter Variable','Segoe UI',Arial,sans-serif;font-size:16px}
+.dg-b{font-weight:700}
+.dg-s{font-size:13px;fill:var(--text-muted,#4f5472)}
+.dg-m{font-family:'JetBrains Mono Variable',Consolas,monospace;font-size:14px;font-variant-ligatures:none}
+.dg-line{stroke:var(--text-muted,#4f5472);stroke-width:1.8;fill:none}
+.dg-head{fill:var(--text-muted,#4f5472)}
+</style>
+<defs><marker id="d2-06-collection-choice-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="dg-head" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect width="760" height="420" fill="var(--surface,#ffffff)"/>
+<rect class="dg-box" x="60" y="20" width="300" height="50" rx="10"/>
+<text class="dg-t dg-b" x="210.0" y="50.0" text-anchor="middle">Find a value by a key?</text>
+<path class="dg-line" d="M362 45 L436 45" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="398" y="38" text-anchor="middle">yes</text>
+<rect class="dg-accent" x="440" y="20" width="270" height="50" rx="10"/>
+<text class="dg-t dg-b dg-m" x="575.0" y="50.0" text-anchor="middle">Dictionary&lt;TKey, TValue&gt;</text>
+<path class="dg-line" d="M210 72 L210 94" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="228" y="89" text-anchor="middle">no</text>
+<rect class="dg-box" x="60" y="98" width="300" height="50" rx="10"/>
+<text class="dg-t dg-b" x="210.0" y="128.0" text-anchor="middle">Serve in arrival order?</text>
+<path class="dg-line" d="M362 123 L436 123" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="398" y="116" text-anchor="middle">yes</text>
+<rect class="dg-accent" x="440" y="98" width="270" height="50" rx="10"/>
+<text class="dg-t dg-b dg-m" x="575.0" y="128.0" text-anchor="middle">Queue&lt;T&gt;</text>
+<path class="dg-line" d="M210 150 L210 172" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="228" y="167" text-anchor="middle">no</text>
+<rect class="dg-box" x="60" y="176" width="300" height="50" rx="10"/>
+<text class="dg-t dg-b" x="210.0" y="206.0" text-anchor="middle">Take the newest first?</text>
+<path class="dg-line" d="M362 201 L436 201" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="398" y="194" text-anchor="middle">yes</text>
+<rect class="dg-accent" x="440" y="176" width="270" height="50" rx="10"/>
+<text class="dg-t dg-b dg-m" x="575.0" y="206.0" text-anchor="middle">Stack&lt;T&gt;</text>
+<path class="dg-line" d="M210 228 L210 250" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="228" y="245" text-anchor="middle">no</text>
+<rect class="dg-box" x="60" y="254" width="300" height="50" rx="10"/>
+<text class="dg-t dg-b" x="210.0" y="284.0" text-anchor="middle">No duplicates allowed?</text>
+<path class="dg-line" d="M362 279 L436 279" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="398" y="272" text-anchor="middle">yes</text>
+<rect class="dg-accent" x="440" y="254" width="270" height="50" rx="10"/>
+<text class="dg-t dg-b dg-m" x="575.0" y="284.0" text-anchor="middle">HashSet&lt;T&gt;</text>
+<path class="dg-line" d="M210 306 L210 328" marker-end="url(#d2-06-collection-choice-arrow)"/>
+<text class="dg-t dg-s" x="228" y="323" text-anchor="middle">no</text>
+<rect class="dg-primary" x="60" y="334" width="300" height="50" rx="10"/>
+<text class="dg-t dg-b dg-m" x="210.0" y="355.0" text-anchor="middle">List&lt;T&gt;</text>
+<text class="dg-t dg-s" x="210.0" y="375.0" text-anchor="middle">ordered, duplicates allowed</text>
+</svg>

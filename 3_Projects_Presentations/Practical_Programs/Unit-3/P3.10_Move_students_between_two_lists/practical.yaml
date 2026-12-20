@@ -1,0 +1,38 @@
+id: p3-10
+number: P3.10
+title: "Move students between two lists"
+unit: 3
+topics:
+  - c403-u3-t05
+difficulty: intermediate
+projectType: winforms
+problem: "Show two list boxes, Present and Absent, and move names between them."
+objectives:
+  - "Move items from one collection to another."
+  - "Reuse one method for both directions."
+requirements:
+  - "All names start in Present."
+  - "The counts are shown above the lists."
+  - "Moving with no selection does nothing."
+approach:
+  - "Lay out the form: two list boxes with two arrow buttons between them and a count label."
+  - "btnToAbsent, Click: Move the selected name from Present to Absent."
+  - "btnToPresent, Click: Move the selected name back."
+explanation: "Passing the source and target lists as parameters lets one method work in both directions. The Sorted property keeps both lists in alphabetical order after every move."
+commonMistakes:
+  - "Adding to the target before checking the selection."
+  - "Removing by an old index after a sorted list has changed."
+variations:
+  - "Move all names at once."
+  - "Allow multiple selection."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MoveStudentsBetweenTwoLists.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

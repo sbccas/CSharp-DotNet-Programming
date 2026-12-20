@@ -1,0 +1,7 @@
+Open : Book opened. 0 in the book.
+Add Asha: 1 contact(s) added. 1 in the book.
+Add Ravi D'Costa: 1 contact(s) added. 2 in the book.
+Update Asha: 1 contact(s) updated. 2 in the book.
+Delete Ravi D'Costa: 1 contact(s) deleted. 1 in the book.
+Add : Fill the boxes first.
+Rows: Asha 90000 33333

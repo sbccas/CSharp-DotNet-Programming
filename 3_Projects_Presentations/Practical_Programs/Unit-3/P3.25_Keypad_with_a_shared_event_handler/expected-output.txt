@@ -1,0 +1,4 @@
+Typed: 9876
+Deleted: 987
+Limited: 9871111111
+Length: 0

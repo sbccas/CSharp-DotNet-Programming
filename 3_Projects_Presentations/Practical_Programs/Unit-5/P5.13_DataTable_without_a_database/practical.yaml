@@ -1,0 +1,35 @@
+id: p5-13
+number: P5.13
+unit: 5
+projectType: winforms
+title: "DataTable manipulation"
+topics: [c403-u5-t09]
+difficulty: intermediate
+problem: "Build a marks table in memory with a computed total, add rows, sort them and calculate a summary."
+objectives:
+  - "Create columns, a primary key and a computed column."
+  - "Use Find, Select, Compute and DefaultView.Sort."
+requirements:
+  - "The total is computed by the table."
+  - "A repeated roll number is not added."
+approach:
+  - "Create the table in the constructor and bind its DefaultView to a grid."
+  - "Summarise after each change."
+explanation: "A DataTable can be used without any database. Its expressions look like SQL but are evaluated by ADO.NET in memory."
+commonMistakes:
+  - "Adding a repeated key and not catching the constraint exception."
+  - "Sorting the table rows when a DataView is what should be sorted."
+variations:
+  - "Filter the view with RowFilter."
+  - "Save the table with WriteXml and load it again."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DataTableWork.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

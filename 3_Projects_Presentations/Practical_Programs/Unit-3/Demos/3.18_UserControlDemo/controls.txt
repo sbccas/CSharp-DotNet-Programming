@@ -1,0 +1,11 @@
+(form)	Form	User control demo	
+entry1	MarkEntry		(form)
+lblSubject	Label	C#.NET	entry1
+txtMark	TextBox		entry1
+entry2	MarkEntry		(form)
+lblSubject	Label	DBMS	entry2
+txtMark	TextBox		entry2
+entry3	MarkEntry		(form)
+lblSubject	Label	Java	entry3
+txtMark	TextBox		entry3
+lblTotal	Label	Marks missing or invalid: 3	(form)

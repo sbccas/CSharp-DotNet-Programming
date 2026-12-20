@@ -1,0 +1,5 @@
+(form)	Form	Tag cloud	
+txtWord	TextBox		(form)
+btnAdd	Button	Add	(form)
+flow	FlowLayoutPanel		(form)
+lblCount	Label	0 words	(form)

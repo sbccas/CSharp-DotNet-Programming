@@ -1,0 +1,7 @@
+(form)	Form	ToolStrip demo	
+txtName	TextBox		(form)
+lstNames	ListBox		(form)
+strip	ToolStrip		(form)
+tsbAdd	ToolStripButton	Add	strip
+cboSize	ToolStripComboBox	9	strip
+tsbUpper	ToolStripButton	Upper	strip

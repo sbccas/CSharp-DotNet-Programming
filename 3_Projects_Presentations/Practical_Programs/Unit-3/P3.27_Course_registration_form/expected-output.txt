@@ -1,0 +1,4 @@
+Missing: Enter the name and choose a course.
+Summary: Asha, B.Sc. (I.T.), Noon | Hobbies: Music
+Course index after reset: -1
+Morning after reset: True

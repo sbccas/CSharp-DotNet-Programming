@@ -1,0 +1,37 @@
+id: p5-19
+number: P5.19
+unit: 5
+projectType: winforms
+title: "Master-detail display"
+topics: [c403-u5-t12, c403-u5-t10, c403-u5-t09]
+difficulty: advanced
+problem: "Show departments in one grid and, in a second grid, the students of the selected department."
+objectives:
+  - "Relate two tables of a DataSet."
+  - "Bind a detail BindingSource to the master BindingSource."
+requirements:
+  - "Selecting another department changes the students without a new query."
+  - "The joining column is hidden in the detail grid."
+approach:
+  - "Fill both tables and add the relation."
+  - "Chain the two BindingSources and bind the grids."
+explanation: "The detail source uses the relation name as its DataMember, so ADO.NET keeps the second grid in step with the first. No event handler is needed."
+commonMistakes:
+  - "Binding the detail grid straight to the Student table."
+  - "Misspelling the relation name."
+variations:
+  - "Show the number of students under the second grid."
+  - "Add a third level for marks."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/MasterDetail.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

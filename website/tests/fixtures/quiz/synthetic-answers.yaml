@@ -1,0 +1,159 @@
+# SYNTHETIC test fixture (not course content): 44 placeholder questions shaped like the Unit 1 bank.
+# Lets the quiz engine be tested from a fresh clone without any private or unapproved answer file.
+unit: 1
+classification: synthetic-test-fixture
+answers:
+  - id: u1-q001
+    answer: 1
+    explanation: Synthetic explanation 1.
+  - id: u1-q002
+    answer: 2
+    explanation: Synthetic explanation 2.
+  - id: u1-q003
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 3.
+  - id: u1-q004
+    answer: 0
+    explanation: Synthetic explanation 4.
+  - id: u1-q005
+    answer: 1
+    explanation: Synthetic explanation 5.
+  - id: u1-q006
+    answer: 2
+    explanation: Synthetic explanation 6.
+  - id: u1-q007
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 7.
+  - id: u1-q008
+    answer: 0
+    explanation: Synthetic explanation 8.
+  - id: u1-q009
+    answer: 1
+    explanation: Synthetic explanation 9.
+  - id: u1-q010
+    answer: 2
+    explanation: Synthetic explanation 10.
+  - id: u1-q011
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 11.
+  - id: u1-q012
+    answer: 0
+    explanation: Synthetic explanation 12.
+  - id: u1-q013
+    answer: 1
+    explanation: Synthetic explanation 13.
+  - id: u1-q014
+    answer: 2
+    explanation: Synthetic explanation 14.
+  - id: u1-q015
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 15.
+  - id: u1-q016
+    answer: 0
+    explanation: Synthetic explanation 16.
+  - id: u1-q017
+    answer: 1
+    explanation: Synthetic explanation 17.
+  - id: u1-q018
+    answer: 2
+    explanation: Synthetic explanation 18.
+  - id: u1-q019
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 19.
+  - id: u1-q020
+    answer: 0
+    explanation: Synthetic explanation 20.
+  - id: u1-q021
+    answer: 1
+    explanation: Synthetic explanation 21.
+  - id: u1-q022
+    answer: 2
+    explanation: Synthetic explanation 22.
+  - id: u1-q023
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 23.
+  - id: u1-q024
+    answer: 0
+    explanation: Synthetic explanation 24.
+  - id: u1-q025
+    answer: 1
+    explanation: Synthetic explanation 25.
+  - id: u1-q026
+    answer: 2
+    explanation: Synthetic explanation 26.
+  - id: u1-q027
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 27.
+  - id: u1-q028
+    answer: 0
+    explanation: Synthetic explanation 28.
+  - id: u1-q029
+    answer: 1
+    explanation: Synthetic explanation 29.
+  - id: u1-q030
+    answer: 2
+    explanation: Synthetic explanation 30.
+  - id: u1-q031
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 31.
+  - id: u1-q032
+    answer: 0
+    explanation: Synthetic explanation 32.
+  - id: u1-q033
+    answer: 1
+    explanation: Synthetic explanation 33.
+  - id: u1-q034
+    answer: 2
+    explanation: Synthetic explanation 34.
+  - id: u1-q035
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 35.
+  - id: u1-q036
+    answer: 0
+    explanation: Synthetic explanation 36.
+  - id: u1-q037
+    answer: 1
+    explanation: Synthetic explanation 37.
+  - id: u1-q038
+    answer: 2
+    explanation: Synthetic explanation 38.
+  - id: u1-q039
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 39.
+  - id: u1-q040
+    answer: 0
+    explanation: Synthetic explanation 40.
+  - id: u1-q041
+    answer: 1
+    explanation: Synthetic explanation 41.
+  - id: u1-q042
+    answer: 2
+    explanation: Synthetic explanation 42.
+  - id: u1-q043
+    answer:
+      - 0
+      - 2
+    explanation: Synthetic explanation 43.
+  - id: u1-q044
+    answer: 0
+    explanation: Synthetic explanation 44.

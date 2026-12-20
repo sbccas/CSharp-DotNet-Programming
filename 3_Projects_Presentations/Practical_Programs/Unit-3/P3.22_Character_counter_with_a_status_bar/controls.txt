@@ -1,0 +1,5 @@
+(form)	Form	Counter	
+txtText	TextBox		(form)
+status	StatusStrip		(form)
+lblCount	ToolStripStatusLabel	0 characters, 0 words	status
+lblState	ToolStripStatusLabel	OK	status

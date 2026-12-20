@@ -1,0 +1,38 @@
+id: p4-22
+number: P4.22
+title: "Resizable feedback form with anchors"
+unit: 4
+topics:
+  - c403-u4-t13
+difficulty: beginner
+projectType: winforms
+problem: "Make a feedback form whose comment box grows with the window and whose buttons stay at the bottom right."
+objectives:
+  - "Set Anchor on several controls."
+  - "Set a minimum window size."
+requirements:
+  - "Name box stretches sideways."
+  - "Comment box stretches both ways."
+  - "Buttons keep their distance from the bottom right."
+approach:
+  - "Lay out the form: a name box at the top, a comment box in the middle and Send and Cancel at the bottom."
+  - "btnSend, Click: Check the fields and thank the user."
+  - "btnCancel, Click: Clear the fields."
+explanation: "Anchoring to opposite edges stretches a control; anchoring to one edge of a pair moves it with that edge. MinimumSize prevents the window from becoming too small for the layout."
+commonMistakes:
+  - "Anchoring the buttons to Top and Left, so that they stay in the middle of a large window."
+  - "Setting MinimumSize before ClientSize."
+variations:
+  - "Rebuild the same layout with a TableLayoutPanel."
+  - "Add a character counter at the bottom left."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/ResizableFeedbackFormWithAnchors.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

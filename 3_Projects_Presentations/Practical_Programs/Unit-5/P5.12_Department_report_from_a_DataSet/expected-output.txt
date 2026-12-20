@@ -1,0 +1,4 @@
+Information Technology: 101 Asha Patel, 102 Ravi Shah
+Computer Applications: 103 Neha Desai, 104 Imran Khan
+Commerce: 105 Meena Joshi, 106 Kiran Modi
+3 departments, 6 students.

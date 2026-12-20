@@ -1,0 +1,39 @@
+id: p3-14
+number: P3.14
+title: "Digital clock"
+unit: 3
+topics:
+  - c403-u3-t12
+  - c403-u3-t03
+difficulty: beginner
+projectType: winforms
+problem: "Show the current time in large digits, updated by a Timer, in 12 hour or 24 hour form."
+objectives:
+  - "Update a Label from a Timer."
+  - "Format a DateTime."
+requirements:
+  - "The clock shows seconds."
+  - "A check box chooses the 24 hour form."
+  - "The time appears as soon as the form opens."
+approach:
+  - "Lay out the form: one large label and a check box."
+  - "timer, Tick: Show the current time."
+  - "chk24, CheckedChanged: Show the time in the new format at once."
+explanation: "The timer only says when to refresh; the time itself always comes from the computer clock. The Now field lets the automated check supply a fixed time so that its output can be compared. A student program may use DateTime.Now directly."
+commonMistakes:
+  - "Counting seconds in a variable, which drifts from the real time."
+  - "Using hh for a 24 hour clock."
+variations:
+  - "Show the date and day below."
+  - "Add an alarm time."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/DigitalClock.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,37 @@
+id: p5-16
+number: P5.16
+unit: 5
+projectType: winforms
+title: "Record navigation"
+topics: [c403-u5-t12]
+difficulty: intermediate
+problem: "Show one student at a time with First, Previous, Next and Last buttons."
+objectives:
+  - "Bind text boxes to a BindingSource."
+  - "Move the current record and show the position."
+requirements:
+  - "Moving before the first or after the last record does nothing."
+  - "A missing city is shown as not given."
+approach:
+  - "Create four navigation buttons and three read-only boxes."
+  - "Bind after filling the table and update the position label on PositionChanged."
+explanation: "The BindingSource keeps the current position and refuses to leave the list, so no bounds checks are needed. The binding's null value supplies the text for NULL."
+commonMistakes:
+  - "Keeping a separate index variable that goes out of step."
+  - "Adding the same binding twice."
+variations:
+  - "Add a Find box that jumps to a roll number."
+  - "Add a BindingNavigator."
+databaseSetup: ../_database/school-setup.sql
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/RecordNavigation.csproj
+  - ../_database/Db.cs
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

@@ -1,0 +1,45 @@
+id: p2-17
+number: P2.17
+title: Digits, reverse and palindrome
+unit: 2
+topics:
+  - c403-u2-t08
+difficulty: intermediate
+projectType: console
+problem: >-
+  Read a positive whole number. Display the sum of its digits and the number with its digits reversed, and say whether
+  it is a palindrome.
+objectives:
+  - Separate digits with % 10 and / 10.
+  - Use a while loop with an unknown number of passes.
+  - Keep the original value for a later comparison.
+approach:
+  - Copy the number into rest.
+  - While rest > 0, take digit = rest % 10.
+  - Add the digit to sum, and set reversed = reversed * 10 + digit.
+  - Remove the digit with rest = rest / 10.
+  - Compare reversed with the original number.
+explanation: >-
+  rest % 10 gives the last digit and rest / 10 removes it. The loop changes rest, so the original number must be kept in
+  its own variable. reversed is a long because the reverse of a large int, such as 1999999999, does not fit in an int.
+commonMistakes:
+  - Comparing reversed with rest. rest is always 0 after the loop.
+  - Forgetting rest = rest / 10, which creates an endless loop.
+variations:
+  - Count even and odd digits.
+  - Print all palindromes from 100 to 500.
+sourceFiles:
+  - Program.cs
+runs:
+  - input: |
+      1331
+    expectedOutputFile: expected-output.txt
+  - input: |
+      4520
+    expectedOutputFile: expected-output-2.txt
+  - input: |
+      -5
+    expectedOutputFile: expected-output-3.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

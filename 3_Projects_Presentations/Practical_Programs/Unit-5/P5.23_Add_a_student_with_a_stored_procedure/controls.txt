@@ -1,0 +1,5 @@
+(form)	Form	Stored procedure insert	
+txtRoll	TextBox		(form)
+txtName	TextBox		(form)
+btnAdd	Button	Add	(form)
+lblStatus	Label		(form)

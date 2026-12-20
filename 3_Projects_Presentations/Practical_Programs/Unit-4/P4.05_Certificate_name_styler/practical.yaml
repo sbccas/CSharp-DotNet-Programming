@@ -1,0 +1,38 @@
+id: p4-05
+number: P4.05
+title: "Certificate name styler"
+unit: 4
+topics:
+  - c403-u4-t03
+difficulty: beginner
+projectType: winforms
+problem: "Let the user choose the font of a name printed on a sample certificate with FontDialog."
+objectives:
+  - "Preselect the current font in FontDialog."
+  - "Apply the font only after OK."
+requirements:
+  - "The chosen font name and size are shown."
+  - "Cancel keeps the earlier font."
+  - "A Reset button restores the starting font."
+approach:
+  - "Lay out the form: a large name label, Font and Reset buttons and a description label."
+  - "btnFont, Click: Show FontDialog and apply the choice."
+  - "btnReset, Click: Restore the starting font."
+explanation: "Setting dialog.Font before showing the dialog makes it open on the present choice. MinSize and MaxSize keep the name inside its box."
+commonMistakes:
+  - "Applying dialog.Font after Cancel."
+  - "Changing the Size of an existing Font object, which is not possible."
+variations:
+  - "Add a ColorDialog for the text colour."
+  - "Print the certificate."
+sourceFiles:
+  - App/MainForm.cs
+  - App/Program.cs
+  - App/CertificateNameStyler.csproj
+harness: Harness/Harness.cs
+picture: form.png
+runs:
+  - expectedOutputFile: expected-output.txt
+status: approved
+reviewedOn: 2026-12-20
+reviewedBy: "Asst. Prof. Hitesh P. Patel"

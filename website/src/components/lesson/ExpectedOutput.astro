@@ -1,0 +1,9 @@
+---
+/** Console output a learner should see when running the preceding example. */
+const { output, title = 'Expected output' } = Astro.props as { output: string; title?: string };
+---
+
+<figure class="expected-output not-prose">
+  <figcaption>{title}</figcaption>
+  <pre tabindex="0" role="region" aria-label={title}><code>{output}</code></pre>
+</figure>

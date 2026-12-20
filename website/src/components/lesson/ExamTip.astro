@@ -1,0 +1,11 @@
+---
+/** Advice for answering university examination questions. */
+const { title = 'Exam tip' } = Astro.props as { title?: string };
+---
+
+<aside class="lesson-box lesson-box--warning not-prose" aria-label={title}>
+  <p class="lesson-box__title">{title}</p>
+  <div class="lesson-box__body">
+    <slot />
+  </div>
+</aside>

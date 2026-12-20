@@ -1,0 +1,7 @@
+Result: ExecuteScalar: 3 student(s).
+Row: Asha Patel
+Row: Kiran Modi
+Row: Neha Desai
+Result: ExecuteNonQuery: 3 row(s) changed.
+Marks of roll 101 in the database: 79.50
+Result for quote text: ExecuteScalar: 0 student(s).
