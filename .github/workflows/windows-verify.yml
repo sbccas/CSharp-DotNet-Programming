@@ -65,6 +65,20 @@ jobs:
           sqllocaldb create CS403Lab
           sqllocaldb start CS403Lab
 
+      # The Access programs (demo 5.08 and practical P5.28) need the 64-bit Access Database Engine, which the runner
+      # image does not include. It is Microsoft's own redistributable; the step stops unless it carries a valid
+      # Microsoft signature. The runner is discarded afterwards.
+      - name: Install the Access Database Engine (64-bit)
+        run: |
+          $exe = Join-Path $env:RUNNER_TEMP 'accessdatabaseengine_X64.exe'
+          Invoke-WebRequest -Uri 'https://download.microsoft.com/download/3/5/C/35C84C36-661A-44E6-9324-8786B8DBE231/accessdatabaseengine_X64.exe' -OutFile $exe
+          $sig = Get-AuthenticodeSignature $exe
+          if ($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notmatch 'Microsoft') { throw "Unexpected signature: $($sig.Status) $($sig.SignerCertificate.Subject)" }
+          $p = Start-Process -FilePath $exe -ArgumentList '/quiet','/norestart' -Wait -PassThru
+          "Installer exit code: $($p.ExitCode)"
+          Get-ItemProperty 'HKLM:\SOFTWARE\Classes\Microsoft.ACE.OLEDB.12.0' -ErrorAction Stop | Out-Null
+          'Microsoft.ACE.OLEDB.12.0 is registered'
+
       - name: Install dependencies
         run: npm ci
 
