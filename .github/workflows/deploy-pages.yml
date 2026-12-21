@@ -1,0 +1,80 @@
+# ACTIVE from 2026-12-21 on the owner's instruction (D-082; copy of docs/proposed/deploy-pages.yml).
+# It runs only when a person starts it with the word DEPLOY; a push never deploys. Pages "Source" is
+# "GitHub Actions". The build job repeats the publication guard, type check, unit tests, production build,
+# link check, safeguard regression and production browser tests before anything is uploaded.
+name: Deploy website to GitHub Pages (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type DEPLOY to publish the production build of main'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and verify production site
+    if: github.ref == 'refs/heads/main' && inputs.confirm == 'DEPLOY'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+      - name: Repository publication guard
+        run: npm run check:tracked
+      - run: npm run check
+      - run: npm test
+      - name: Production build (syllabus, manifest and output guards run inside)
+        run: npm run build
+      - run: npm run links
+      - name: Publication safeguard regression test
+        run: npm run test:safeguards
+      - run: npx playwright install --with-deps chromium
+      - name: Production browser tests
+        run: npm run test:e2e
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: website/dist
+
+  deploy:
+    name: Deploy (needs environment approval)
+    needs: build
+    runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  smoke:
+    name: Smoke test the live site
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: website/.nvmrc
+      - run: node website/scripts/smoke-live.mjs "${{ needs.deploy.outputs.page_url }}"

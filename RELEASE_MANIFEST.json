@@ -1,8 +1,9 @@
 {
- "sourceRevision": "3bd13753e557b20de43b015cc55fe58ddfba99c5",
+ "sourceRevision": "5ea58cc88874dbe3ad04ac29dfd599b2f77cc1f1",
  "files": {
   ".gitattributes": "eeab6b495d5b8ca86baf921f92d09ab25690d674456cb240f13de0ad881da8ba",
   ".github/workflows/ci.yml": "f404d2ed379ab97cf0c3c81c70c73d0f360a78dfa0933c7a9019e75591c4dc04",
+  ".github/workflows/deploy-pages.yml": "dee37e64f5092545801eb177b55c35b916eb893b40042966afff9e5a26691a7f",
   ".github/workflows/windows-verify.yml": "60b62c082a46c0ce72986957fea05dd75896bf0c5b888a35f012a50a614f31e0",
   ".gitignore": "801fe9addd132c70274d99d030b9ed5039099071ae2773eec7013d0ece678c87",
   "1_Syllabus/syllabus.json": "9aa5eecf968638c469d6a5bfd7c85511671207b3f29040fee93fada7dde4bfd1",
