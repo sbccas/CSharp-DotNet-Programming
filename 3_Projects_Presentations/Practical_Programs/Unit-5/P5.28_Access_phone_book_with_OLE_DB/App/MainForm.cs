@@ -14,6 +14,7 @@ namespace AccessPhoneBook
         private readonly DataGridView dgvBook = new DataGridView { Name = "dgvBook", Location = new Point(12, 110), Size = new Size(400, 120), ReadOnly = true, AllowUserToAddRows = false, AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill };
         private readonly Label lblStatus = new Label { Name = "lblStatus", Location = new Point(12, 238), Size = new Size(400, 36) };
 
+        [System.ComponentModel.DesignerSerializationVisibility(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
         public string DatabasePath { get; set; } =
             Environment.GetEnvironmentVariable("CS403_ACCESS") ?? Path.Combine(AppContext.BaseDirectory, "cs403_phonebook.accdb");
 

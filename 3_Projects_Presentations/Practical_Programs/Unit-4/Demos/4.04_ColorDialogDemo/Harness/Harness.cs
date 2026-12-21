@@ -13,7 +13,8 @@ internal static class Harness
     {
         MainForm form = (MainForm)Kit.Form;
         Kit.DialogInfo info = Kit.Dialog(() => Kit.Click("btnColor"), DialogResult.OK, "dialog");
-        Kit.Print("Dialog title", info.Title);
+        // Windows words this title "Colour" or "Color" to suit its display language; the output uses one spelling.
+        Kit.Print("Dialog title", info.Title.Replace("Colour", "Color"));
         Kit.Print("After OK without a new choice", Kit.Text("lblValue"));
         form.ApplyColor(Color.Navy);
         Kit.Print("Navy", Kit.Text("lblValue"));

@@ -203,7 +203,7 @@ namespace StudentManagement
         {
             foreach (DataGridViewRow row in dgvStudents.Rows)
             {
-                if ((int)row.Cells["RollNo"].Value == rollNo)
+                if (row.Cells["RollNo"].Value is int current && current == rollNo)
                 {
                     dgvStudents.CurrentCell = row.Cells["RollNo"];
                 }

@@ -14,6 +14,7 @@ namespace TimerDemo
         private int remaining;
 
         /// <summary>Milliseconds between ticks. The automated check shortens it.</summary>
+        [System.ComponentModel.DesignerSerializationVisibility(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
         public int TickInterval
         {
             get => tmrCountdown.Interval;

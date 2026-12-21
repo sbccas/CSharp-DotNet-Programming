@@ -12,6 +12,7 @@ namespace LinkLabelDemo
         private readonly Label lblMessage = new Label { Name = "lblMessage", Location = new Point(20, 95), AutoSize = true, Text = "No link used yet" };
 
         /// <summary>What opening an address does. A test may replace it so that no browser is started.</summary>
+        [System.ComponentModel.DesignerSerializationVisibility(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
         public Action<string> OpenAddress { get; set; } = address =>
             System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(address) { UseShellExecute = true });
 

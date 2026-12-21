@@ -20,7 +20,7 @@ internal static class Harness
         {
             departments.CurrentCell = departments.Rows[i].Cells[0];
             Application.DoEvents();
-            Kit.Print((string)departments.Rows[i].Cells["DepartmentName"].Value, string.Join(", ", students.Rows.Cast<DataGridViewRow>().Select(r => r.Cells["FullName"].Value)));
+            Kit.Print($"{departments.Rows[i].Cells["DepartmentName"].Value}", string.Join(", ", students.Rows.Cast<DataGridViewRow>().Select(r => r.Cells["FullName"].Value)));
         }
     });
 }

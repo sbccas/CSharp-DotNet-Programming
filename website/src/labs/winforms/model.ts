@@ -301,7 +301,9 @@ const MARK_ENTRY = [
   '        Controls.Add(txtMark);',
   '    }',
   '',
+  '    [System.ComponentModel.DesignerSerializationVisibility(System.ComponentModel.DesignerSerializationVisibility.Visible)]',
   '    public string Subject { get => lblSubject.Text; set => lblSubject.Text = value; }',
+  '    [System.ComponentModel.DesignerSerializationVisibility(System.ComponentModel.DesignerSerializationVisibility.Hidden)]',
   '    public string Mark { get => txtMark.Text; set => txtMark.Text = value; }',
   '}',
 ];

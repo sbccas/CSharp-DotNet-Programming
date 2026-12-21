@@ -1,4 +1,4 @@
-Dialog title: Colour
+Dialog title: Color
 After OK without a new choice: R 255, G 255, B 255
 Navy: R 0, G 0, B 128
 Text colour on navy: White
